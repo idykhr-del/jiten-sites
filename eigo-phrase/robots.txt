@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eigo-phrase.pages.dev/sitemap.xml

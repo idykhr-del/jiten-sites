@@ -1,0 +1,31 @@
+# 作り置き記事を毎日1本ずつ公開する（queue.json の先頭を data.json へ移して push）。
+# リポジトリが公開(public)のときだけ動かす前提（公開リポジトリの標準ランナーは無料）。
+name: daily-publish
+on:
+  schedule:
+    - cron: "41 22 * * *"   # 毎日 7:41（日本時間）
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: queue の先頭を1本ずつ公開
+        run: |
+          d=$(TZ=Asia/Tokyo date +%F)
+          for s in naze-sekaishi eigo-phrase; do
+            python3 tools/publish_next.py "$s" "$d" || echo "$s: queue is empty"
+          done
+      - name: 変更があれば push
+        run: |
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "daily publish $(TZ=Asia/Tokyo date +%F)"
+          git push -q origin HEAD:main

@@ -1,0 +1,772 @@
+{
+ "note": "未公開の記事。tools/publish_next.py で先頭から1本ずつ data.json へ移す",
+ "items": [
+  {
+   "id": "maybe",
+   "k": 1,
+   "q": "「たぶん」は maybe でいい？",
+   "a": "Probably.",
+   "lead": "「たぶん行く」を I maybe go. と言っていませんか。maybe と probably は、どれくらい確かかがかなり違います。",
+   "opts": [
+    [
+     "Probably.",
+     "8割くらい「たぶん」"
+    ],
+    [
+     "Maybe.",
+     "5割くらい「もしかしたら」"
+    ],
+    [
+     "I doubt it.",
+     "2割くらい「たぶんないかな」"
+    ]
+   ],
+   "ex": [
+    [
+     "Are you coming tonight? — Probably.",
+     "今夜来る？—たぶん行く。"
+    ],
+    [
+     "Maybe I'll join you later.",
+     "もしかしたら後で合流するかも。"
+    ]
+   ],
+   "ng": "誘いに Maybe. とだけ返すと「たぶん行かない」と受け取られることもあります。",
+   "t": "「たぶん」はmaybeでいい？probablyとの違いと使い分け"
+  },
+  {
+   "id": "yoroshiku",
+   "k": 2,
+   "q": "「よろしくお願いします」は英語で？",
+   "a": "Looking forward to working with you.",
+   "lead": "どんな場面でも使える「よろしくお願いします」。英語では「何をよろしくなのか」を言葉にするのがコツです。",
+   "opts": [
+    [
+     "Nice to meet you.",
+     "初対面の「よろしく」"
+    ],
+    [
+     "Looking forward to working with you.",
+     "これから一緒に働く人に"
+    ],
+    [
+     "Thanks in advance.",
+     "頼みごとのメールの最後に"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm Ken. Nice to meet you.",
+     "ケンです。よろしくお願いします。"
+    ],
+    [
+     "Could you check this by Friday? Thanks in advance.",
+     "金曜までに見てもらえますか。よろしくお願いします。"
+    ]
+   ],
+   "ng": "Please treat me well. は直訳すぎて、相手が少し戸惑います。",
+   "t": "「よろしくお願いします」は英語で何て言う？場面別に使える3つの言い方"
+  },
+  {
+   "id": "fine-thank-you",
+   "k": 3,
+   "q": "How are you? に I'm fine, thank you. は変？",
+   "a": "Good, you?",
+   "lead": "学校で習った I'm fine, thank you. And you? は間違いではありませんが、ふだんの会話ではかなり固く聞こえます。",
+   "opts": [
+    [
+     "Good, you?",
+     "いちばん自然な返し方"
+    ],
+    [
+     "Not bad.",
+     "「まあまあ」くらいの軽さ"
+    ],
+    [
+     "Pretty good.",
+     "「けっこういい感じ」"
+    ],
+    [
+     "Can't complain.",
+     "「文句なし」と少しおどけて"
+    ]
+   ],
+   "ex": [
+    [
+     "Hey, how's it going? — Good, you?",
+     "やあ、元気？—元気だよ、そっちは？"
+    ],
+    [
+     "How are you doing? — Not bad. Busy week.",
+     "調子どう？—まあまあ。今週バタバタ。"
+    ]
+   ],
+   "ng": "I'm fine. だけで終えると、言い方によっては「別に…」と不機嫌そうに聞こえることがあります。",
+   "t": "How are you?の返事はI'm fine以外に何がある？ネイティブの4つの返し方"
+  },
+  {
+   "id": "see-you-again",
+   "k": 1,
+   "q": "「またね」は See you again. でいい？",
+   "a": "See you!",
+   "lead": "別れ際に See you again. と言っていませんか。間違いではありませんが、ふだんの「またね」には少し重い言い方です。",
+   "opts": [
+    [
+     "See you!",
+     "いちばん気軽な「またね」"
+    ],
+    [
+     "See you tomorrow.",
+     "次に会う日が決まっているとき"
+    ],
+    [
+     "Hope to see you again.",
+     "次いつ会えるかわからない相手に"
+    ]
+   ],
+   "ex": [
+    [
+     "Bye! See you tomorrow.",
+     "じゃあね、また明日。"
+    ],
+    [
+     "It was great meeting you. Hope to see you again.",
+     "お会いできてよかったです。またどこかで。"
+    ]
+   ],
+   "ng": "毎日会う同僚に See you again. と言うと、しばらく会えないような改まった響きになります。",
+   "t": "「またね」はSee you again？ふだん使いの言い方と使い分け"
+  },
+  {
+   "id": "yabai",
+   "k": 2,
+   "q": "「やばい」は英語で？",
+   "a": "That's crazy.",
+   "lead": "いい意味にも悪い意味にも使える「やばい」。英語では、どっちの「やばい」かで言葉を選びます。",
+   "opts": [
+    [
+     "That's crazy.",
+     "驚いたときの「やばっ」"
+    ],
+    [
+     "That's amazing!",
+     "いい意味の「やばい、すごい」"
+    ],
+    [
+     "I'm in trouble.",
+     "悪い意味の「やばい、困った」"
+    ],
+    [
+     "This is so good.",
+     "食べ物が「やばいうまい」"
+    ]
+   ],
+   "ex": [
+    [
+     "He ran a marathon in under three hours? That's crazy.",
+     "3時間切り？やばっ。"
+    ],
+    [
+     "I forgot my passport. I'm in trouble.",
+     "パスポート忘れた。やばい。"
+    ]
+   ],
+   "ng": "dangerous は本当に危険なときの言葉。「やばい」の訳にすると、相手が心配してしまいます。",
+   "t": "「やばい」は英語で何て言う？いい意味・悪い意味で使える4つの言い方"
+  },
+  {
+   "id": "long-time",
+   "k": 3,
+   "q": "「久しぶり」は Long time no see だけ？",
+   "a": "It's been a while.",
+   "lead": "Long time no see. は通じますが、少しくだけた決まり文句です。相手や場面で言い方を変えてみましょう。",
+   "opts": [
+    [
+     "It's been a while.",
+     "どんな相手にも使える「久しぶり」"
+    ],
+    [
+     "Long time no see.",
+     "友だち同士のくだけた言い方"
+    ],
+    [
+     "Good to see you again.",
+     "再会がうれしい気持ちを込めて"
+    ]
+   ],
+   "ex": [
+    [
+     "Hey, it's been a while! How have you been?",
+     "久しぶり！元気にしてた？"
+    ],
+    [
+     "Good to see you again, Ms. Lee.",
+     "リーさん、お久しぶりです。"
+    ]
+   ],
+   "ng": "How are you? より How have you been? のほうが「会わない間どうしてた？」が伝わります。",
+   "t": "「久しぶり」はLong time no see以外に何て言う？3つの言い方"
+  },
+  {
+   "id": "im-exciting",
+   "k": 1,
+   "q": "「わくわくする」は I'm exciting. でいい？",
+   "a": "I'm excited.",
+   "lead": "「楽しみ！」のつもりで I'm exciting. と言うと、「私って刺激的な人なの」という意味になってしまいます。",
+   "opts": [
+    [
+     "I'm excited.",
+     "自分がわくわくしている"
+    ],
+    [
+     "I can't wait!",
+     "待ちきれない、楽しみ"
+    ],
+    [
+     "It's exciting.",
+     "物事がわくわくさせる"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm so excited about the trip.",
+     "旅行がすごく楽しみ。"
+    ],
+    [
+     "The game was really exciting.",
+     "試合、本当に盛り上がった。"
+    ]
+   ],
+   "ng": "-ed は「（気持ちを）感じている人」、-ing は「（気持ちを）起こさせるもの」です。bored と boring も同じ関係です。",
+   "t": "「わくわくする」はI'm exciting？excitedとの違い"
+  },
+  {
+   "id": "itadakimasu",
+   "k": 2,
+   "q": "「いただきます」は英語で？",
+   "a": "Let's eat.",
+   "lead": "英語には「いただきます」にあたる決まったあいさつはありません。食べはじめの一言は、場面に合わせて選びます。",
+   "opts": [
+    [
+     "Let's eat.",
+     "みんなで食べはじめるときの合図"
+    ],
+    [
+     "This looks delicious.",
+     "作ってくれた人へのひとこと"
+    ],
+    [
+     "Thanks for the meal.",
+     "ごちそうになったときのお礼"
+    ]
+   ],
+   "ex": [
+    [
+     "Okay, everyone's here. Let's eat!",
+     "みんなそろったね。いただきます！"
+    ],
+    [
+     "Wow, this looks delicious. Thank you!",
+     "わあ、おいしそう。いただきます！"
+    ]
+   ],
+   "ng": "I will eat. は「（これから）食べるつもりです」という予定の話に聞こえます。",
+   "t": "「いただきます」は英語で何て言う？食事の場面で使える3つの言い方"
+  },
+  {
+   "id": "sounds-good",
+   "k": 3,
+   "q": "提案に「いいね」と返すなら？",
+   "a": "Sounds good.",
+   "lead": "「6時に駅で待ち合わせよう」と言われたとき。Good. や Yes. だけより自然な返し方があります。",
+   "opts": [
+    [
+     "Sounds good.",
+     "いいね、それでいこう"
+    ],
+    [
+     "Sounds like a plan.",
+     "決まりだね"
+    ],
+    [
+     "I'm in.",
+     "私も参加する"
+    ]
+   ],
+   "ex": [
+    [
+     "Let's meet at the station at six. — Sounds good.",
+     "6時に駅で会おう。—いいね。"
+    ],
+    [
+     "We're going bowling tonight. Wanna come? — I'm in!",
+     "今夜ボウリング行くけど来る？—行く！"
+    ]
+   ],
+   "ng": "Sounds good. の主語 That が省略された形です。メールやチャットでもそのまま使えます。",
+   "t": "提案に「いいね」は英語で？Sounds goodの使い方"
+  },
+  {
+   "id": "have-a-seat",
+   "k": 1,
+   "q": "「座ってください」は Sit down, please. でいい？",
+   "a": "Have a seat.",
+   "lead": "お客さんに Sit down, please. と言うと、please を付けても「座りなさい」という指示に聞こえることがあります。",
+   "opts": [
+    [
+     "Have a seat.",
+     "やわらかく座るようにすすめる"
+    ],
+    [
+     "Please take a seat.",
+     "受付や面接などていねいな場面で"
+    ],
+    [
+     "Feel free to sit anywhere.",
+     "好きな席にどうぞ"
+    ]
+   ],
+   "ex": [
+    [
+     "Come in, have a seat.",
+     "どうぞ入って、座ってください。"
+    ],
+    [
+     "Please take a seat. The doctor will be with you shortly.",
+     "おかけになってお待ちください。まもなく先生が参ります。"
+    ]
+   ],
+   "ng": "Sit down. は先生が生徒に、親が子どもに言うような指示の言い方です。",
+   "t": "「座ってください」はSit down, please？失礼にならない言い方"
+  },
+  {
+   "id": "ganbatte",
+   "k": 2,
+   "q": "「頑張って！」は英語で何て言う？",
+   "a": "Good luck!",
+   "lead": "「頑張って」にぴったり重なる英語はありません。相手の状況によって言い方を変えます。",
+   "opts": [
+    [
+     "Good luck!",
+     "試験や面接の前に"
+    ],
+    [
+     "You've got this!",
+     "きっとできるよ、と背中を押す"
+    ],
+    [
+     "Hang in there.",
+     "つらい状況にいる人に「踏んばって」"
+    ]
+   ],
+   "ex": [
+    [
+     "Good luck on your exam tomorrow!",
+     "明日の試験、頑張ってね！"
+    ],
+    [
+     "I know it's tough, but hang in there.",
+     "大変だと思うけど、踏んばってね。"
+    ]
+   ],
+   "ng": "すでに必死に頑張っている人に Try harder. と言うと「もっと努力しろ」と責めるように聞こえます。",
+   "t": "「頑張って」は英語で？場面別の言い方"
+  },
+  {
+   "id": "my-bad",
+   "k": 3,
+   "q": "軽く「ごめん、私のせい」は？",
+   "a": "My bad.",
+   "lead": "ちょっとしたミスに I'm very sorry. と謝ると、重すぎることがあります。ネイティブは軽く済ませる言い方をよく使います。",
+   "opts": [
+    [
+     "My bad.",
+     "ごめん、私のミス（とても軽い）"
+    ],
+    [
+     "That's on me.",
+     "それは私の責任"
+    ],
+    [
+     "Sorry, I messed up.",
+     "ごめん、やらかした"
+    ]
+   ],
+   "ex": [
+    [
+     "Oops, I sent it to the wrong person. My bad.",
+     "あ、違う人に送っちゃった。ごめん。"
+    ],
+    [
+     "We missed the deadline. That's on me.",
+     "締め切りを逃したのは私の責任です。"
+    ]
+   ],
+   "ng": "My bad. はくだけた言い方なので、仕事で大きなミスをしたときや目上の人には使わないほうが安全です。",
+   "t": "「ごめん、私のせい」は英語で？My badの使い方"
+  },
+  {
+   "id": "free-time",
+   "k": 1,
+   "q": "「趣味は何？」は What's your hobby? でいい？",
+   "a": "What do you do in your free time?",
+   "lead": "初対面で What's your hobby? と聞くと、英語では少しかたく、面接の質問のように聞こえます。",
+   "opts": [
+    [
+     "What do you do in your free time?",
+     "休みの日は何してる？"
+    ],
+    [
+     "What are you into these days?",
+     "最近ハマってることは？"
+    ],
+    [
+     "Do you have any hobbies?",
+     "趣味を聞くならこの形が自然"
+    ]
+   ],
+   "ex": [
+    [
+     "What do you like to do on weekends?",
+     "週末は何をするのが好き？"
+    ],
+    [
+     "I'm really into hiking these days.",
+     "最近ハイキングにハマってる。"
+    ]
+   ],
+   "ng": "英語の hobby は、切手集めや模型づくりのように、時間をかけて取り組むものを指すことが多い言葉です。",
+   "t": "「趣味は何？」はWhat's your hobby？自然な聞き方"
+  },
+  {
+   "id": "shoganai",
+   "k": 2,
+   "q": "「しょうがない」は英語で何て言う？",
+   "a": "Oh well.",
+   "lead": "あきらめや受け入れの気持ちを表す「しょうがない」。英語でも軽さによって言い方が変わります。",
+   "opts": [
+    [
+     "Oh well.",
+     "まあいいか、という軽い「しょうがない」"
+    ],
+    [
+     "It is what it is.",
+     "どうにもならないから受け入れよう"
+    ],
+    [
+     "It can't be helped.",
+     "どうしようもない、やや改まった言い方"
+    ]
+   ],
+   "ex": [
+    [
+     "The concert was canceled? Oh well.",
+     "コンサート中止？まあしょうがないか。"
+    ],
+    [
+     "We lost, but it is what it is.",
+     "負けたけど、しょうがない。"
+    ]
+   ],
+   "ng": "相手の失敗に It can't be helped. と言うと、冷たく突き放したように聞こえることがあります。",
+   "t": "「しょうがない」は英語で？Oh wellとの使い分け"
+  },
+  {
+   "id": "hang-on",
+   "k": 3,
+   "q": "「ちょっと待って」は Wait. でいい？",
+   "a": "Hang on.",
+   "lead": "Wait! だけだと、相手を強く止めるように聞こえることがあります。日常ではもっとやわらかい言い方が使われます。",
+   "opts": [
+    [
+     "Hang on.",
+     "ちょっと待って（くだけた言い方）"
+    ],
+    [
+     "Just a sec.",
+     "ほんの一瞬待って"
+    ],
+    [
+     "Give me a minute.",
+     "少し時間をちょうだい"
+    ]
+   ],
+   "ex": [
+    [
+     "Hang on, I'll get my coat.",
+     "ちょっと待って、コート取ってくる。"
+    ],
+    [
+     "Just a sec, I'm on the phone.",
+     "ちょっと待って、いま電話中。"
+    ]
+   ],
+   "ng": "電話で相手を待たせるときは Could you hold on a moment? がていねいです。",
+   "t": "「ちょっと待って」はWait？自然な言い方3つ"
+  },
+  {
+   "id": "smart",
+   "k": 1,
+   "q": "「スマートだね」は You're smart. でいい？",
+   "a": "You look slim.",
+   "lead": "体型をほめるつもりで You're smart. と言うと、「頭がいいね」という意味に受け取られます。",
+   "opts": [
+    [
+     "You look slim.",
+     "ほっそりして見える"
+    ],
+    [
+     "You look great.",
+     "体型に触れずにほめる無難な言い方"
+    ],
+    [
+     "You're smart.",
+     "頭がいい、賢い"
+    ]
+   ],
+   "ex": [
+    [
+     "You look great! Have you been working out?",
+     "元気そう！運動してるの？"
+    ],
+    [
+     "She's really smart. She solved it in a minute.",
+     "彼女、本当に頭がいい。1分で解いたよ。"
+    ]
+   ],
+   "ng": "体型についての言葉は、ほめ言葉でも気にする人がいます。迷ったら You look great. が安全です。",
+   "t": "「スマート」はsmart？体型と頭の良さの違い"
+  },
+  {
+   "id": "natsukashii",
+   "k": 2,
+   "q": "「懐かしい！」は英語で何て言う？",
+   "a": "That brings back memories.",
+   "lead": "「懐かしい」は日本語では一言ですが、英語では「思い出がよみがえる」と言いかえることが多い言葉です。",
+   "opts": [
+    [
+     "That brings back memories.",
+     "思い出がよみがえる"
+    ],
+    [
+     "I miss those days.",
+     "あのころが恋しい"
+    ],
+    [
+     "This takes me back.",
+     "昔に引き戻される感じ"
+    ]
+   ],
+   "ex": [
+    [
+     "Wow, this song brings back memories.",
+     "わあ、この曲懐かしい。"
+    ],
+    [
+     "Look at this photo. I miss those days.",
+     "この写真見て。あのころが懐かしいな。"
+    ]
+   ],
+   "ng": "nostalgic は形容詞なので、It's so nostalgic. とは言えますが、日常会話では上の言い方のほうがよく使われます。",
+   "t": "「懐かしい」は英語で？nostalgic以外の自然な言い方"
+  },
+  {
+   "id": "no-worries",
+   "k": 3,
+   "q": "「謝らなくていいよ」は？",
+   "a": "No worries.",
+   "lead": "相手に謝られたとき、That's OK. のほかにも、気にしなくていいと伝える言い方があります。",
+   "opts": [
+    [
+     "No worries.",
+     "気にしないで（オーストラリア発祥、今は広く使う）"
+    ],
+    [
+     "It's all good.",
+     "全然問題ないよ"
+    ],
+    [
+     "Don't worry about it.",
+     "本当に気にしなくていいよ"
+    ]
+   ],
+   "ex": [
+    [
+     "Sorry I'm late. — No worries.",
+     "遅れてごめん。—大丈夫だよ。"
+    ],
+    [
+     "Sorry, I forgot to call you back. — It's all good.",
+     "折り返すの忘れてた、ごめん。—全然いいよ。"
+    ]
+   ],
+   "ng": "No problem. もよく使いますが、お礼への返事としても使われるので、謝られたときは No worries. のほうがしっくりきます。",
+   "t": "「気にしないで」は英語で？No worriesの使い方"
+  },
+  {
+   "id": "mansion",
+   "k": 1,
+   "q": "「マンションに住んでいる」は I live in a mansion. でいい？",
+   "a": "I live in an apartment.",
+   "lead": "英語の mansion は「大豪邸」のこと。I live in a mansion. と言うと、プール付きのお屋敷に住んでいると思われます。",
+   "opts": [
+    [
+     "I live in an apartment.",
+     "いわゆる日本のマンション"
+    ],
+    [
+     "I live in a condo.",
+     "分譲マンション（アメリカ）"
+    ],
+    [
+     "I live in a flat.",
+     "イギリス英語での言い方"
+    ]
+   ],
+   "ex": [
+    [
+     "I live in a small apartment near the station.",
+     "駅の近くの小さなマンションに住んでいる。"
+    ],
+    [
+     "They bought a condo downtown.",
+     "彼らは街中に分譲マンションを買った。"
+    ]
+   ],
+   "ng": "apartment は賃貸でも分譲でも使えるので、迷ったらこれで通じます。",
+   "t": "「マンション」はmansion？apartmentとの違い"
+  },
+  {
+   "id": "mendokusai",
+   "k": 2,
+   "q": "「めんどくさい」は英語で何て言う？",
+   "a": "What a pain.",
+   "lead": "「めんどくさい」は口ぐせになりやすい言葉。英語にも、気持ちを軽く吐き出す言い方があります。",
+   "opts": [
+    [
+     "What a pain.",
+     "うわ、めんどう"
+    ],
+    [
+     "It's such a hassle.",
+     "手間がかかってめんどう"
+    ],
+    [
+     "I can't be bothered.",
+     "やる気が起きない（イギリス英語でよく使う）"
+    ]
+   ],
+   "ex": [
+    [
+     "I have to redo the whole thing? What a pain.",
+     "全部やり直し？めんどくさい。"
+    ],
+    [
+     "Cooking every day is such a hassle.",
+     "毎日料理するのってめんどくさい。"
+    ]
+   ],
+   "ng": "人について He's a pain. と言うと「あの人はうっとうしい」とかなり強い悪口になります。",
+   "t": "「めんどくさい」は英語で？ぴったりの言い方3つ"
+  },
+  {
+   "id": "no-way",
+   "k": 3,
+   "q": "「うそでしょ？」は英語で何て言う？",
+   "a": "No way!",
+   "lead": "驚いたときの「うそ！」に Lie! や You're lying. を使うと、本当に「うそつき」と責めることになります。",
+   "opts": [
+    [
+     "No way!",
+     "うそ！信じられない"
+    ],
+    [
+     "Are you serious?",
+     "本気で言ってる？"
+    ],
+    [
+     "You're kidding!",
+     "冗談でしょ？"
+    ]
+   ],
+   "ex": [
+    [
+     "I got the job! — No way! Congrats!",
+     "採用された！—うそ！おめでとう！"
+    ],
+    [
+     "They're getting married? Are you serious?",
+     "あの2人結婚するの？本当に？"
+    ]
+   ],
+   "ng": "You're lying. は相手の言葉を疑って責める強い言い方なので、驚きを表すときには使いません。",
+   "t": "「うそでしょ？」は英語で？驚いたときの言い方"
+  },
+  {
+   "id": "osusume",
+   "k": 2,
+   "q": "「おすすめは？」は英語で何て言う？",
+   "a": "What do you recommend?",
+   "lead": "お店で「おすすめはどれですか」と聞きたいとき。Which is osusume? では通じません。",
+   "opts": [
+    [
+     "What do you recommend?",
+     "いちばん基本の聞き方"
+    ],
+    [
+     "What's good here?",
+     "レストランで気軽に"
+    ],
+    [
+     "Any recommendations?",
+     "人に何かすすめてほしいとき"
+    ]
+   ],
+   "ex": [
+    [
+     "It's my first time here. What do you recommend?",
+     "初めて来たんですが、おすすめは何ですか？"
+    ],
+    [
+     "I'm going to Kyoto next week. Any recommendations?",
+     "来週京都に行くんだけど、おすすめある？"
+    ]
+   ],
+   "ng": "Which is the most delicious? と聞くと、少し大げさで不自然な響きになります。",
+   "t": "「おすすめは？」は英語で？お店で使える聞き方"
+  },
+  {
+   "id": "kawaii",
+   "k": 2,
+   "q": "「かわいい！」は英語で何て言う？",
+   "a": "So cute!",
+   "lead": "何でも「かわいい」と言える日本語と違って、英語では何がかわいいのかで言葉を選びます。",
+   "opts": [
+    [
+     "So cute!",
+     "子ども、動物、小物などに"
+    ],
+    [
+     "That's adorable!",
+     "思わず抱きしめたくなるかわいさ"
+    ],
+    [
+     "You look pretty.",
+     "大人の女性の見た目をほめるとき"
+    ]
+   ],
+   "ex": [
+    [
+     "Look at that puppy! So cute!",
+     "あの子犬見て！かわいい！"
+    ],
+    [
+     "I love your bag. It's adorable.",
+     "そのバッグいいね。すごくかわいい。"
+    ]
+   ],
+   "ng": "大人の男性に cute と言うと、「かっこいい」や「いい感じ」の意味で受け取られることがあります。",
+   "t": "「かわいい」は英語で？cute以外の言い方"
+  }
+ ]
+}

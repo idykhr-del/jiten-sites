@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://naze-sekaishi.pages.dev/sitemap.xml
