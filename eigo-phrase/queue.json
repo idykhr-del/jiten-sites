@@ -767,6 +767,1056 @@
    ],
    "ng": "大人の男性に cute と言うと、「かっこいい」や「いい感じ」の意味で受け取られることがあります。",
    "t": "「かわいい」は英語で？cute以外の言い方"
+  },
+  {
+   "id": "play",
+   "k": 1,
+   "q": "「遊ぶ」は play でいい？",
+   "a": "hang out",
+   "lead": "「今度遊ぼう」を Let's play. と言っていませんか。大人が友だちと会って過ごすときは、play 以外の言い方がふつうです。",
+   "opts": [
+    [
+     "hang out",
+     "友だちとだらだら過ごす（くだけた言い方）"
+    ],
+    [
+     "get together",
+     "会って一緒に時間を過ごす"
+    ],
+    [
+     "go out",
+     "遊びに出かける、外食や飲みに行く"
+    ],
+    [
+     "play",
+     "子どもの遊び、ゲームやスポーツをする"
+    ]
+   ],
+   "ex": [
+    [
+     "Do you want to hang out this weekend?",
+     "今週末、遊ばない？"
+    ],
+    [
+     "We went out for dinner and then saw a movie.",
+     "ご飯を食べてから映画を見て遊んだ。"
+    ]
+   ],
+   "ng": "英語の play は、子どもの遊びやゲーム・スポーツに使う言葉。大人どうしで Let's play. と誘うと「何をして？」と聞き返されそうです。",
+   "t": "「遊ぶ」はplay？大人が友だちと遊ぶときの自然な言い方"
+  },
+  {
+   "id": "majide",
+   "k": 2,
+   "q": "「マジで？」は英語で？",
+   "a": "Seriously?",
+   "lead": "思わず口に出る「マジで？」。英語にも、驚いたときや信じられないときの短い返しがいくつかあります。",
+   "opts": [
+    [
+     "Seriously?",
+     "「マジで？」に一番近い"
+    ],
+    [
+     "Really?",
+     "素直な「本当に？」"
+    ],
+    [
+     "Are you serious?",
+     "「本気で言ってる？」少し強め"
+    ],
+    [
+     "For real?",
+     "くだけた「ガチで？」"
+    ]
+   ],
+   "ex": [
+    [
+     "I got the job. — Seriously? Congrats!",
+     "採用されたよ。—マジで？おめでとう！"
+    ],
+    [
+     "You finished it all in one night? Are you serious?",
+     "一晩で全部終わらせたの？本気で言ってる？"
+    ]
+   ],
+   "ng": "Seriously? は言い方しだいで「ありえない」と呆れているようにも聞こえます。喜ぶ場面では明るいトーンで。",
+   "t": "「マジで？」は英語で何て言う？Seriously?など驚いたときの返し4つ"
+  },
+  {
+   "id": "challenge",
+   "k": 1,
+   "q": "「新しいことにチャレンジする」は challenge でいい？",
+   "a": "try something new",
+   "lead": "日本語の「チャレンジする」は「挑戦してみる」。英語の動詞 challenge は、実は「異議を唱える」「勝負を挑む」が中心です。",
+   "opts": [
+    [
+     "try something new",
+     "新しいことをやってみる"
+    ],
+    [
+     "give it a shot",
+     "「とりあえずやってみる」くだけた言い方"
+    ],
+    [
+     "take on a challenge",
+     "難しいことに挑む（名詞の challenge を使う）"
+    ],
+    [
+     "challenge someone",
+     "人に勝負を挑む、人の意見に異議を唱える"
+    ]
+   ],
+   "ex": [
+    [
+     "I want to try something new this year.",
+     "今年は新しいことにチャレンジしたい。"
+    ],
+    [
+     "I've never surfed before, but I'll give it a shot.",
+     "サーフィンはやったことないけど、チャレンジしてみる。"
+    ]
+   ],
+   "ng": "I challenged the exam. は不自然。試験なら I took the exam. と言います。",
+   "t": "「チャレンジする」はchallenge？英語での自然な言い方"
+  },
+  {
+   "id": "ukeru",
+   "k": 2,
+   "q": "「ウケる」は英語で？",
+   "a": "That's hilarious.",
+   "lead": "友達の話に「ウケる」と返したいとき。funny だけでなく、笑いの大きさで言い方を変えられます。",
+   "opts": [
+    [
+     "That's hilarious.",
+     "大笑いの「めっちゃウケる」"
+    ],
+    [
+     "That's so funny.",
+     "ふつうに「ウケる」"
+    ],
+    [
+     "You crack me up.",
+     "「あなたっていつも笑わせてくれる」"
+    ],
+    [
+     "LOL",
+     "チャットでの「（笑）」"
+    ]
+   ],
+   "ex": [
+    [
+     "My dog stole my sandwich again. — That's hilarious.",
+     "うちの犬、またサンドイッチ盗んだんだよ。—めっちゃウケる。"
+    ],
+    [
+     "You always crack me up.",
+     "あなたってほんと笑わせてくれるよね。"
+    ]
+   ],
+   "ng": "That's interesting. は「興味深い」で、笑ったことは伝わりません。",
+   "t": "「ウケる」は英語で何て言う？hilariousやcrack me upの使い分け"
+  },
+  {
+   "id": "claim",
+   "k": 1,
+   "q": "「クレームを言う」は claim でいい？",
+   "a": "complain",
+   "lead": "お店に文句を言う「クレーム」。英語の claim は「主張する」「請求する」という意味で、苦情には使いません。",
+   "opts": [
+    [
+     "complain",
+     "不満や苦情を言う（動詞）"
+    ],
+    [
+     "make a complaint",
+     "お店や会社に正式に苦情を申し立てる"
+    ],
+    [
+     "claim",
+     "〜だと主張する、保険金などを請求する"
+    ]
+   ],
+   "ex": [
+    [
+     "A customer complained about the noise.",
+     "お客さんから騒音のクレームが来た。"
+    ],
+    [
+     "I'd like to make a complaint about my room.",
+     "部屋のことで苦情を申し上げたいのですが。"
+    ]
+   ],
+   "ng": "He made a claim. は「彼は何かを主張した」「請求した」の意味になり、「クレームをつけた」とは伝わりません。",
+   "t": "「クレーム」はclaim？complainとの違い"
+  },
+  {
+   "id": "gochisousama",
+   "k": 2,
+   "q": "「ごちそうさま」は英語で？",
+   "a": "That was delicious.",
+   "lead": "英語には食後の決まり文句がありません。「おいしかった」「ありがとう」を、相手に合わせて言葉にします。",
+   "opts": [
+    [
+     "That was delicious.",
+     "作ってくれた人に「おいしかった」"
+    ],
+    [
+     "Thanks for dinner.",
+     "ごちそうしてくれた相手に"
+    ],
+    [
+     "I really enjoyed the meal.",
+     "少していねいに、お店やホストに"
+    ]
+   ],
+   "ex": [
+    [
+     "That was delicious. Thanks, Mom.",
+     "ごちそうさま。おいしかったよ、お母さん。"
+    ],
+    [
+     "Thanks for dinner. Next time it's on me.",
+     "ごちそうさまでした。次は私が出しますね。"
+    ]
+   ],
+   "ng": "I'm full. だけだと「お腹いっぱい」という報告で、お礼の気持ちは伝わりません。",
+   "t": "「ごちそうさま」は英語で何て言う？食後に使える自然な3つの言い方"
+  },
+  {
+   "id": "naive",
+   "k": 1,
+   "q": "「彼はナイーブだ」は He's naive. でいい？",
+   "a": "He's sensitive.",
+   "lead": "日本語の「ナイーブ」は「繊細で傷つきやすい」。英語の naive は「世間知らず」「だまされやすい」で、悪口に聞こえやすい言葉です。",
+   "opts": [
+    [
+     "sensitive",
+     "繊細で傷つきやすい"
+    ],
+    [
+     "thin-skinned",
+     "人の言葉にすぐ傷つく（少し批判的）"
+    ],
+    [
+     "naive",
+     "世間知らずで、人を信じすぎる"
+    ]
+   ],
+   "ex": [
+    [
+     "He's really sensitive, so be careful what you say.",
+     "彼はナイーブだから、言い方に気をつけて。"
+    ],
+    [
+     "It was naive of me to believe him.",
+     "彼の言うことを信じるなんて、私が甘かった。"
+    ]
+   ],
+   "ng": "He's naive. は「彼は世間知らずだ」という意味。ほめるつもりで言うと、けなしているように聞こえます。",
+   "t": "「ナイーブ」はnaive？英語では意味が違う理由"
+  },
+  {
+   "id": "itterasshai",
+   "k": 2,
+   "q": "「いってらっしゃい」は英語で？",
+   "a": "Have a good day!",
+   "lead": "英語には「いってらっしゃい」にあたる決まった言葉はありません。相手がどこへ何をしに行くかで一言を選びます。",
+   "opts": [
+    [
+     "Have a good day!",
+     "朝、仕事や学校へ行く人に"
+    ],
+    [
+     "Have fun!",
+     "遊びに出かける人に"
+    ],
+    [
+     "Have a safe trip!",
+     "旅行や出張に行く人に"
+    ],
+    [
+     "See you later!",
+     "軽く見送るときに"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm heading out. — Have a good day!",
+     "行ってきます。—いってらっしゃい！"
+    ],
+    [
+     "We're off to the beach. — Have fun!",
+     "海に行ってくるね。—楽しんできてね！"
+    ]
+   ],
+   "ng": "Go and come back. のような直訳は、見送りのあいさつとしては伝わりません。",
+   "t": "「いってらっしゃい」は英語で何て言う？見送りに使える4つの一言"
+  },
+  {
+   "id": "tension",
+   "k": 1,
+   "q": "「テンション高いね」は High tension? でいい？",
+   "a": "You seem excited!",
+   "lead": "日本語の「テンション」は気分の盛り上がり。英語の tension は「緊張」「ぴりぴりした空気」のことで、意味がほぼ逆です。",
+   "opts": [
+    [
+     "excited",
+     "わくわくして盛り上がっている"
+    ],
+    [
+     "hyper",
+     "はしゃいで落ち着かない（くだけた言い方）"
+    ],
+    [
+     "in a good mood",
+     "機嫌がいい"
+    ],
+    [
+     "tense",
+     "緊張している、張りつめている"
+    ]
+   ],
+   "ex": [
+    [
+     "You seem really excited today. What happened?",
+     "今日テンション高いね。何かあった？"
+    ],
+    [
+     "The kids are so hyper after all that cake.",
+     "ケーキを食べたあと、子どもたちのテンションがすごい。"
+    ]
+   ],
+   "ng": "high tension は「張りつめた緊張」や「高電圧」を思わせ、盛り上がっている意味にはなりません。",
+   "t": "「テンションが高い」はhigh tension？英語での言い方"
+  },
+  {
+   "id": "tadaima",
+   "k": 2,
+   "q": "「ただいま」「おかえり」は英語で？",
+   "a": "I'm home!",
+   "lead": "帰ってきたときの「ただいま」と、迎える「おかえり」。英語では状況を言葉にするだけのシンプルな言い方です。",
+   "opts": [
+    [
+     "I'm home!",
+     "家に帰ったときの「ただいま」"
+    ],
+    [
+     "I'm back.",
+     "ちょっと出かけて戻ったとき"
+    ],
+    [
+     "Welcome home!",
+     "「おかえり」。旅行など留守のあとに特に合う"
+    ],
+    [
+     "How was your day?",
+     "毎日の「おかえり」代わりの声かけ"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm home! — Hey, how was your day?",
+     "ただいま！—おかえり、今日どうだった？"
+    ],
+    [
+     "Welcome home! How was Hawaii?",
+     "おかえり！ハワイどうだった？"
+    ]
+   ],
+   "ng": "I came home. と言うと「帰宅した」という出来事の説明になり、あいさつには聞こえません。",
+   "t": "「ただいま」「おかえり」は英語で何て言う？毎日使える自然な言い方"
+  },
+  {
+   "id": "service",
+   "k": 1,
+   "q": "「これはサービスです」は This is service. でいい？",
+   "a": "It's on the house.",
+   "lead": "お店の「サービス（無料のおまけ）」を英語の service で言っても通じません。英語の service は「接客」や「サービス業」のことです。",
+   "opts": [
+    [
+     "It's on the house.",
+     "お店のおごり（飲食店で）"
+    ],
+    [
+     "It's free.",
+     "無料です（いちばんシンプル）"
+    ],
+    [
+     "It's complimentary.",
+     "ホテルなどで「無料でお付けしています」"
+    ]
+   ],
+   "ex": [
+    [
+     "This dessert is on the house.",
+     "このデザートはサービスです。"
+    ],
+    [
+     "Breakfast is complimentary for all guests.",
+     "朝食は宿泊のお客様全員に無料でご用意しています。"
+    ]
+   ],
+   "ng": "The service here is great. は「ここは接客がいい」という意味。service に「無料」の意味はありません。",
+   "t": "「サービスで（無料で）」は英語で？serviceが通じない理由"
+  },
+  {
+   "id": "sumimasen",
+   "k": 2,
+   "q": "「すみません」は英語で？",
+   "a": "Excuse me.",
+   "lead": "呼びかけ・謝罪・お礼と、日本語の「すみません」は何役もこなします。英語では役割ごとに言葉が分かれます。",
+   "opts": [
+    [
+     "Excuse me.",
+     "呼びかけ、前を通るとき"
+    ],
+    [
+     "I'm sorry.",
+     "謝るとき"
+    ],
+    [
+     "Thank you.",
+     "お礼の「すみません」はこちら"
+    ],
+    [
+     "Excuse me?",
+     "聞き返すとき（主にアメリカ）"
+    ]
+   ],
+   "ex": [
+    [
+     "Excuse me, is this seat taken?",
+     "すみません、この席空いてますか？"
+    ],
+    [
+     "You didn't have to do that. Thank you.",
+     "わざわざすみません。ありがとうございます。"
+    ]
+   ],
+   "ng": "お礼のつもりで I'm sorry. と言うと、何か悪いことをしたのかと思われます。",
+   "t": "「すみません」は英語で何て言う？呼びかけ・謝罪・お礼の使い分け"
+  },
+  {
+   "id": "consent",
+   "k": 1,
+   "q": "「コンセント」は consent でいい？",
+   "a": "outlet",
+   "lead": "壁の「コンセント」を consent と言うと通じません。英語の consent は「同意」という意味です。",
+   "opts": [
+    [
+     "outlet",
+     "壁のコンセント（アメリカ）"
+    ],
+    [
+     "socket",
+     "壁のコンセント（イギリス）"
+    ],
+    [
+     "plug",
+     "差しこむ側のプラグ"
+    ],
+    [
+     "consent",
+     "同意、承諾"
+    ]
+   ],
+   "ex": [
+    [
+     "Is there an outlet near my seat?",
+     "席の近くにコンセントありますか？"
+    ],
+    [
+     "Can I plug my phone in here?",
+     "ここでスマホを充電してもいいですか？"
+    ]
+   ],
+   "ng": "Where is the consent? と聞くと「同意はどこ？」となって、話がかみ合いません。",
+   "t": "「コンセント」はconsent？outletとsocketの違い"
+  },
+  {
+   "id": "tanoshimi",
+   "k": 2,
+   "q": "「楽しみ！」は英語で？",
+   "a": "I'm looking forward to it.",
+   "lead": "週末の予定や旅行が「楽しみ」。英語では、これから起きることへの期待を表す言い方を使います。",
+   "opts": [
+    [
+     "I'm looking forward to it.",
+     "定番の「楽しみにしています」"
+    ],
+    [
+     "I can't wait!",
+     "「待ちきれない！」気持ちが強め"
+    ],
+    [
+     "It should be fun.",
+     "「楽しくなりそう」と軽く"
+    ]
+   ],
+   "ex": [
+    [
+     "See you at the party on Saturday. — I'm looking forward to it.",
+     "土曜のパーティーでね。—楽しみにしてる。"
+    ],
+    [
+     "We're going to Okinawa next week. I can't wait!",
+     "来週沖縄に行くんだ。楽しみすぎる！"
+    ]
+   ],
+   "ng": "I'm looking forward to see you. は間違い。to のあとは seeing you と -ing 形にします。",
+   "t": "「楽しみ！」は英語で何て言う？looking forward toとcan't waitの違い"
+  },
+  {
+   "id": "cunning",
+   "k": 1,
+   "q": "「カンニングする」は cunning でいい？",
+   "a": "cheat on a test",
+   "lead": "テストの「カンニング」は和製英語です。英語の cunning は「ずる賢い」という形容詞で、行為そのものは cheat を使います。",
+   "opts": [
+    [
+     "cheat on a test",
+     "テストでカンニングする（cheat in an exam とも）"
+    ],
+    [
+     "copy someone's answers",
+     "人の答えを写す"
+    ],
+    [
+     "cunning",
+     "ずる賢い（形容詞）"
+    ]
+   ],
+   "ex": [
+    [
+     "He got caught cheating on the final exam.",
+     "彼は期末試験でカンニングして見つかった。"
+    ],
+    [
+     "Don't copy my answers!",
+     "私の答え、写さないで！"
+    ]
+   ],
+   "ng": "cheat on のあとに人が来ると「浮気する」の意味になります。He cheated on her. は「彼は彼女を裏切って浮気した」です。",
+   "t": "「カンニング」はcunning？cheatとの違い"
+  },
+  {
+   "id": "zannen",
+   "k": 2,
+   "q": "「残念」は英語で？",
+   "a": "That's a shame.",
+   "lead": "相手の予定が流れたときの「残念だね」。英語では、相手に寄り添う言い方と、自分ががっかりした言い方を分けます。",
+   "opts": [
+    [
+     "That's a shame.",
+     "相手の話に「それは残念」"
+    ],
+    [
+     "That's too bad.",
+     "同じく「残念だね」"
+    ],
+    [
+     "What a bummer.",
+     "くだけた「あーあ、残念」"
+    ],
+    [
+     "I'm disappointed.",
+     "自分ががっかりしたとき"
+    ]
+   ],
+   "ex": [
+    [
+     "I can't make it tonight. — Oh, that's a shame.",
+     "今夜行けなくなっちゃった。—えー、残念。"
+    ],
+    [
+     "The concert got canceled? What a bummer.",
+     "ライブ中止になったの？残念すぎる。"
+    ]
+   ],
+   "ng": "Too bad. とだけ素っ気なく言うと、「自業自得でしょ」と突き放す意味にもなります。",
+   "t": "「残念」は英語で何て言う？shameとtoo badの使い分けと注意点"
+  },
+  {
+   "id": "sign",
+   "k": 1,
+   "q": "「サインください」は Sign, please. でいい？",
+   "a": "Can I have your autograph?",
+   "lead": "名詞の sign は「標識」「合図」のこと。有名人のサインと、書類のサインでも単語が変わります。",
+   "opts": [
+    [
+     "autograph",
+     "有名人にもらうサイン"
+    ],
+    [
+     "signature",
+     "書類やカードの署名"
+    ],
+    [
+     "sign here",
+     "「ここに署名して」（sign は動詞で使う）"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm a huge fan. Can I have your autograph?",
+     "大ファンです。サインもらえますか？"
+    ],
+    [
+     "Could you sign here, please?",
+     "こちらにサインをお願いします。"
+    ]
+   ],
+   "ng": "Sign, please. だと、何に署名するのか伝わらず命令のようにも聞こえます。書類なら Could you sign here? と動詞で言いましょう。",
+   "t": "「サインください」は英語で？autographとsignatureの違い"
+  },
+  {
+   "id": "wakaru",
+   "k": 2,
+   "q": "共感の「わかる〜」は英語で？",
+   "a": "I know the feeling.",
+   "lead": "「わかる〜、それあるよね」と共感したいとき。I understand. でも間違いではありませんが、気持ちに寄り添う言い方があります。",
+   "opts": [
+    [
+     "I know the feeling.",
+     "同じ経験があって「わかる」"
+    ],
+    [
+     "I can totally relate.",
+     "「すごく共感できる」"
+    ],
+    [
+     "Tell me about it.",
+     "愚痴に「ほんとそれ」"
+    ],
+    [
+     "I get it.",
+     "「（言いたいことは）わかるよ」"
+    ]
+   ],
+   "ex": [
+    [
+     "I always forget people's names. — I know the feeling.",
+     "人の名前すぐ忘れちゃうんだよね。—わかる〜。"
+    ],
+    [
+     "Mondays are the worst. — Tell me about it.",
+     "月曜って最悪だよね。—ほんとそれ。"
+    ]
+   ],
+   "ng": "Tell me about it. は「詳しく教えて」ではなく「よくわかるよ」という意味です。文字どおりに受け取らないように。",
+   "t": "共感の「わかる〜」は英語で何て言う？I know the feelingなど4つ"
+  },
+  {
+   "id": "no-thank-you",
+   "k": 1,
+   "q": "断るときの「結構です」は英語で？",
+   "a": "No, thank you.",
+   "lead": "「結構です」は、断るときにも「それでいいです」と認めるときにも使えます。英語では言い方がはっきり分かれます。",
+   "opts": [
+    [
+     "No, thank you.",
+     "ていねいに断る基本形"
+    ],
+    [
+     "I'm good, thanks.",
+     "「大丈夫です」くだけた断り方"
+    ],
+    [
+     "That's fine.",
+     "「それで結構です」とOKする"
+    ]
+   ],
+   "ex": [
+    [
+     "Would you like some more coffee? — No, thank you.",
+     "コーヒーのおかわりはいかがですか？—結構です。"
+    ],
+    [
+     "Do you need a bag? — I'm good, thanks.",
+     "袋はご入用ですか？—大丈夫です。"
+    ]
+   ],
+   "ng": "断るつもりで Thank you. とだけ返すと、「ありがとう、いただきます」と受け取られることがあります。断るときは No を入れると確実です。",
+   "t": "「結構です」は英語で？断るときとOKするときの言い方"
+  },
+  {
+   "id": "chotto",
+   "k": 2,
+   "q": "断るときの「ちょっと…」は英語で？",
+   "a": "I'm afraid I can't.",
+   "lead": "誘いを「ちょっと…」と濁して断るのは日本語ならでは。英語では、やわらかくても「行けない」ことははっきり伝えます。",
+   "opts": [
+    [
+     "I'm afraid I can't.",
+     "ていねいに断る"
+    ],
+    [
+     "I'd love to, but I can't.",
+     "行きたい気持ちを見せつつ"
+    ],
+    [
+     "Maybe another time.",
+     "「また今度」と含みを残す"
+    ],
+    [
+     "It's not really my thing.",
+     "「あまり好みじゃなくて」"
+    ]
+   ],
+   "ex": [
+    [
+     "Can you come on Friday? — I'm afraid I can't.",
+     "金曜来られる？—ちょっと難しいです。"
+    ],
+    [
+     "Karaoke? I'd love to, but I can't tonight. Maybe another time.",
+     "カラオケ？行きたいけど今夜はちょっと…。また今度ね。"
+    ]
+   ],
+   "ng": "A little... と言葉を濁しても、英語では断っていることが伝わりません。",
+   "t": "断るときの「ちょっと…」は英語で何て言う？角が立たない断り方4つ"
+  },
+  {
+   "id": "my-pleasure",
+   "k": 3,
+   "q": "My pleasure. と With pleasure. はどう違う？",
+   "a": "My pleasure.",
+   "lead": "どちらも「喜んで」ですが、返す場面が違います。お礼を言われたら My pleasure.、頼まれごとを引き受けるなら With pleasure. です。",
+   "opts": [
+    [
+     "My pleasure.",
+     "お礼に「どういたしまして、こちらこそ」"
+    ],
+    [
+     "With pleasure.",
+     "頼まれて「喜んで（やります）」"
+    ],
+    [
+     "Happy to help.",
+     "お礼に「役に立ててよかった」"
+    ]
+   ],
+   "ex": [
+    [
+     "Thank you so much for dinner. — My pleasure.",
+     "ごちそうさまでした。—どういたしまして。"
+    ],
+    [
+     "Could you pass this message on to Tom? — With pleasure.",
+     "トムに伝言をお願いできますか？—喜んで。"
+    ]
+   ],
+   "ng": "My pleasure. はお礼への返事として使うのがふつう。頼まれた時点で返すなら With pleasure. か Sure. のほうが自然です。",
+   "t": "「My pleasure」と「With pleasure」の違いは？使い分けを解説"
+  },
+  {
+   "id": "im-down",
+   "k": 3,
+   "q": "誘われて「行く行く！」と返すなら？",
+   "a": "I'm down.",
+   "lead": "友達の誘いに「乗った！」と返すとき、ネイティブがよく使うのが I'm down. です。主にアメリカのくだけた言い方です。",
+   "opts": [
+    [
+     "I'm down.",
+     "くだけた「乗った！」"
+    ],
+    [
+     "I'm in.",
+     "「参加する」"
+    ],
+    [
+     "Count me in.",
+     "「私も入れて」"
+    ]
+   ],
+   "ex": [
+    [
+     "Pizza tonight? — I'm down.",
+     "今夜ピザどう？—行く行く！"
+    ],
+    [
+     "I'm down for a movie this weekend.",
+     "今週末、映画ならいいよ。"
+    ]
+   ],
+   "ng": "I'm feeling down. は「落ち込んでいる」。feeling が入ると意味が逆になるので注意。",
+   "t": "I'm down.の意味は？誘いに「行く！」と返すネイティブ表現"
+  },
+  {
+   "id": "fair-enough",
+   "k": 3,
+   "q": "「まあ、それもそうだね」は英語で？",
+   "a": "Fair enough.",
+   "lead": "相手の言い分を聞いて「それなら仕方ないね」「たしかに」と納得するときの一言。英語では短く返せます。",
+   "opts": [
+    [
+     "Fair enough.",
+     "「それなら、まあいいか」と納得する"
+    ],
+    [
+     "That makes sense.",
+     "「なるほど、筋が通ってる」"
+    ],
+    [
+     "Good point.",
+     "「たしかに、いいところに気づいたね」"
+    ]
+   ],
+   "ex": [
+    [
+     "I can't come tonight. I have to get up early tomorrow. — Fair enough.",
+     "今夜は行けない、明日早いんだ。—それならしょうがないね。"
+    ],
+    [
+     "We should leave early to beat the traffic. — Good point.",
+     "渋滞の前に早めに出たほうがいいよ。—たしかに。"
+    ]
+   ],
+   "ng": "Fair enough. は「大賛成」ではなく「理屈はわかった」くらいの温度感。とくにイギリスでよく使われます。",
+   "t": "「それもそうだね」は英語で？Fair enoughの使い方"
+  },
+  {
+   "id": "same-here",
+   "k": 3,
+   "q": "「私も」と軽く返すなら？",
+   "a": "Same here.",
+   "lead": "「疲れた」「私も」のような軽い同意には、Me too. のほかに Same here. もよく使われます。",
+   "opts": [
+    [
+     "Same here.",
+     "「こっちも同じ」"
+    ],
+    [
+     "Me too.",
+     "定番の「私も」"
+    ],
+    [
+     "Me neither.",
+     "否定に「私も〜ない」"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm so tired. — Same here.",
+     "めっちゃ疲れた。—私も。"
+    ],
+    [
+     "I'll have a coffee. — Same here, please.",
+     "コーヒーにします。—私も同じのをお願いします。"
+    ]
+   ],
+   "ng": "I don't like it. — Me too. は誤り。否定の文に同意するときは Me neither. です。",
+   "t": "Same here.の意味は？Me too.との違いと「私も」の返し方"
+  },
+  {
+   "id": "up-to-you",
+   "k": 3,
+   "q": "「任せるよ」「どっちでもいいよ」は英語で？",
+   "a": "It's up to you.",
+   "lead": "「どっちにする？」と聞かれて決めるのを相手にゆだねたいとき。I don't care. よりやわらかい言い方があります。",
+   "opts": [
+    [
+     "It's up to you.",
+     "「あなたが決めていいよ」"
+    ],
+    [
+     "Your call.",
+     "「判断は任せた」短くくだけた言い方"
+    ],
+    [
+     "I'm easy.",
+     "「こっちはどれでもいいよ」くだけた言い方"
+    ],
+    [
+     "Either is fine.",
+     "2つのうち「どっちでも大丈夫」"
+    ]
+   ],
+   "ex": [
+    [
+     "Pizza or sushi? — Up to you.",
+     "ピザと寿司、どっちにする？—任せるよ。"
+    ],
+    [
+     "Should we take a taxi or walk? — Your call.",
+     "タクシーにする？歩く？—決めていいよ。"
+    ]
+   ],
+   "ng": "I don't care. は言い方によって「どうでもいい」と投げやりに聞こえることがあります。",
+   "t": "「任せるよ」は英語で？It's up to youの使い方"
+  },
+  {
+   "id": "my-treat",
+   "k": 3,
+   "q": "「ここは私がおごるよ」は？",
+   "a": "It's my treat.",
+   "lead": "食事やお茶をごちそうするときの「おごるよ」。treat を名詞で使った It's my treat. が定番です。",
+   "opts": [
+    [
+     "It's my treat.",
+     "「私のおごり」"
+    ],
+    [
+     "It's on me.",
+     "くだけた「ここは私が」"
+    ],
+    [
+     "I'll take care of the bill.",
+     "さりげなく「払っておくね」"
+    ],
+    [
+     "Let's split the bill.",
+     "割り勘にしよう"
+    ]
+   ],
+   "ex": [
+    [
+     "Let's get lunch. It's my treat.",
+     "お昼行こう。私のおごりで。"
+    ],
+    [
+     "Put your wallet away. Dinner's on me.",
+     "財布しまって。夕飯は私が出すよ。"
+    ]
+   ],
+   "ng": "It's my treatment. と言うと「私の治療」になってしまいます。おごりは treat です。",
+   "t": "It's my treat.の意味は？「おごるよ」を英語で言う4つの表現"
+  },
+  {
+   "id": "no-big-deal",
+   "k": 3,
+   "q": "「大したことないよ」は英語で？",
+   "a": "It's no big deal.",
+   "lead": "お礼や謝罪に「気にしないで、大したことじゃないから」と返すときの決まり文句です。No があるかないかで意味が変わるので注意。",
+   "opts": [
+    [
+     "It's no big deal.",
+     "「大したことないよ」と軽く流す"
+    ],
+    [
+     "No biggie.",
+     "さらにくだけた「全然いいよ」"
+    ],
+    [
+     "Don't make a big deal out of it.",
+     "「大げさにしないで」"
+    ]
+   ],
+   "ex": [
+    [
+     "Thanks for covering my shift. — It's no big deal.",
+     "シフト代わってくれてありがとう。—大したことないよ。"
+    ],
+    [
+     "I just got a small cut. Don't make a big deal out of it.",
+     "ちょっと切っただけだから、大げさにしないで。"
+    ]
+   ],
+   "ng": "No をつけずに Big deal. とだけ言うと、「だから何？」という皮肉に聞こえます。",
+   "t": "「大したことないよ」は英語で？No big dealとBig dealの違い"
+  },
+  {
+   "id": "heads-up",
+   "k": 3,
+   "q": "「前もって知らせておくね」は？",
+   "a": "Just a heads-up.",
+   "lead": "予定の変更などを先に伝えておきたいとき、ネイティブは a heads-up をよく使います。くだけた言い方です。",
+   "opts": [
+    [
+     "Just a heads-up.",
+     "軽い「一応伝えておくね」"
+    ],
+    [
+     "Thanks for the heads-up.",
+     "「知らせてくれてありがとう」"
+    ],
+    [
+     "I wanted to let you know...",
+     "少していねいに"
+    ],
+    [
+     "FYI",
+     "メールで「ご参考まで」"
+    ]
+   ],
+   "ex": [
+    [
+     "Just a heads-up, the meeting moved to 3.",
+     "一応伝えておくね、会議3時に変わったよ。"
+    ],
+    [
+     "Thanks for the heads-up. I'll be there.",
+     "教えてくれてありがとう。行くね。"
+    ]
+   ],
+   "ng": "Heads up! と一言だけ叫ぶと、「危ない、気をつけて！」という警告になります。",
+   "t": "a heads-upの意味は？「前もって知らせておくね」のネイティブ表現"
+  },
+  {
+   "id": "it-depends",
+   "k": 3,
+   "q": "「場合によるかな」は英語で？",
+   "a": "It depends.",
+   "lead": "すぐに「はい」「いいえ」で答えられない質問に「時と場合によるね」と返すときの一言です。",
+   "opts": [
+    [
+     "It depends.",
+     "「場合による」の基本形"
+    ],
+    [
+     "It depends on ___.",
+     "「〜による」と条件を続ける"
+    ],
+    [
+     "Depends.",
+     "会話でさらに短く"
+    ]
+   ],
+   "ex": [
+    [
+     "Do you cook every day? — It depends. If I get home early, I do.",
+     "毎日料理するの？—日によるかな。早く帰れたらする。"
+    ],
+    [
+     "How long does it take to get there? — It depends on the traffic.",
+     "そこまでどれくらいかかる？—道の混み具合によるね。"
+    ]
+   ],
+   "ng": "It depends. だけで止めると、答えをはぐらかしているように聞こえることも。何によるのかを続けると親切です。",
+   "t": "「場合による」は英語で？It dependsの使い方"
+  },
+  {
+   "id": "take-care",
+   "k": 3,
+   "q": "別れ際の Take care. ってどういう意味？",
+   "a": "Take care.",
+   "lead": "別れ際によく聞く Take care.。「気をつけて」だけでなく、「元気でね」「じゃあね」くらいの軽いあいさつです。",
+   "opts": [
+    [
+     "Take care.",
+     "「元気でね」「じゃあね」"
+    ],
+    [
+     "Take care of yourself.",
+     "「体に気をつけてね」より気持ちを込めて"
+    ],
+    [
+     "Take it easy.",
+     "くだけた「じゃあね」（主にアメリカ）"
+    ]
+   ],
+   "ex": [
+    [
+     "See you next week. — Take care!",
+     "また来週ね。—じゃあね！"
+    ],
+    [
+     "Get some rest and take care of yourself.",
+     "ゆっくり休んで、体に気をつけてね。"
+    ]
+   ],
+   "ng": "Take care of it. は「それ、対処しておいて」の意味。of をつけると別の表現になります。",
+   "t": "Take care.の意味は？別れ際に使うときのニュアンスと使い分け"
   }
  ]
 }
