@@ -183,7 +183,11 @@ function search(t){
 }
 const PG={about:['運営者情報',['「それ英語で何て言う？」は、日常のひとことや流行りの言葉を英語でどう言うかを、1記事1フレーズで紹介する英会話ブログです。','教科書どおりの英語と、実際の会話で使われる英語のちがい、日本人が間違えやすいポイントを、例文つきでわかりやすく説明しています。','運営者のリュウトは、日常で使える英語をInstagramでも発信しています。記事の内容に誤りがあれば修正します。']],
 privacy:['プライバシーポリシー',['当サイトでは現在、アクセス解析ツールや広告配信サービスは使用していません。お名前やメールアドレスなどの個人情報を集めるフォームもありません。','今後、アクセス解析や広告を導入する場合は、その内容（使用するサービス、クッキーの利用、データの扱い）をこのページに記載します。','記事の内容は正確さに努めていますが、内容によって生じた損害について責任を負いかねます。記事の文章の無断転載はご遠慮ください。']]};
-function info(k){const [t,ps]=PG[k];nav(-1);app.innerHTML=crumbs(esc(t))+`<div class="lay"><article class="art"><h1>${esc(t)}</h1>${ps.map(x=>`<p>${esc(x)}</p>`).join('')}</article>${side()}</div>`}
+// お問い合わせフォームのURL（Googleフォームの「送信」→リンクで出るURL）。空のあいだは何も表示しない。
+const CONTACT='';
+if(CONTACT){PG.privacy[1][0]='当サイトでは現在、アクセス解析ツールや広告配信サービスは使用していません。';PG.privacy[1].splice(1,0,'お問い合わせフォーム（Googleフォームを使用）で送っていただいた内容は、お返事と記事の修正のためだけに使い、ほかの目的には使いません。')}
+const CTA=()=>CONTACT?`<h2>お問い合わせ</h2><p>記事の誤りのご指摘やご感想は、<a href="${esc(CONTACT)}" target="_blank" rel="noopener">お問い合わせフォーム</a>からお送りください。</p>`:'';
+function info(k){const [t,ps]=PG[k];nav(-1);app.innerHTML=crumbs(esc(t))+`<div class="lay"><article class="art"><h1>${esc(t)}</h1>${ps.map(x=>`<p>${esc(x)}</p>`).join('')}${k==='about'?CTA():''}</article>${side()}</div>`}
 function route(){let h=location.hash.slice(1);if(!h||/^(s\d|o\d)$/.test(h))h=window.ROUTE||'home';
   if(h.startsWith('p-'))page(h.slice(2));else if(h.startsWith('c-'))home(+h.slice(2));else if(PG[h])info(h);else if(h.startsWith('q=')&&!S)search(decodeURIComponent(h.slice(2)));else home(0);if(!S)scrollTo(0,0)}
 const sf=document.querySelector('.sch');if(sf)sf.onsubmit=e=>{e.preventDefault();const v=sf.querySelector('input').value;if(S)search(v);else location.hash='q='+encodeURIComponent(v);return false};
