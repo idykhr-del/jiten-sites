@@ -2,39 +2,6 @@
  "note": "未公開の記事。tools/publish_next.py で先頭から1本ずつ data.json へ移す",
  "items": [
   {
-   "id": "maybe",
-   "k": 1,
-   "q": "「たぶん」は maybe でいい？",
-   "a": "Probably.",
-   "lead": "「たぶん行く」を I maybe go. と言っていませんか。maybe と probably は、どれくらい確かかがかなり違います。",
-   "opts": [
-    [
-     "Probably.",
-     "8割くらい「たぶん」"
-    ],
-    [
-     "Maybe.",
-     "5割くらい「もしかしたら」"
-    ],
-    [
-     "I doubt it.",
-     "2割くらい「たぶんないかな」"
-    ]
-   ],
-   "ex": [
-    [
-     "Are you coming tonight? — Probably.",
-     "今夜来る？—たぶん行く。"
-    ],
-    [
-     "Maybe I'll join you later.",
-     "もしかしたら後で合流するかも。"
-    ]
-   ],
-   "ng": "誘いに Maybe. とだけ返すと「たぶん行かない」と受け取られることもあります。",
-   "t": "「たぶん」はmaybeでいい？probablyとの違いと使い分け"
-  },
-  {
    "id": "yoroshiku",
    "k": 2,
    "q": "「よろしくお願いします」は英語で？",
