@@ -82,6 +82,11 @@ for (const pg of pages) {
 }
 const today = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(dir, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-  pages.filter(p => !p.empty && !['about', 'privacy'].includes(p.r)).map(p => `  <url><loc>${base + p.p}</loc><lastmod>${p.date || today}</lastmod></url>`).join('\n') + `\n</urlset>\n`);
+  pages.filter(p => !p.empty && !['about', 'privacy'].includes(p.r)).map(p => `  <url><loc>${base + p.p}</loc><lastmod>${p.date || today}</lastmod></url>`).join('\n') + (site === 'naze-sekaishi' ? `\n  <url><loc>${base}/quiz/</loc><lastmod>${today}</lastmod></url>` : '') + `\n</urlset>\n`);
 fs.writeFileSync(path.join(dir, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`);
+// クイズ（公開済みの記事だけから作る）も作り直し、サイトマップに載せる
+if (site === 'naze-sekaishi') {
+  const r = require('child_process').spawnSync('python3', [path.join(__dirname, 'build_quiz.py')], { stdio: 'inherit' });
+  if (r.status !== 0) { console.error('build_quiz.py failed'); process.exit(1); }
+}
 console.log(`built ${pages.length} pages for ${site} (${base})`);

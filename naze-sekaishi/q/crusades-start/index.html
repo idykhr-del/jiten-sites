@@ -123,6 +123,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #e8a3
   <li><a href="/c/ancient/" data-n="古代">古代</a></li><li><a href="/c/medieval/" data-n="中世">中世</a></li><li><a href="/c/early-modern/" data-n="近世">近世</a></li>
   <li><a href="/c/modern-europe/" data-n="近代ヨーロッパ">近代ヨーロッパ</a></li><li><a href="/c/asia/" data-n="アジア">アジア</a></li>
   <li><a href="/nenpyo/" data-n="nenpyo">つながり年表</a></li>
+  <li><a href="/quiz/">クイズ</a></li>
 </ul></nav>
 <main class="in" id="app"><div class="bc"><span><a href="/">ホーム</a></span><span><a href="/c/medieval/">中世</a></span><span>なぜ十字軍は始まったのか？</span></div><div class="lay"><article class="art">
     <div class="meta"><span class="cat">中世</span><time>公開日 2026.12.14</time></div>
@@ -151,9 +152,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #e8a3
     <section><h3>新着記事</h3><ul class="nw"><li><a href="/q/crusades-start/"><div class="ey c2" aria-hidden="true"><span class="lb">十字軍</span><span class="tt">なぜ十字軍は始まったのか？</span><span class="yr">1099</span></div><span>なぜ十字軍は始まったのか？</span></a></li><li><a href="/q/west-rome-fall/"><div class="ey " aria-hidden="true"><span class="lb">ローマ帝国</span><span class="tt">なぜ西ローマ帝国は滅びたのか？</span><span class="yr">476</span></div><span>なぜ西ローマ帝国は滅びたのか？</span></a></li><li><a href="/q/napoleon-emperor/"><div class="ey c3" aria-hidden="true"><span class="lb">ナポレオン</span><span class="tt">なぜナポレオンは皇帝になれたのか？</span><span class="yr">1804</span></div><span>なぜナポレオンは皇帝になれたのか？</span></a></li><li><a href="/q/louis16-execution/"><div class="ey c2" aria-hidden="true"><span class="lb">フランス革命</span><span class="tt">なぜルイ16世は処刑されたのか？</span><span class="yr">1793</span></div><span>なぜルイ16世は処刑されたのか？</span></a></li><li><a href="/q/france-revolution/"><div class="ey " aria-hidden="true"><span class="lb">フランス革命</span><span class="tt">なぜフランス革命は起きたのか？</span><span class="yr">1789</span></div><span>なぜフランス革命は起きたのか？</span></a></li></ul></section>
     <section><h3>カテゴリー</h3><ul><li><a href="/c/ancient/">古代（1）</a></li><li><a href="/c/medieval/">中世（1）</a></li><li><a href="/c/modern-europe/">近代ヨーロッパ（3）</a></li></ul></section>
     <section><a class="bn" href="/nenpyo/">つながり年表<small>出来事どうしの「だから」を一覧で</small></a></section>
+    <section><a class="bn" href="/quiz/">因果関係クイズ<small>記事の内容を4択で確かめる</small></a></section>
   </aside></div></main>
 <footer class="ft"><div class="in">
-  <ul><li><a href="/">トップ</a></li><li><a href="/nenpyo/">つながり年表</a></li><li><a href="/about/">このサイトについて</a></li><li><a href="/privacy/">プライバシーポリシー</a></li></ul>
+  <ul><li><a href="/">トップ</a></li><li><a href="/nenpyo/">つながり年表</a></li><li><a href="/quiz/">因果関係クイズ</a></li><li><a href="/about/">このサイトについて</a></li><li><a href="/privacy/">プライバシーポリシー</a></li></ul>
   © 2026 なぜで読む世界史
 </div></footer>
 <a class="totop" href="/" aria-label="ページの先頭へ" onclick="scrollTo({top:0});return false">▲</a>
@@ -177,6 +179,7 @@ function side(){
     <section><h3>新着記事</h3><ul class="nw">${nw.map(a=>`<li><a href="${U.q(a.id)}">${ey(a,idx(a))}<span>${esc(a.q)}</span></a></li>`).join('')}</ul></section>
     <section><h3>カテゴリー</h3><ul>${CATS.map(c=>[c,D.articles.filter(a=>a.cat===c).length]).filter(x=>x[1]).map(([c,n])=>`<li><a href="${esc(U.c(c))}">${esc(c)}（${n}）</a></li>`).join('')}</ul></section>
     <section><a class="bn" href="${U.nenpyo()}">つながり年表<small>出来事どうしの「だから」を一覧で</small></a></section>
+    <section><a class="bn" href="/quiz/">因果関係クイズ<small>記事の内容を4択で確かめる</small></a></section>
   </aside>`;
 }
 const crumbs=(...x)=>`<div class="bc"><span><a href="${U.home()}">ホーム</a></span>${x.map(t=>`<span>${t}</span>`).join('')}</div>`;

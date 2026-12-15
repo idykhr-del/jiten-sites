@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>世界史 因果関係クイズ｜なぜで読む世界史</title>
+<link rel="canonical" href="https://naze-sekaishi.pages.dev/quiz/">
+<meta name="description" content="高校世界史の出来事の「きっかけ」と「その後」を問う4択・2択の問題集。分野別に10問ずつ解けます。">
+<style>
+:root{color-scheme:light;--ink:#222;--sub:#555;--mute:#888;--line:#d5d9de;--pane:#f4f5f7;--key:#1a56b0;--key-d:#144590;--key-l:#eef3fb;--ok:#1d7a3e;--ok-l:#edf7f0;--ng:#c62f2f;--ng-l:#fcefef}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.65 "Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic Medium","YuGothic",Meiryo,"Noto Sans JP",sans-serif}
+a{color:var(--key)}
+.in{max-width:680px;margin:0 auto;padding:0 16px}
+.hd{background:var(--key);color:#fff}
+.hd .in{display:flex;align-items:center;justify-content:space-between;height:52px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:#fff}
+.logo .mk{width:24px;height:24px;background:#fff;color:var(--key);display:grid;place-items:center;font-size:13px;font-weight:bold}
+.logo .nm{font-weight:bold;font-size:15px}
+.hd .sub{font-size:13px;color:#dbe6f7}
+.sbar{background:#f0f4fa;border-bottom:1px solid #d3deee;font-size:12px;color:#4a5a70}
+.sbar .in{display:flex;gap:14px;height:32px;align-items:center;overflow-x:auto;white-space:nowrap}
+.sbar i{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:-1px}
+.tag{display:inline-block;color:#fff;font-size:12px;font-weight:bold;line-height:1;padding:5px 8px;border-radius:2px;white-space:nowrap}
+.hero{background:#f0f4fa;border-bottom:1px solid #d3deee;padding:22px 16px 20px;margin:0 -16px 6px}
+.hero h1{margin:0 0 6px}
+.hero .lead{margin:0}
+.hero .num{display:flex;gap:22px;margin:14px 0 0;font-size:13px;color:var(--sub)}
+.hero .num b{font-size:22px;color:var(--key);margin-right:3px;font-variant-numeric:tabular-nums}
+main{padding-bottom:44px}
+h1{font-size:22px;line-height:1.45;font-weight:bold;margin:26px 0 8px}
+.lead{color:var(--sub);font-size:14px;line-height:1.7;margin:0 0 20px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border:1px solid var(--key);background:#fff;color:var(--key);font:inherit;font-size:15px;border-radius:3px;cursor:pointer;text-decoration:none}
+.b:hover{background:var(--key-l)}
+.b.main{background:var(--key);color:#fff;font-weight:bold}
+.b.main:hover{background:var(--key-d)}
+.b.wide{width:100%}
+.h2{font-size:16px;font-weight:bold;margin:32px 0 6px;padding-bottom:6px;border-bottom:1px solid var(--ink);line-height:1.4}
+.cats{list-style:none;margin:0;padding:0}
+.cats li{border-bottom:1px solid var(--line)}
+.cats button{display:flex;align-items:center;width:100%;gap:12px;background:none;border:0;padding:13px 2px;font:inherit;color:var(--key);text-align:left;cursor:pointer}
+.cats button:hover .nm{text-decoration:underline}
+.cats .nm{font-size:16px;flex:1;color:var(--ink)}
+.cats .tag{flex:none;min-width:7.2em;text-align:center}
+.cats .mt{font-size:13px;color:var(--mute);white-space:nowrap}
+.cats .ar{color:var(--mute);font-size:14px}
+.best{font-size:13px;color:var(--sub);text-align:center;margin:8px 0 0}
+.kinds{margin:8px 0 0;padding:0;list-style:none;font-size:14px;color:var(--sub);line-height:1.6}
+.kinds li{padding:5px 0}
+.kinds b{color:var(--ink);margin-right:8px}
+.top{display:flex;align-items:center;justify-content:space-between;margin:12px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--line);font-size:13px;color:var(--sub)}
+.top button{background:none;border:0;font:inherit;color:var(--key);cursor:pointer;padding:4px 0}
+.top button:hover{text-decoration:underline}
+.top .pos{font-variant-numeric:tabular-nums}
+.dots{display:flex;gap:4px;margin:-8px 0 18px}
+.dots i{flex:1;height:8px;background:#e3e7ec}
+.dots i.o{background:var(--ok)}.dots i.x{background:var(--ng)}.dots i.now{background:var(--key)}
+.qno{display:flex;align-items:center;gap:10px;margin:0 0 8px;font-size:15px;color:var(--sub)}
+.qno b{color:var(--key);font-size:18px}
+.qt{font-size:17px;line-height:1.7;margin:0 0 14px}
+.desc{border:1px solid var(--line);background:var(--pane);padding:10px 14px;margin:0 0 16px;font-size:15px;line-height:1.7}
+ol.ch{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--line)}
+ol.ch li{border-bottom:1px solid var(--line)}
+ol.ch button{display:flex;align-items:baseline;gap:10px;width:100%;min-height:52px;text-align:left;background:#fff;border:0;font:inherit;font-size:16px;padding:13px 8px;cursor:pointer;color:var(--ink);line-height:1.55}
+ol.ch button:hover:not(:disabled){background:var(--key-l)}
+ol.ch button:disabled{cursor:default}
+ol.ch .k{flex:none;font-weight:bold;color:var(--sub)}
+ol.ch .tx{flex:1}
+ol.ch .mk{flex:none;font-size:13px;font-weight:bold}
+ol.ch .ok{background:var(--ok-l);box-shadow:inset 4px 0 0 var(--ok)}
+ol.ch .ok .k,ol.ch .ok .mk{color:var(--ok)}
+ol.ch .ng{background:var(--ng-l);box-shadow:inset 4px 0 0 var(--ng)}
+ol.ch .ng .k,ol.ch .ng .mk{color:var(--ng)}
+ol.ch button:disabled:not(.ok):not(.ng){color:var(--mute)}
+.res{margin:22px 0 14px;padding:14px 16px;font-size:22px;font-weight:bold;color:#fff;line-height:1.4}
+.res.ok{background:var(--ok)}.res.ng{background:var(--ng)}
+.res small{display:block;font-size:14px;font-weight:normal;color:#fff;margin-top:4px}
+.kai{margin:0 0 20px}
+.kai .lb0{font-size:15px;font-weight:bold;padding:0 0 4px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.kai p{margin:0 0 10px;font-size:15px;line-height:1.7}
+.kai .lb{display:block;font-weight:bold;font-size:14px;color:var(--sub)}
+.flow{display:flex;align-items:stretch;gap:0;margin:0 0 14px}
+.flow .st{flex:1;border:1px solid var(--line);border-top:4px solid var(--key);padding:8px 10px;background:#fff}
+.flow .st .y{display:block;font-size:13px;color:var(--key);font-weight:bold;font-variant-numeric:tabular-nums}
+.flow .st .t{display:block;font-size:14px;line-height:1.5}
+.flow .ar{flex:none;width:28px;display:grid;place-items:center;color:var(--key);font-size:18px;font-weight:bold}
+.kai .rel{border-top:1px dotted var(--line);padding-top:8px;font-size:13px;color:var(--sub)}
+.score{margin:22px 0 22px;padding:18px 18px 16px;color:#fff}
+.score .cat{font-size:14px;color:#fff;opacity:.9}
+.score .n{font-size:30px;font-weight:bold;margin:2px 0 0;font-variant-numeric:tabular-nums;line-height:1.3}
+.score .n small{font-size:16px;font-weight:normal;color:#fff;margin-left:6px}
+.score .dots{margin:12px 0 0}.score .dots i{height:10px;background:rgba(255,255,255,.35)}.score .dots i.o{background:#fff}
+.score .pc{font-size:14px;color:#fff;margin-top:2px}
+ul.log{list-style:none;margin:0;padding:0}
+ul.log li{display:flex;gap:10px;padding:10px 2px;font-size:15px;line-height:1.6;border-bottom:1px solid var(--line)}
+ul.log .r{flex:none;width:1.2em;font-weight:bold}
+ul.log .r.o{color:var(--ok)}ul.log .r.x{color:var(--ng)}
+ul.log .yo{display:block;font-size:13px;color:var(--mute)}
+.acts{display:grid;gap:10px;margin:22px 0 0}
+.ft{border-top:1px solid var(--line);color:var(--mute);font-size:12px;line-height:1.7;padding:18px 0 26px}
+button:focus-visible,a:focus-visible{outline:2px solid var(--key);outline-offset:2px}
+@media(max-width:600px){h1{font-size:20px}.qt{font-size:16px}}
+</style>
+</head>
+<body>
+<header class="hd"><div class="in"><span id="logo"></span><span class="sub">因果関係クイズ</span></div></header>
+<div class="sbar"><div class="in" id="sbar"></div></div>
+<main class="in" id="app"></main>
+<footer class="ft"><div class="in">問題は「なぜで読む世界史」の記事をもとに作成しています。年代は主な学説・教科書の記述によります。<br>© 2026 なぜで読む世界史</div></footer>
+<script>
+const QS=[{"k": "next", "a": "france-revolution", "cat": "近代ヨーロッパ", "q": "「凶作とパンの値上がり」（1788年）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["バスティーユ襲撃", "アメリカ独立戦争に参戦", "七年戦争", "啓蒙思想の広がり"], "x": [["きっかけ　凶作とパンの値上がり（1788年）", "不作でパンの値段がはね上がり、パリの民衆の生活が追いつめられた。"], ["その後　バスティーユ襲撃（1789年7月14日）", "国王が軍を集めたことに怒ったパリ民衆が、武器を求めてバスティーユ牢獄を襲った。"]]}, {"k": "next", "a": "france-revolution", "cat": "近代ヨーロッパ", "q": "「国民議会と球戯場の誓い」（1789年6月）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["バスティーユ襲撃", "三部会の召集", "アメリカ独立戦争に参戦", "七年戦争"], "x": [["きっかけ　国民議会と球戯場の誓い（1789年6月）", "第三身分の代表が自分たちこそ国民の代表だと宣言し、憲法ができるまで解散しないと誓った。"], ["その後　バスティーユ襲撃（1789年7月14日）", "国王が軍を集めたことに怒ったパリ民衆が、武器を求めてバスティーユ牢獄を襲った。"]]}, {"k": "next", "a": "louis16-execution", "cat": "近代ヨーロッパ", "q": "「ヴァレンヌ逃亡事件」（1791年6月）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["オーストリアに宣戦", "人権宣言", "バスティーユ襲撃", "国民議会と球戯場の誓い"], "x": [["きっかけ　ヴァレンヌ逃亡事件（1791年6月）", "国王一家が国外へ逃げようとして連れ戻され、国王への信頼が一気に失われた。"], ["その後　オーストリアに宣戦（1792年4月）", "革命をつぶそうとする外国との戦争が始まり、フランスは危機に追い込まれた。"]]}, {"k": "next", "a": "louis16-execution", "cat": "近代ヨーロッパ", "q": "「オーストリアに宣戦」（1792年4月）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["8月10日事件", "ヴァレンヌ逃亡事件", "人権宣言", "バスティーユ襲撃"], "x": [["きっかけ　オーストリアに宣戦（1792年4月）", "革命をつぶそうとする外国との戦争が始まり、フランスは危機に追い込まれた。"], ["その後　8月10日事件（1792年8月10日）", "国王が敵と通じていると疑ったパリ民衆と義勇兵が王宮を襲い、王権が停止された。"]]}, {"k": "next", "a": "louis16-execution", "cat": "近代ヨーロッパ", "q": "「8月10日事件」（1792年8月10日）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["国民公会と共和政", "オーストリアに宣戦", "ヴァレンヌ逃亡事件", "人権宣言"], "x": [["きっかけ　8月10日事件（1792年8月10日）", "国王が敵と通じていると疑ったパリ民衆と義勇兵が王宮を襲い、王権が停止された。"], ["その後　国民公会と共和政（1792年9月）", "新しい議会が開かれ、王政の廃止と共和政の始まりが宣言された。"]]}, {"k": "next", "a": "louis16-execution", "cat": "近代ヨーロッパ", "q": "「国民公会と共和政」（1792年9月）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["ルイ16世の処刑", "8月10日事件", "オーストリアに宣戦", "ヴァレンヌ逃亡事件"], "x": [["きっかけ　国民公会と共和政（1792年9月）", "新しい議会が開かれ、王政の廃止と共和政の始まりが宣言された。"], ["その後　ルイ16世の処刑（1793年1月）", "裁判で有罪とされた元国王が、ギロチンで処刑された。"]]}, {"k": "next", "a": "napoleon-emperor", "cat": "近代ヨーロッパ", "q": "「恐怖政治」（1793–94年）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["総裁政府", "ルイ16世の処刑", "国民公会と共和政", "8月10日事件"], "x": [["きっかけ　恐怖政治（1793–94年）", "内外の危機を理由に、ロベスピエールらが反対派を次々に処刑した。"], ["その後　総裁政府（1795年）", "恐怖政治の反動で5人の総裁による政府ができたが、右からも左からも揺さぶられ不安定だった。"]]}, {"k": "next", "a": "napoleon-emperor", "cat": "近代ヨーロッパ", "q": "「総裁政府」（1795年）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["ブリュメール18日のクーデタ", "恐怖政治", "ルイ16世の処刑", "国民公会と共和政"], "x": [["きっかけ　総裁政府（1795年）", "恐怖政治の反動で5人の総裁による政府ができたが、右からも左からも揺さぶられ不安定だった。"], ["その後　ブリュメール18日のクーデタ（1799年11月）", "ナポレオンが軍の力で総裁政府を倒し、統領政府をつくって第一統領になった。"]]}, {"k": "next", "a": "napoleon-emperor", "cat": "近代ヨーロッパ", "q": "「ナポレオンのイタリア遠征」（1796–97年）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["ブリュメール18日のクーデタ", "総裁政府", "恐怖政治", "ルイ16世の処刑"], "x": [["きっかけ　ナポレオンのイタリア遠征（1796–97年）", "若い将軍ナポレオンがオーストリア軍に連勝し、国民的な英雄になった。"], ["その後　ブリュメール18日のクーデタ（1799年11月）", "ナポレオンが軍の力で総裁政府を倒し、統領政府をつくって第一統領になった。"]]}, {"k": "next", "a": "napoleon-emperor", "cat": "近代ヨーロッパ", "q": "「ブリュメール18日のクーデタ」（1799年11月）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["宗教協約と終身統領", "ナポレオンのイタリア遠征", "総裁政府", "恐怖政治"], "x": [["きっかけ　ブリュメール18日のクーデタ（1799年11月）", "ナポレオンが軍の力で総裁政府を倒し、統領政府をつくって第一統領になった。"], ["その後　宗教協約と終身統領（1801–02年）", "ローマ教皇と和解して国内の対立をしずめ、国民投票で終身統領になった。"]]}, {"k": "next", "a": "napoleon-emperor", "cat": "近代ヨーロッパ", "q": "「宗教協約と終身統領」（1801–02年）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["皇帝ナポレオン1世", "ブリュメール18日のクーデタ", "ナポレオンのイタリア遠征", "総裁政府"], "x": [["きっかけ　宗教協約と終身統領（1801–02年）", "ローマ教皇と和解して国内の対立をしずめ、国民投票で終身統領になった。"], ["その後　皇帝ナポレオン1世（1804年）", "国民投票の承認を得て皇帝になり、12月に戴冠式を行った。"]]}, {"k": "next", "a": "napoleon-emperor", "cat": "近代ヨーロッパ", "q": "「ナポレオン法典」（1804年3月）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["皇帝ナポレオン1世", "宗教協約と終身統領", "ブリュメール18日のクーデタ", "ナポレオンのイタリア遠征"], "x": [["きっかけ　ナポレオン法典（1804年3月）", "革命で生まれた法の下の平等や財産の権利を、ひとつの民法典にまとめた。"], ["その後　皇帝ナポレオン1世（1804年）", "国民投票の承認を得て皇帝になり、12月に戴冠式を行った。"]]}, {"k": "next", "a": "west-rome-fall", "cat": "古代", "q": "「ゲルマン人の大移動」（375年）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["西ローマ帝国の滅亡", "コンスタンティノープルへ遷都", "ディオクレティアヌスの分割統治", "軍人皇帝の時代"], "x": [["きっかけ　ゲルマン人の大移動（375年）", "フン人が西へ進んで西ゴート人を圧迫し、ゲルマン人の移動が本格化した。"], ["その後　西ローマ帝国の滅亡（476年）", "ゲルマン人傭兵隊長オドアケルが西ローマ皇帝を退位させた。"]]}, {"k": "next", "a": "west-rome-fall", "cat": "古代", "q": "「ローマ帝国の東西分裂」（395年）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["西ローマ帝国の滅亡", "ゲルマン人の大移動", "コンスタンティノープルへ遷都", "ディオクレティアヌスの分割統治"], "x": [["きっかけ　ローマ帝国の東西分裂（395年）", "テオドシウス帝の死後、帝国は2人の息子に分けられ、東西に分かれた。"], ["その後　西ローマ帝国の滅亡（476年）", "ゲルマン人傭兵隊長オドアケルが西ローマ皇帝を退位させた。"]]}, {"k": "next", "a": "crusades-start", "cat": "中世", "q": "「クレルモン教会会議」（1095年）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["第1回十字軍の出発", "カノッサの屈辱", "マンジケルトの戦い", "セルジューク朝の成立"], "x": [["きっかけ　クレルモン教会会議（1095年）", "ビザンツ皇帝の救援要請を受け、教皇ウルバヌス2世が聖地回復を呼びかけた。"], ["その後　第1回十字軍の出発（1096年）", "諸侯や騎士が東方へ向かった。"]]}, {"k": "next", "a": "crusades-start", "cat": "中世", "q": "「第1回十字軍の出発」（1096年）がきっかけとなって起きたできごとを、次のア〜エから一つ選びなさい。", "c": ["イェルサレム王国の成立", "クレルモン教会会議", "カノッサの屈辱", "マンジケルトの戦い"], "x": [["きっかけ　第1回十字軍の出発（1096年）", "諸侯や騎士が東方へ向かった。"], ["その後　イェルサレム王国の成立（1099年）", "十字軍がイェルサレムを占領し、キリスト教徒の国を建てた。"]]}, {"k": "order", "a": "france-revolution", "cat": "近代ヨーロッパ", "q": "次の二つのできごとのうち、先に起きたのはどちらか。", "c": ["身分制への不満", "バスティーユ襲撃"], "x": [["身分制への不満（18世紀）", "聖職者と貴族はほとんど税を払わず、重い税は人口の大部分を占める第三身分にかかっていた。"], ["バスティーユ襲撃（1789年7月14日）", "国王が軍を集めたことに怒ったパリ民衆が、武器を求めてバスティーユ牢獄を襲った。"]]}, {"k": "order", "a": "france-revolution", "cat": "近代ヨーロッパ", "q": "次の二つのできごとのうち、先に起きたのはどちらか。", "c": ["七年戦争", "三部会の召集"], "x": [["七年戦争（1756–63年）", "フランスはイギリスと世界各地で戦い、植民地を失ったうえ王室の借金が大きく膨らんだ。"], ["三部会の召集（1789年5月）", "財政を立て直すため、特権身分にも課税しようと175年ぶりに三部会を開いた。"]]}, {"k": "order", "a": "louis16-execution", "cat": "近代ヨーロッパ", "q": "次の二つのできごとのうち、先に起きたのはどちらか。", "c": ["人権宣言", "オーストリアに宣戦"], "x": [["人権宣言（1789年8月）", "人は生まれながらに自由で平等だとする宣言が出され、身分制の土台が崩れた。"], ["オーストリアに宣戦（1792年4月）", "革命をつぶそうとする外国との戦争が始まり、フランスは危機に追い込まれた。"]]}, {"k": "order", "a": "louis16-execution", "cat": "近代ヨーロッパ", "q": "次の二つのできごとのうち、先に起きたのはどちらか。", "c": ["ヴァレンヌ逃亡事件", "オーストリアに宣戦"], "x": [["ヴァレンヌ逃亡事件（1791年6月）", "国王一家が国外へ逃げようとして連れ戻され、国王への信頼が一気に失われた。"], ["オーストリアに宣戦（1792年4月）", "革命をつぶそうとする外国との戦争が始まり、フランスは危機に追い込まれた。"]]}, {"k": "order", "a": "napoleon-emperor", "cat": "近代ヨーロッパ", "q": "次の二つのできごとのうち、先に起きたのはどちらか。", "c": ["宗教協約と終身統領", "ナポレオン法典"], "x": [["宗教協約と終身統領（1801–02年）", "ローマ教皇と和解して国内の対立をしずめ、国民投票で終身統領になった。"], ["ナポレオン法典（1804年3月）", "革命で生まれた法の下の平等や財産の権利を、ひとつの民法典にまとめた。"]]}, {"k": "order", "a": "napoleon-emperor", "cat": "近代ヨーロッパ", "q": "次の二つのできごとのうち、先に起きたのはどちらか。", "c": ["恐怖政治", "宗教協約と終身統領"], "x": [["恐怖政治（1793–94年）", "内外の危機を理由に、ロベスピエールらが反対派を次々に処刑した。"], ["宗教協約と終身統領（1801–02年）", "ローマ教皇と和解して国内の対立をしずめ、国民投票で終身統領になった。"]]}, {"k": "order", "a": "west-rome-fall", "cat": "古代", "q": "次の二つのできごとのうち、先に起きたのはどちらか。", "c": ["軍人皇帝の時代", "ディオクレティアヌスの分割統治"], "x": [["軍人皇帝の時代（235–284年）", "軍隊が皇帝を立てては倒し、約50年で20人以上が即位した。国境の防衛費がふくらみ、経済が弱った。"], ["ディオクレティアヌスの分割統治（293年）", "広い帝国を4人の皇帝で分けて治める仕組みをつくり、皇帝の権威を強めた。"]]}, {"k": "order", "a": "west-rome-fall", "cat": "古代", "q": "次の二つのできごとのうち、先に起きたのはどちらか。", "c": ["軍人皇帝の時代", "コンスタンティノープルへ遷都"], "x": [["軍人皇帝の時代（235–284年）", "軍隊が皇帝を立てては倒し、約50年で20人以上が即位した。国境の防衛費がふくらみ、経済が弱った。"], ["コンスタンティノープルへ遷都（330年）", "コンスタンティヌス帝が、豊かな東方のビザンティウムに都を移した。"]]}, {"k": "order", "a": "crusades-start", "cat": "中世", "q": "次の二つのできごとのうち、先に起きたのはどちらか。", "c": ["セルジューク朝の成立", "クレルモン教会会議"], "x": [["セルジューク朝の成立（1038年）", "トルコ系の王朝が中央アジアから西アジアへ広がった。"], ["クレルモン教会会議（1095年）", "ビザンツ皇帝の救援要請を受け、教皇ウルバヌス2世が聖地回復を呼びかけた。"]]}, {"k": "order", "a": "crusades-start", "cat": "中世", "q": "次の二つのできごとのうち、先に起きたのはどちらか。", "c": ["クレルモン教会会議", "イェルサレム王国の成立"], "x": [["クレルモン教会会議（1095年）", "ビザンツ皇帝の救援要請を受け、教皇ウルバヌス2世が聖地回復を呼びかけた。"], ["イェルサレム王国の成立（1099年）", "十字軍がイェルサレムを占領し、キリスト教徒の国を建てた。"]]}, {"k": "what", "a": "france-revolution", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "フランスはイギリスと世界各地で戦い、植民地を失ったうえ王室の借金が大きく膨らんだ。", "c": ["七年戦争", "アメリカ独立戦争に参戦", "凶作とパンの値上がり", "三部会の召集"], "x": [["七年戦争（1756–63年）", "フランスはイギリスと世界各地で戦い、植民地を失ったうえ王室の借金が大きく膨らんだ。"]]}, {"k": "what", "a": "france-revolution", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "宿敵イギリスを弱らせるためアメリカ側で参戦。勝ったが、借金はさらに増えた。", "c": ["アメリカ独立戦争に参戦", "凶作とパンの値上がり", "三部会の召集", "国民議会と球戯場の誓い"], "x": [["アメリカ独立戦争に参戦（1778–83年）", "宿敵イギリスを弱らせるためアメリカ側で参戦。勝ったが、借金はさらに増えた。"]]}, {"k": "what", "a": "france-revolution", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "財政を立て直すため、特権身分にも課税しようと175年ぶりに三部会を開いた。", "c": ["三部会の召集", "国民議会と球戯場の誓い", "バスティーユ襲撃", "人権宣言"], "x": [["三部会の召集（1789年5月）", "財政を立て直すため、特権身分にも課税しようと175年ぶりに三部会を開いた。"]]}, {"k": "what", "a": "france-revolution", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "聖職者と貴族はほとんど税を払わず、重い税は人口の大部分を占める第三身分にかかっていた。", "c": ["身分制への不満", "啓蒙思想の広がり", "七年戦争", "アメリカ独立戦争に参戦"], "x": [["身分制への不満（18世紀）", "聖職者と貴族はほとんど税を払わず、重い税は人口の大部分を占める第三身分にかかっていた。"]]}, {"k": "what", "a": "france-revolution", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "ルソーやモンテスキューらが、生まれではなく理性と権利で社会をつくるべきだと説いた。", "c": ["啓蒙思想の広がり", "身分制への不満", "七年戦争", "アメリカ独立戦争に参戦"], "x": [["啓蒙思想の広がり（18世紀）", "ルソーやモンテスキューらが、生まれではなく理性と権利で社会をつくるべきだと説いた。"]]}, {"k": "what", "a": "france-revolution", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "第三身分の代表が自分たちこそ国民の代表だと宣言し、憲法ができるまで解散しないと誓った。", "c": ["国民議会と球戯場の誓い", "バスティーユ襲撃", "三部会の召集", "人権宣言"], "x": [["国民議会と球戯場の誓い（1789年6月）", "第三身分の代表が自分たちこそ国民の代表だと宣言し、憲法ができるまで解散しないと誓った。"]]}, {"k": "what", "a": "france-revolution", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "不作でパンの値段がはね上がり、パリの民衆の生活が追いつめられた。", "c": ["凶作とパンの値上がり", "三部会の召集", "国民議会と球戯場の誓い", "バスティーユ襲撃"], "x": [["凶作とパンの値上がり（1788年）", "不作でパンの値段がはね上がり、パリの民衆の生活が追いつめられた。"]]}, {"k": "what", "a": "france-revolution", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "国王が軍を集めたことに怒ったパリ民衆が、武器を求めてバスティーユ牢獄を襲った。", "c": ["バスティーユ襲撃", "人権宣言", "国民議会と球戯場の誓い", "三部会の召集"], "x": [["バスティーユ襲撃（1789年7月14日）", "国王が軍を集めたことに怒ったパリ民衆が、武器を求めてバスティーユ牢獄を襲った。"]]}, {"k": "what", "a": "louis16-execution", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "人は生まれながらに自由で平等だとする宣言が出され、身分制の土台が崩れた。", "c": ["人権宣言", "バスティーユ襲撃", "国民議会と球戯場の誓い", "三部会の召集"], "x": [["人権宣言（1789年8月）", "人は生まれながらに自由で平等だとする宣言が出され、身分制の土台が崩れた。"]]}, {"k": "what", "a": "louis16-execution", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "国王一家が国外へ逃げようとして連れ戻され、国王への信頼が一気に失われた。", "c": ["ヴァレンヌ逃亡事件", "オーストリアに宣戦", "8月10日事件", "国民公会と共和政"], "x": [["ヴァレンヌ逃亡事件（1791年6月）", "国王一家が国外へ逃げようとして連れ戻され、国王への信頼が一気に失われた。"]]}, {"k": "what", "a": "louis16-execution", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "革命をつぶそうとする外国との戦争が始まり、フランスは危機に追い込まれた。", "c": ["オーストリアに宣戦", "8月10日事件", "国民公会と共和政", "ルイ16世の処刑"], "x": [["オーストリアに宣戦（1792年4月）", "革命をつぶそうとする外国との戦争が始まり、フランスは危機に追い込まれた。"]]}, {"k": "what", "a": "louis16-execution", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "国王が敵と通じていると疑ったパリ民衆と義勇兵が王宮を襲い、王権が停止された。", "c": ["8月10日事件", "国民公会と共和政", "オーストリアに宣戦", "ルイ16世の処刑"], "x": [["8月10日事件（1792年8月10日）", "国王が敵と通じていると疑ったパリ民衆と義勇兵が王宮を襲い、王権が停止された。"]]}, {"k": "what", "a": "louis16-execution", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "新しい議会が開かれ、王政の廃止と共和政の始まりが宣言された。", "c": ["国民公会と共和政", "8月10日事件", "ルイ16世の処刑", "オーストリアに宣戦"], "x": [["国民公会と共和政（1792年9月）", "新しい議会が開かれ、王政の廃止と共和政の始まりが宣言された。"]]}, {"k": "what", "a": "louis16-execution", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "裁判で有罪とされた元国王が、ギロチンで処刑された。", "c": ["ルイ16世の処刑", "国民公会と共和政", "恐怖政治", "8月10日事件"], "x": [["ルイ16世の処刑（1793年1月）", "裁判で有罪とされた元国王が、ギロチンで処刑された。"]]}, {"k": "what", "a": "napoleon-emperor", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "内外の危機を理由に、ロベスピエールらが反対派を次々に処刑した。", "c": ["恐怖政治", "ルイ16世の処刑", "国民公会と共和政", "8月10日事件"], "x": [["恐怖政治（1793–94年）", "内外の危機を理由に、ロベスピエールらが反対派を次々に処刑した。"]]}, {"k": "what", "a": "napoleon-emperor", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "恐怖政治の反動で5人の総裁による政府ができたが、右からも左からも揺さぶられ不安定だった。", "c": ["総裁政府", "ナポレオンのイタリア遠征", "恐怖政治", "ルイ16世の処刑"], "x": [["総裁政府（1795年）", "恐怖政治の反動で5人の総裁による政府ができたが、右からも左からも揺さぶられ不安定だった。"]]}, {"k": "what", "a": "napoleon-emperor", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "若い将軍ナポレオンがオーストリア軍に連勝し、国民的な英雄になった。", "c": ["ナポレオンのイタリア遠征", "総裁政府", "恐怖政治", "ルイ16世の処刑"], "x": [["ナポレオンのイタリア遠征（1796–97年）", "若い将軍ナポレオンがオーストリア軍に連勝し、国民的な英雄になった。"]]}, {"k": "what", "a": "napoleon-emperor", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "ナポレオンが軍の力で総裁政府を倒し、統領政府をつくって第一統領になった。", "c": ["ブリュメール18日のクーデタ", "宗教協約と終身統領", "ナポレオンのイタリア遠征", "ナポレオン法典"], "x": [["ブリュメール18日のクーデタ（1799年11月）", "ナポレオンが軍の力で総裁政府を倒し、統領政府をつくって第一統領になった。"]]}, {"k": "what", "a": "napoleon-emperor", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "ローマ教皇と和解して国内の対立をしずめ、国民投票で終身統領になった。", "c": ["宗教協約と終身統領", "ブリュメール18日のクーデタ", "ナポレオン法典", "皇帝ナポレオン1世"], "x": [["宗教協約と終身統領（1801–02年）", "ローマ教皇と和解して国内の対立をしずめ、国民投票で終身統領になった。"]]}, {"k": "what", "a": "napoleon-emperor", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "革命で生まれた法の下の平等や財産の権利を、ひとつの民法典にまとめた。", "c": ["ナポレオン法典", "皇帝ナポレオン1世", "宗教協約と終身統領", "ブリュメール18日のクーデタ"], "x": [["ナポレオン法典（1804年3月）", "革命で生まれた法の下の平等や財産の権利を、ひとつの民法典にまとめた。"]]}, {"k": "what", "a": "napoleon-emperor", "cat": "近代ヨーロッパ", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "国民投票の承認を得て皇帝になり、12月に戴冠式を行った。", "c": ["皇帝ナポレオン1世", "ナポレオン法典", "宗教協約と終身統領", "ブリュメール18日のクーデタ"], "x": [["皇帝ナポレオン1世（1804年）", "国民投票の承認を得て皇帝になり、12月に戴冠式を行った。"]]}, {"k": "what", "a": "west-rome-fall", "cat": "古代", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "軍隊が皇帝を立てては倒し、約50年で20人以上が即位した。国境の防衛費がふくらみ、経済が弱った。", "c": ["軍人皇帝の時代", "ディオクレティアヌスの分割統治", "コンスタンティノープルへ遷都", "ゲルマン人の大移動"], "x": [["軍人皇帝の時代（235–284年）", "軍隊が皇帝を立てては倒し、約50年で20人以上が即位した。国境の防衛費がふくらみ、経済が弱った。"]]}, {"k": "what", "a": "west-rome-fall", "cat": "古代", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "広い帝国を4人の皇帝で分けて治める仕組みをつくり、皇帝の権威を強めた。", "c": ["ディオクレティアヌスの分割統治", "コンスタンティノープルへ遷都", "軍人皇帝の時代", "ゲルマン人の大移動"], "x": [["ディオクレティアヌスの分割統治（293年）", "広い帝国を4人の皇帝で分けて治める仕組みをつくり、皇帝の権威を強めた。"]]}, {"k": "what", "a": "west-rome-fall", "cat": "古代", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "コンスタンティヌス帝が、豊かな東方のビザンティウムに都を移した。", "c": ["コンスタンティノープルへ遷都", "ディオクレティアヌスの分割統治", "ゲルマン人の大移動", "ローマ帝国の東西分裂"], "x": [["コンスタンティノープルへ遷都（330年）", "コンスタンティヌス帝が、豊かな東方のビザンティウムに都を移した。"]]}, {"k": "what", "a": "west-rome-fall", "cat": "古代", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "フン人が西へ進んで西ゴート人を圧迫し、ゲルマン人の移動が本格化した。", "c": ["ゲルマン人の大移動", "ローマ帝国の東西分裂", "コンスタンティノープルへ遷都", "ディオクレティアヌスの分割統治"], "x": [["ゲルマン人の大移動（375年）", "フン人が西へ進んで西ゴート人を圧迫し、ゲルマン人の移動が本格化した。"]]}, {"k": "what", "a": "west-rome-fall", "cat": "古代", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "テオドシウス帝の死後、帝国は2人の息子に分けられ、東西に分かれた。", "c": ["ローマ帝国の東西分裂", "ゲルマン人の大移動", "コンスタンティノープルへ遷都", "西ローマ帝国の滅亡"], "x": [["ローマ帝国の東西分裂（395年）", "テオドシウス帝の死後、帝国は2人の息子に分けられ、東西に分かれた。"]]}, {"k": "what", "a": "west-rome-fall", "cat": "古代", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "ゲルマン人傭兵隊長オドアケルが西ローマ皇帝を退位させた。", "c": ["西ローマ帝国の滅亡", "ローマ帝国の東西分裂", "ゲルマン人の大移動", "コンスタンティノープルへ遷都"], "x": [["西ローマ帝国の滅亡（476年）", "ゲルマン人傭兵隊長オドアケルが西ローマ皇帝を退位させた。"]]}, {"k": "what", "a": "crusades-start", "cat": "中世", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "トルコ系の王朝が中央アジアから西アジアへ広がった。", "c": ["セルジューク朝の成立", "マンジケルトの戦い", "カノッサの屈辱", "クレルモン教会会議"], "x": [["セルジューク朝の成立（1038年）", "トルコ系の王朝が中央アジアから西アジアへ広がった。"]]}, {"k": "what", "a": "crusades-start", "cat": "中世", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "セルジューク朝がビザンツ帝国軍を破り、小アジアへ進出した。", "c": ["マンジケルトの戦い", "カノッサの屈辱", "クレルモン教会会議", "第1回十字軍の出発"], "x": [["マンジケルトの戦い（1071年）", "セルジューク朝がビザンツ帝国軍を破り、小アジアへ進出した。"]]}, {"k": "what", "a": "crusades-start", "cat": "中世", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "叙任権闘争で、神聖ローマ皇帝が教皇に許しを請い、教皇の権威が高まった。", "c": ["カノッサの屈辱", "マンジケルトの戦い", "クレルモン教会会議", "第1回十字軍の出発"], "x": [["カノッサの屈辱（1077年）", "叙任権闘争で、神聖ローマ皇帝が教皇に許しを請い、教皇の権威が高まった。"]]}, {"k": "what", "a": "crusades-start", "cat": "中世", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "ビザンツ皇帝の救援要請を受け、教皇ウルバヌス2世が聖地回復を呼びかけた。", "c": ["クレルモン教会会議", "第1回十字軍の出発", "イェルサレム王国の成立", "カノッサの屈辱"], "x": [["クレルモン教会会議（1095年）", "ビザンツ皇帝の救援要請を受け、教皇ウルバヌス2世が聖地回復を呼びかけた。"]]}, {"k": "what", "a": "crusades-start", "cat": "中世", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "諸侯や騎士が東方へ向かった。", "c": ["第1回十字軍の出発", "クレルモン教会会議", "イェルサレム王国の成立", "カノッサの屈辱"], "x": [["第1回十字軍の出発（1096年）", "諸侯や騎士が東方へ向かった。"]]}, {"k": "what", "a": "crusades-start", "cat": "中世", "q": "次の説明にあてはまるできごとを、ア〜エから一つ選びなさい。", "d": "十字軍がイェルサレムを占領し、キリスト教徒の国を建てた。", "c": ["イェルサレム王国の成立", "第1回十字軍の出発", "クレルモン教会会議", "カノッサの屈辱"], "x": [["イェルサレム王国の成立（1099年）", "十字軍がイェルサレムを占領し、キリスト教徒の国を建てた。"]]}];const ARTS={"france-revolution": {"q": "なぜフランス革命は起きたのか？", "p": 1}, "louis16-execution": {"q": "なぜルイ16世は処刑されたのか？", "p": 1}, "napoleon-emperor": {"q": "なぜナポレオンは皇帝になれたのか？", "p": 1}, "west-rome-fall": {"q": "なぜ西ローマ帝国は滅びたのか？", "p": 1}, "crusades-start": {"q": "なぜ十字軍は始まったのか？", "p": 1}};
+const CATS=['古代','中世','近世','近代ヨーロッパ','アジア'],COL={'古代':'#2e7d32','中世':'#00707f','近世':'#b86e00','近代ヨーロッパ':'#1a56b0','アジア':'#c2185b','':'#1a56b0'},N=10,KANA=['ア','イ','ウ','エ'];
+const SITE=/naze-sekaishi\.pages\.dev$/.test(location.hostname);
+let cat='',deck=[],i=0,log=[];
+const $=s=>document.querySelector(s),app=$('#app');
+const store={get(k){try{return JSON.parse(localStorage.getItem('wq:'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('wq:'+k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const lk=(href,t)=>SITE?`<a href="${href}">${t}</a>`:t;
+const mark=`<span class="mk">因</span><span class="nm">なぜで読む世界史</span>`;
+$('#sbar').innerHTML=CATS.filter(c=>QS.some(q=>q.cat===c)).map(c=>`<span><i style="background:${COL[c]}"></i>${c}</span>`).join('');
+$('#logo').innerHTML=SITE?`<a class="logo" href="/">${mark}</a>`:`<span class="logo">${mark}</span>`;
+function shuffle(a){a=a.slice();for(let j=a.length-1;j>0;j--){const k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]]}return a}
+const label=c=>c||'全分野';
+const tag=c=>`<span class="tag" style="background:${COL[c]||COL['']}">${esc(label(c))}</span>`;
+const yr=h=>{const m=String(h).match(/^(?:きっかけ|その後)?\s*(.*?)（(.+?)）$/);return m?{t:m[1],y:m[2]}:{t:h,y:''}};
+function flow(q){if(q.k==='what'||q.x.length<2)return '';const a=q.x.map(([h])=>yr(h));return `<div class="flow">${a.map(o=>`<div class="st"><span class="y">${esc(o.y)}</span><span class="t">${esc(o.t)}</span></div>`).join('<div class="ar" aria-hidden="true">→</div>')}</div>`}
+const dots=(cur)=>`<div class="dots" aria-hidden="true">${Array.from({length:deck.length},(_,j)=>`<i class="${j<log.length?(log[j].hit?'o':'x'):(j===cur?'now':'')}"></i>`).join('')}</div>`;
+function home(){
+  const has=CATS.filter(c=>QS.some(q=>q.cat===c));
+  const rows=has.map(c=>{
+    const n=QS.filter(q=>q.cat===c).length,m=Math.min(N,n),b=store.get('best:'+c);
+    return `<li><button data-c="${c}">${tag(c)}<span class="nm">${c}から${m}問</span><span class="mt">${n}問${b==null?'':'・最高 '+b+'/'+m}</span><span class="ar" aria-hidden="true">›</span></button></li>`}).join('');
+  const ball=store.get('best:すべて');
+  app.innerHTML=`<div class="hero"><h1>世界史 因果関係クイズ</h1>
+  <p class="lead">出来事の「きっかけ」と「その後」を問う、高校世界史の問題集です。1回10問を出題します。</p>
+  <p class="num"><span><b>${QS.length}</b>問</span><span><b>${has.length}</b>分野</span><span><b>3</b>形式</span></p></div>
+  <button class="b main wide" data-c="">全分野から10問解く</button>
+  ${ball==null?'':`<p class="best">全分野の最高成績　${ball} / ${N}</p>`}
+  <h2 class="h2">分野を選んで解く</h2>
+  <ul class="cats">${rows}</ul>
+  <h2 class="h2">出題形式</h2>
+  <ul class="kinds"><li><b>きっかけ問題</b>ある出来事のあとに起きたことを、4つから選びます。</li>
+  <li><b>用語問題</b>説明文にあてはまる出来事を、4つから選びます。</li>
+  <li><b>順序問題</b>二つの出来事のうち、先に起きた方を選びます。</li></ul>`;
+  app.querySelectorAll('button[data-c]').forEach(x=>x.onclick=()=>{cat=x.dataset.c;start()});
+  scrollTo(0,0);
+}
+function start(){
+  const pool=QS.filter(q=>!cat||q.cat===cat);
+  const byKind=k=>shuffle(pool.filter(q=>q.k===k));
+  deck=shuffle([...byKind('next').slice(0,5),...byKind('order').slice(0,2),...byKind('what').slice(0,3)]);
+  if(deck.length<N)deck=shuffle(pool).slice(0,N);
+  deck=deck.map(q=>({...q,opts:shuffle(q.c.map((t,j)=>({t,ok:j===0})))}));
+  i=0;log=[];show();
+}
+function bar(n){return `<div class="top"><button id="quit">‹ 分野選択へ</button><span class="pos"><b>${i+1}</b> / ${deck.length}</span></div>${dots(n)}`}
+function bindQuit(){$('#quit').onclick=home}
+function show(){
+  const q=deck[i];
+  app.innerHTML=bar(i)+`<p class="qno"><b>第${i+1}問</b>${tag(q.cat)}</p>
+  <p class="qt">${esc(q.q)}</p>${q.d?`<div class="desc">${esc(q.d)}</div>`:''}
+  <ol class="ch">${q.opts.map((o,j)=>`<li><button data-j="${j}"><span class="k">${KANA[j]}．</span><span class="tx">${esc(o.t)}</span><span class="mk"></span></button></li>`).join('')}</ol><div id="after"></div>`;
+  bindQuit();scrollTo(0,0);
+  app.querySelectorAll('ol.ch button').forEach(b=>b.onclick=()=>answer(q,+b.dataset.j));
+}
+function answer(q,pick){
+  const okJ=q.opts.findIndex(o=>o.ok),hit=pick===okJ;
+  app.querySelectorAll('ol.ch button').forEach((x,j)=>{x.disabled=true;
+    if(j===okJ){x.classList.add('ok');x.querySelector('.mk').textContent='○ 正解'}
+    else if(j===pick){x.classList.add('ng');x.querySelector('.mk').textContent='× あなたの解答'}});
+  log.push({q,pick,hit});
+  const art=ARTS[q.a];
+  $('#after').innerHTML=`<p class="res ${hit?'ok':'ng'}">${hit?'○　正解':'×　不正解'}${hit?'':`<small>正解は ${KANA[okJ]}「${esc(q.opts[okJ].t)}」</small>`}</p>
+  <div class="kai"><div class="lb0">解説</div><div class="bd">${flow(q)}${q.x.map(([h,t])=>`<p><span class="lb">${esc(h)}</span>${esc(t)}</p>`).join('')}
+  <div class="rel">関連記事　${art.p?lk('/q/'+q.a+'/',esc(art.q)):esc(art.q)}</div></div></div>
+  <button class="b main wide" id="nx">${i+1<deck.length?'次の問題へ':'結果を見る'}</button>`;
+  $('#nx').onclick=()=>{i++;i<deck.length?show():result()};
+  $('#after').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function result(){
+  const right=log.filter(l=>l.hit).length,key='best:'+(cat||'すべて'),b=store.get(key);
+  if(b==null||right>b)store.set(key,right);
+  app.innerHTML=`<div class="score" style="background:${COL[cat]||COL['']}"><div class="cat">${esc(label(cat))}の結果</div>
+  <div class="n">${right}問正解<small>${deck.length}問中</small></div><div class="pc">正答率 ${Math.round(right/deck.length*100)}％${b!=null&&right>b?'・最高成績を更新':''}</div>${dots(-1)}</div>
+  <h2 class="h2">解答一覧</h2>
+  <ul class="log">${log.map((l,j)=>`<li><span class="r ${l.hit?'o':'x'}">${l.hit?'○':'×'}</span><span>${esc(l.q.c[0])}${l.hit?'':`<span class="yo">あなたの解答：${esc(l.q.opts[l.pick].t)}</span>`}</span></li>`).join('')}</ul>
+  <div class="acts"><button class="b main" id="again">同じ分野でもう10問</button><button class="b" id="back">分野を選びなおす</button></div>`;
+  $('#again').onclick=start;$('#back').onclick=home;scrollTo(0,0);
+}
+home();
+</script>
+</body>
+</html>
