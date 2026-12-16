@@ -283,6 +283,40 @@
    "ng": "誘いに Maybe. とだけ返すと「たぶん行かない」と受け取られることもあります。",
    "t": "「たぶん」はmaybeでいい？probablyとの違いと使い分け",
    "date": "2026-12-16"
+  },
+  {
+   "id": "yoroshiku",
+   "k": 2,
+   "q": "「よろしくお願いします」は英語で？",
+   "a": "Looking forward to working with you.",
+   "lead": "どんな場面でも使える「よろしくお願いします」。英語では「何をよろしくなのか」を言葉にするのがコツです。",
+   "opts": [
+    [
+     "Nice to meet you.",
+     "初対面の「よろしく」"
+    ],
+    [
+     "Looking forward to working with you.",
+     "これから一緒に働く人に"
+    ],
+    [
+     "Thanks in advance.",
+     "頼みごとのメールの最後に"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm Ken. Nice to meet you.",
+     "ケンです。よろしくお願いします。"
+    ],
+    [
+     "Could you check this by Friday? Thanks in advance.",
+     "金曜までに見てもらえますか。よろしくお願いします。"
+    ]
+   ],
+   "ng": "Please treat me well. は直訳すぎて、相手が少し戸惑います。",
+   "t": "「よろしくお願いします」は英語で何て言う？場面別に使える3つの言い方",
+   "date": "2026-12-16"
   }
  ]
 }

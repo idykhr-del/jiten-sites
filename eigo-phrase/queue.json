@@ -2,39 +2,6 @@
  "note": "未公開の記事。tools/publish_next.py で先頭から1本ずつ data.json へ移す",
  "items": [
   {
-   "id": "yoroshiku",
-   "k": 2,
-   "q": "「よろしくお願いします」は英語で？",
-   "a": "Looking forward to working with you.",
-   "lead": "どんな場面でも使える「よろしくお願いします」。英語では「何をよろしくなのか」を言葉にするのがコツです。",
-   "opts": [
-    [
-     "Nice to meet you.",
-     "初対面の「よろしく」"
-    ],
-    [
-     "Looking forward to working with you.",
-     "これから一緒に働く人に"
-    ],
-    [
-     "Thanks in advance.",
-     "頼みごとのメールの最後に"
-    ]
-   ],
-   "ex": [
-    [
-     "I'm Ken. Nice to meet you.",
-     "ケンです。よろしくお願いします。"
-    ],
-    [
-     "Could you check this by Friday? Thanks in advance.",
-     "金曜までに見てもらえますか。よろしくお願いします。"
-    ]
-   ],
-   "ng": "Please treat me well. は直訳すぎて、相手が少し戸惑います。",
-   "t": "「よろしくお願いします」は英語で何て言う？場面別に使える3つの言い方"
-  },
-  {
    "id": "fine-thank-you",
    "k": 3,
    "q": "How are you? に I'm fine, thank you. は変？",
