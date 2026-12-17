@@ -317,6 +317,44 @@
    "ng": "Please treat me well. は直訳すぎて、相手が少し戸惑います。",
    "t": "「よろしくお願いします」は英語で何て言う？場面別に使える3つの言い方",
    "date": "2026-12-16"
+  },
+  {
+   "id": "fine-thank-you",
+   "k": 3,
+   "q": "How are you? に I'm fine, thank you. は変？",
+   "a": "Good, you?",
+   "lead": "学校で習った I'm fine, thank you. And you? は間違いではありませんが、ふだんの会話ではかなり固く聞こえます。",
+   "opts": [
+    [
+     "Good, you?",
+     "いちばん自然な返し方"
+    ],
+    [
+     "Not bad.",
+     "「まあまあ」くらいの軽さ"
+    ],
+    [
+     "Pretty good.",
+     "「けっこういい感じ」"
+    ],
+    [
+     "Can't complain.",
+     "「まあ順調だよ」と控えめに"
+    ]
+   ],
+   "ex": [
+    [
+     "Hey, how's it going? — Good, you?",
+     "やあ、元気？—元気だよ、そっちは？"
+    ],
+    [
+     "How are you doing? — Not bad. Busy week.",
+     "調子どう？—まあまあ。今週バタバタ。"
+    ]
+   ],
+   "ng": "I'm fine. だけで終えると、言い方によっては「別に…」と不機嫌そうに聞こえることがあります。",
+   "t": "How are you?の返事はI'm fine以外に何がある？ネイティブの4つの返し方",
+   "date": "2026-12-17"
   }
  ]
 }
