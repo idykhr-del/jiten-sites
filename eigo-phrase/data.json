@@ -355,6 +355,40 @@
    "ng": "I'm fine. だけで終えると、言い方によっては「別に…」と不機嫌そうに聞こえることがあります。",
    "t": "How are you?の返事はI'm fine以外に何がある？ネイティブの4つの返し方",
    "date": "2026-12-17"
+  },
+  {
+   "id": "see-you-again",
+   "k": 1,
+   "q": "「またね」は See you again. でいい？",
+   "a": "See you!",
+   "lead": "別れ際に See you again. と言っていませんか。間違いではありませんが、ふだんの「またね」には少し重い言い方です。",
+   "opts": [
+    [
+     "See you!",
+     "いちばん気軽な「またね」"
+    ],
+    [
+     "See you tomorrow.",
+     "次に会う日が決まっているとき"
+    ],
+    [
+     "Hope to see you again.",
+     "次いつ会えるかわからない相手に"
+    ]
+   ],
+   "ex": [
+    [
+     "Bye! See you tomorrow.",
+     "じゃあね、また明日。"
+    ],
+    [
+     "It was great meeting you. Hope to see you again.",
+     "お会いできてよかったです。またどこかで。"
+    ]
+   ],
+   "ng": "毎日会う同僚に See you again. と言うと、しばらく会えないような改まった響きになります。",
+   "t": "「またね」はSee you again？ふだん使いの言い方と使い分け",
+   "date": "2026-12-18"
   }
  ]
 }

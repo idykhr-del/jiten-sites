@@ -2,39 +2,6 @@
  "note": "未公開の記事。tools/publish_next.py で先頭から1本ずつ data.json へ移す",
  "items": [
   {
-   "id": "see-you-again",
-   "k": 1,
-   "q": "「またね」は See you again. でいい？",
-   "a": "See you!",
-   "lead": "別れ際に See you again. と言っていませんか。間違いではありませんが、ふだんの「またね」には少し重い言い方です。",
-   "opts": [
-    [
-     "See you!",
-     "いちばん気軽な「またね」"
-    ],
-    [
-     "See you tomorrow.",
-     "次に会う日が決まっているとき"
-    ],
-    [
-     "Hope to see you again.",
-     "次いつ会えるかわからない相手に"
-    ]
-   ],
-   "ex": [
-    [
-     "Bye! See you tomorrow.",
-     "じゃあね、また明日。"
-    ],
-    [
-     "It was great meeting you. Hope to see you again.",
-     "お会いできてよかったです。またどこかで。"
-    ]
-   ],
-   "ng": "毎日会う同僚に See you again. と言うと、しばらく会えないような改まった響きになります。",
-   "t": "「またね」はSee you again？ふだん使いの言い方と使い分け"
-  },
-  {
    "id": "yabai",
    "k": 2,
    "q": "「やばい」は英語で？",
