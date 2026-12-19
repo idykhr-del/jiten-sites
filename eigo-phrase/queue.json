@@ -2,43 +2,6 @@
  "note": "未公開の記事。tools/publish_next.py で先頭から1本ずつ data.json へ移す",
  "items": [
   {
-   "id": "yabai",
-   "k": 2,
-   "q": "「やばい」は英語で？",
-   "a": "That's crazy.",
-   "lead": "いい意味にも悪い意味にも使える「やばい」。英語では、どっちの「やばい」かで言葉を選びます。",
-   "opts": [
-    [
-     "That's crazy.",
-     "驚いたときの「やばっ」"
-    ],
-    [
-     "That's amazing!",
-     "いい意味の「やばい、すごい」"
-    ],
-    [
-     "I'm in trouble.",
-     "悪い意味の「やばい、困った」"
-    ],
-    [
-     "This is so good.",
-     "食べ物が「やばいうまい」"
-    ]
-   ],
-   "ex": [
-    [
-     "He ran a marathon in under three hours? That's crazy.",
-     "3時間切り？やばっ。"
-    ],
-    [
-     "I forgot my passport. I'm in trouble.",
-     "パスポート忘れた。やばい。"
-    ]
-   ],
-   "ng": "dangerous は本当に危険なときの言葉。「やばい」の訳にすると、相手が心配してしまいます。",
-   "t": "「やばい」は英語で何て言う？いい意味・悪い意味で使える4つの言い方"
-  },
-  {
    "id": "long-time",
    "k": 3,
    "q": "「久しぶり」は Long time no see だけ？",
