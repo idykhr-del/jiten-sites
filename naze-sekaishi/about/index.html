@@ -206,10 +206,10 @@ function search(t){
   </div>${side()}</div>`;
 }
 const PG={about:['このサイトについて',['「なぜで読む世界史」は、高校世界史の出来事を「なぜ？」という問いと「なぜ→だから」のつながりで説明する解説サイトです。','年号や人名を覚えるのが苦手な人でも、出来事どうしの因果関係をたどれば、流れとして自然に頭に入ります。1記事でひとつの「なぜ？」に答え、出来事の流れ図とつながり年表で全体の中の位置がわかるようにしています。','運営者のヒロは、高校世界史の教員免許をもつ世界史好きです。センター試験の世界史は満点でした。記事の内容は教科書や用語集と照らし合わせて確認していますが、誤りに気づいた場合は修正します。']],
-privacy:['プライバシーポリシー',['当サイトでは現在、アクセス解析ツールや広告配信サービスは使用していません。お名前やメールアドレスなどの個人情報を集めるフォームもありません。','今後、アクセス解析や広告を導入する場合は、その内容（使用するサービス、クッキーの利用、データの扱い）をこのページに記載します。','当サイトの記事は正確さに努めていますが、内容によって生じた損害について責任を負いかねます。記事の文章・図の無断転載はご遠慮ください。']]};
+privacy:['プライバシーポリシー',['当サイトでは、ページの閲覧数を知るためにCloudflare Web Analyticsを使っています。クッキーは使わず、個人を特定する情報も集めません。広告配信サービスは使用していません。お名前やメールアドレスなどの個人情報を集めるフォームもありません。','今後、アクセス解析や広告を導入する場合は、その内容（使用するサービス、クッキーの利用、データの扱い）をこのページに記載します。','当サイトの記事は正確さに努めていますが、内容によって生じた損害について責任を負いかねます。記事の文章・図の無断転載はご遠慮ください。']]};
 // お問い合わせフォームのURL（Googleフォームの「送信」→リンクで出るURL）。空のあいだは何も表示しない。
 const CONTACT='https://docs.google.com/forms/d/e/1FAIpQLSeBFcWiAutYDiGgzguXPd8BIBsJ_QdgpRFFPo9o4On8XC8D6g/viewform';
-if(CONTACT){PG.privacy[1][0]='当サイトでは現在、アクセス解析ツールや広告配信サービスは使用していません。';PG.privacy[1].splice(1,0,'お問い合わせフォーム（Googleフォームを使用）で送っていただいた内容は、お返事と記事の修正のためだけに使い、ほかの目的には使いません。')}
+if(CONTACT){PG.privacy[1][0]='当サイトでは、ページの閲覧数を知るためにCloudflare Web Analyticsを使っています。クッキーは使わず、個人を特定する情報も集めません。広告配信サービスは使用していません。';PG.privacy[1].splice(1,0,'お問い合わせフォーム（Googleフォームを使用）で送っていただいた内容は、お返事と記事の修正のためだけに使い、ほかの目的には使いません。')}
 const CTA=()=>CONTACT?`<h2>お問い合わせ</h2><p>記事の誤りのご指摘やご感想は、<a href="${esc(CONTACT)}" target="_blank" rel="noopener">お問い合わせフォーム</a>からお送りください。</p>`:'';
 function page(k){
   const [t,ps]=PG[k];
@@ -241,5 +241,6 @@ addEventListener('hashchange',route);
 const sf=document.querySelector('.sch');if(sf)sf.onsubmit=e=>{e.preventDefault();const v=sf.querySelector('input').value;if(!D)return false;if(S){search(v);}else location.hash='s='+encodeURIComponent(v);return false};
 }
 </script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8cf9e9a1e86349b48e30d7f6b4655a5d"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
