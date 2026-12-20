@@ -2,39 +2,6 @@
  "note": "未公開の記事。tools/publish_next.py で先頭から1本ずつ data.json へ移す",
  "items": [
   {
-   "id": "long-time",
-   "k": 3,
-   "q": "「久しぶり」は Long time no see だけ？",
-   "a": "It's been a while.",
-   "lead": "Long time no see. は通じますが、少しくだけた決まり文句です。相手や場面で言い方を変えてみましょう。",
-   "opts": [
-    [
-     "It's been a while.",
-     "どんな相手にも使える「久しぶり」"
-    ],
-    [
-     "Long time no see.",
-     "友だち同士のくだけた言い方"
-    ],
-    [
-     "Good to see you again.",
-     "再会がうれしい気持ちを込めて"
-    ]
-   ],
-   "ex": [
-    [
-     "Hey, it's been a while! How have you been?",
-     "久しぶり！元気にしてた？"
-    ],
-    [
-     "Good to see you again, Ms. Lee.",
-     "リーさん、お久しぶりです。"
-    ]
-   ],
-   "ng": "How are you? より How have you been? のほうが「会わない間どうしてた？」が伝わります。",
-   "t": "「久しぶり」はLong time no see以外に何て言う？3つの言い方"
-  },
-  {
    "id": "im-exciting",
    "k": 1,
    "q": "「わくわくする」は I'm exciting. でいい？",

@@ -427,6 +427,40 @@
    "ng": "dangerous は本当に危険なときの言葉。「やばい」の訳にすると、相手が心配してしまいます。",
    "t": "「やばい」は英語で何て言う？いい意味・悪い意味で使える4つの言い方",
    "date": "2026-12-19"
+  },
+  {
+   "id": "long-time",
+   "k": 3,
+   "q": "「久しぶり」は Long time no see だけ？",
+   "a": "It's been a while.",
+   "lead": "Long time no see. は通じますが、少しくだけた決まり文句です。相手や場面で言い方を変えてみましょう。",
+   "opts": [
+    [
+     "It's been a while.",
+     "どんな相手にも使える「久しぶり」"
+    ],
+    [
+     "Long time no see.",
+     "友だち同士のくだけた言い方"
+    ],
+    [
+     "Good to see you again.",
+     "再会がうれしい気持ちを込めて"
+    ]
+   ],
+   "ex": [
+    [
+     "Hey, it's been a while! How have you been?",
+     "久しぶり！元気にしてた？"
+    ],
+    [
+     "Good to see you again, Ms. Lee.",
+     "リーさん、お久しぶりです。"
+    ]
+   ],
+   "ng": "How are you? より How have you been? のほうが「会わない間どうしてた？」が伝わります。",
+   "t": "「久しぶり」はLong time no see以外に何て言う？3つの言い方",
+   "date": "2026-12-20"
   }
  ]
 }
