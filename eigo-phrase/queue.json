@@ -2,39 +2,6 @@
  "note": "未公開の記事。tools/publish_next.py で先頭から1本ずつ data.json へ移す",
  "items": [
   {
-   "id": "im-exciting",
-   "k": 1,
-   "q": "「わくわくする」は I'm exciting. でいい？",
-   "a": "I'm excited.",
-   "lead": "「楽しみ！」のつもりで I'm exciting. と言うと、「私って刺激的な人なの」という意味になってしまいます。",
-   "opts": [
-    [
-     "I'm excited.",
-     "自分がわくわくしている"
-    ],
-    [
-     "I can't wait!",
-     "待ちきれない、楽しみ"
-    ],
-    [
-     "It's exciting.",
-     "物事がわくわくさせる"
-    ]
-   ],
-   "ex": [
-    [
-     "I'm so excited about the trip.",
-     "旅行がすごく楽しみ。"
-    ],
-    [
-     "The game was really exciting.",
-     "試合、本当に盛り上がった。"
-    ]
-   ],
-   "ng": "-ed は「（気持ちを）感じている人」、-ing は「（気持ちを）起こさせるもの」です。bored と boring も同じ関係です。",
-   "t": "「わくわくする」はI'm exciting？excitedとの違い"
-  },
-  {
    "id": "itadakimasu",
    "k": 2,
    "q": "「いただきます」は英語で？",
