@@ -2,39 +2,6 @@
  "note": "未公開の記事。tools/publish_next.py で先頭から1本ずつ data.json へ移す",
  "items": [
   {
-   "id": "itadakimasu",
-   "k": 2,
-   "q": "「いただきます」は英語で？",
-   "a": "Let's eat.",
-   "lead": "英語には「いただきます」にあたる決まったあいさつはありません。食べはじめの一言は、場面に合わせて選びます。",
-   "opts": [
-    [
-     "Let's eat.",
-     "みんなで食べはじめるときの合図"
-    ],
-    [
-     "This looks delicious.",
-     "作ってくれた人へのひとこと"
-    ],
-    [
-     "Thanks for the meal.",
-     "ごちそうになったときのお礼"
-    ]
-   ],
-   "ex": [
-    [
-     "Okay, everyone's here. Let's eat!",
-     "みんなそろったね。いただきます！"
-    ],
-    [
-     "Wow, this looks delicious. Thank you!",
-     "わあ、おいしそう。いただきます！"
-    ]
-   ],
-   "ng": "I will eat. は「（これから）食べるつもりです」という予定の話に聞こえます。",
-   "t": "「いただきます」は英語で何て言う？食事の場面で使える3つの言い方"
-  },
-  {
    "id": "sounds-good",
    "k": 3,
    "q": "提案に「いいね」と返すなら？",
