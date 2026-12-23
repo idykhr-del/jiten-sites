@@ -6066,6 +6066,666 @@
    ],
    "ng": "log は「丸太」のことで、ぴくりとも動かずに眠る様子をたとえています。",
    "t": "「ぐっすり眠れた」は英語で？slept like a log"
+  },
+  {
+   "id": "license-plate",
+   "k": 1,
+   "q": "車の「ナンバープレート」は number plate でいい？",
+   "a": "license plate",
+   "lead": "車の「ナンバー」を number だけで言うと、ただの「数字」の意味になってしまいます。",
+   "opts": [
+    [
+     "license plate",
+     "ナンバープレート（アメリカ）"
+    ],
+    [
+     "number plate",
+     "ナンバープレート（イギリス）"
+    ],
+    [
+     "license plate number",
+     "車のナンバー"
+    ]
+   ],
+   "ex": [
+    [
+     "Did you get the license plate number?",
+     "車のナンバー見た？"
+    ],
+    [
+     "The car had a foreign license plate.",
+     "その車は外国のナンバーだった。"
+    ]
+   ],
+   "ng": "number plate はイギリスでは正しい言い方です。アメリカでは license plate がふつうです。",
+   "t": "「ナンバープレート」は英語で？license plate"
+  },
+  {
+   "id": "arcade",
+   "k": 1,
+   "q": "「ゲームセンター」は game center でいい？",
+   "a": "arcade",
+   "lead": "「ゲームセンター」は日本でつくられた言葉で、英語では別の言い方がふつうです。",
+   "opts": [
+    [
+     "arcade",
+     "ゲームセンター"
+    ],
+    [
+     "arcade game",
+     "ゲームセンターのゲーム機"
+    ],
+    [
+     "claw machine",
+     "クレーンゲーム"
+    ]
+   ],
+   "ex": [
+    [
+     "Let's go to the arcade after school.",
+     "放課後ゲーセン行こうよ。"
+    ],
+    [
+     "I spent all my coins on the claw machine.",
+     "クレーンゲームで小銭を全部使っちゃった。"
+    ]
+   ],
+   "ng": "arcade にはもともと「アーケード（屋根つきの通り）」の意味もあり、そうした場所にゲーム機が並んでいたことから広まりました。",
+   "t": "「ゲームセンター」は英語で？arcadeの使い方"
+  },
+  {
+   "id": "horn",
+   "k": 1,
+   "q": "車の「クラクション」は英語で？",
+   "a": "honk the horn",
+   "lead": "「クラクション」は昔の商品名から来た言葉で、英語では別の言い方をします。",
+   "opts": [
+    [
+     "horn",
+     "クラクション"
+    ],
+    [
+     "honk (the horn)",
+     "クラクションを鳴らす"
+    ],
+    [
+     "beep",
+     "プッと鳴らす（くだけた言い方）"
+    ]
+   ],
+   "ex": [
+    [
+     "The driver behind me kept honking the horn.",
+     "後ろの車がずっとクラクションを鳴らしていた。"
+    ],
+    [
+     "Just beep when you get here.",
+     "着いたらクラクションで知らせて。"
+    ]
+   ],
+   "ng": "honk はガチョウの鳴き声を表す言葉でもあり、その音に似ていることから使われています。",
+   "t": "「クラクション」は英語で？hornとhonkの使い方"
+  },
+  {
+   "id": "turn-signal",
+   "k": 1,
+   "q": "車の「ウインカー」は winker でいい？",
+   "a": "turn signal",
+   "lead": "曲がるときに点滅させる「ウインカー」は、英語では別の言葉を使います。",
+   "opts": [
+    [
+     "turn signal",
+     "ウインカー（アメリカ）"
+    ],
+    [
+     "indicator",
+     "ウインカー（イギリス）"
+    ],
+    [
+     "use your signal",
+     "ウインカーを出す"
+    ]
+   ],
+   "ex": [
+    [
+     "Don't forget to use your turn signal.",
+     "ウインカーを出すのを忘れないで。"
+    ],
+    [
+     "The indicator is on, so that car is turning left.",
+     "ウインカーが出てるから、あの車は左に曲がるよ。"
+    ]
+   ],
+   "ng": "wink は「ウインクする」ことなので、winker と言うとウインクする人のように聞こえてしまいます。",
+   "t": "「ウインカー」は英語で？turn signalとindicator"
+  },
+  {
+   "id": "buffet",
+   "k": 1,
+   "q": "食べ放題の「バイキング」は viking でいい？",
+   "a": "buffet",
+   "lead": "料理を自分で取る「バイキング」は日本でつくられた呼び方で、英語の Viking は北欧の海賊のことです。",
+   "opts": [
+    [
+     "buffet",
+     "バイキング形式"
+    ],
+    [
+     "all-you-can-eat",
+     "食べ放題の"
+    ],
+    [
+     "help yourself",
+     "ご自由にお取りください"
+    ]
+   ],
+   "ex": [
+    [
+     "The hotel has a breakfast buffet.",
+     "そのホテルは朝食がバイキングだよ。"
+    ],
+    [
+     "Let's go to an all-you-can-eat sushi place.",
+     "食べ放題のお寿司屋さんに行こう。"
+    ]
+   ],
+   "ng": "日本で「バイキング」と呼ばれるようになったのは、北欧料理の食べ放題を出したホテルのレストランの名前がもとだといわれます。",
+   "t": "「バイキング」は英語で？buffetの使い方"
+  },
+  {
+   "id": "jeans",
+   "k": 1,
+   "q": "「ジーパン」は jeans pants でいい？",
+   "a": "jeans",
+   "lead": "「ジーパン」は日本で縮めた言葉です。英語では jeans の一語で十分です。",
+   "opts": [
+    [
+     "jeans",
+     "ジーパン、ジーンズ"
+    ],
+    [
+     "a pair of jeans",
+     "ジーパン1本"
+    ],
+    [
+     "denim jacket",
+     "デニムのジャケット"
+    ]
+   ],
+   "ex": [
+    [
+     "I bought a new pair of jeans.",
+     "新しいジーパンを買った。"
+    ],
+    [
+     "These jeans are too tight.",
+     "このジーパン、きつすぎる。"
+    ]
+   ],
+   "ng": "jeans は脚が2本あるので、いつも複数の形で使います。1本と数えるときは a pair of jeans と言います。",
+   "t": "「ジーパン」は英語で？jeansの数え方"
+  },
+  {
+   "id": "pancake",
+   "k": 1,
+   "q": "「ホットケーキ」は hot cake で通じる？",
+   "a": "pancake",
+   "lead": "hotcake という言い方も英語にありますが、いまはふつう pancake と言います。",
+   "opts": [
+    [
+     "pancake",
+     "ホットケーキ、パンケーキ"
+    ],
+    [
+     "a stack of pancakes",
+     "重ねたホットケーキ"
+    ],
+    [
+     "sell like hotcakes",
+     "飛ぶように売れる"
+    ]
+   ],
+   "ex": [
+    [
+     "I had pancakes with maple syrup for breakfast.",
+     "朝ごはんにメープルシロップのホットケーキを食べた。"
+    ],
+    [
+     "The new phone is selling like hotcakes.",
+     "新しいスマホが飛ぶように売れている。"
+    ]
+   ],
+   "ng": "hotcake は、sell like hotcakes（飛ぶように売れる）という決まった言い方の中でよく残っています。",
+   "t": "「ホットケーキ」は英語で？pancakeとhotcake"
+  },
+  {
+   "id": "sweatshirt",
+   "k": 1,
+   "q": "服の「トレーナー」は trainer でいい？",
+   "a": "sweatshirt",
+   "lead": "厚手の長袖の「トレーナー」を trainer と言うと、指導する人（トレーナー）や、イギリスではスニーカーの意味になってしまいます。",
+   "opts": [
+    [
+     "sweatshirt",
+     "トレーナー"
+    ],
+    [
+     "sweatpants",
+     "スウェットパンツ"
+    ],
+    [
+     "trainers",
+     "スニーカー（イギリス）"
+    ]
+   ],
+   "ex": [
+    [
+     "It's chilly, so I'll wear a sweatshirt.",
+     "肌寒いからトレーナーを着よう。"
+    ],
+    [
+     "I need new trainers for running.",
+     "ランニング用の新しいスニーカーがほしい。"
+    ]
+   ],
+   "ng": "フードがついているものは hoodie と呼びます。",
+   "t": "服の「トレーナー」は英語で？sweatshirtの使い方"
+  },
+  {
+   "id": "itll-work-out",
+   "k": 2,
+   "q": "「なんとかなるよ」は英語で？",
+   "a": "It'll work out.",
+   "lead": "心配している相手や自分を励ますとき、明るく前向きに伝える言い方です。",
+   "opts": [
+    [
+     "It'll work out.",
+     "なんとかなるよ"
+    ],
+    [
+     "Everything will be fine.",
+     "全部うまくいくよ"
+    ],
+    [
+     "We'll figure it out.",
+     "なんとかするよ、一緒に考えよう"
+    ]
+   ],
+   "ex": [
+    [
+     "Don't worry too much. It'll all work out.",
+     "心配しすぎないで。なんとかなるよ。"
+    ],
+    [
+     "We don't have a plan yet, but we'll figure it out.",
+     "まだ計画はないけど、なんとかするよ。"
+    ]
+   ],
+   "ng": "work out は「うまくいく」という意味です。運動するという意味もあるので、文脈で使い分けます。",
+   "t": "「なんとかなる」は英語で？It'll work outの使い方"
+  },
+  {
+   "id": "no-idea",
+   "k": 2,
+   "q": "「さっぱりわからない」は英語で？",
+   "a": "I have no idea.",
+   "lead": "まったく見当がつかないとき、I don't know. より強く気持ちが伝わる言い方です。",
+   "opts": [
+    [
+     "I have no idea.",
+     "さっぱりわからない"
+    ],
+    [
+     "Beats me.",
+     "さあね、知らない（くだけた言い方）"
+    ],
+    [
+     "I'm not sure.",
+     "よくわからない（やわらかい言い方）"
+    ]
+   ],
+   "ex": [
+    [
+     "Where did Ken go? — I have no idea.",
+     "ケンどこ行った？—さっぱりわからない。"
+    ],
+    [
+     "Why is the train late? — Beats me.",
+     "なんで電車遅れてるの？—さあね。"
+    ]
+   ],
+   "ng": "目上の人やお客さんには I have no idea. だと突き放した感じになることがあるので、I'm not sure, but I'll check. のように言うと親切です。",
+   "t": "「さっぱりわからない」は英語で？I have no idea"
+  },
+  {
+   "id": "i-get-that-a-lot",
+   "k": 2,
+   "q": "「よく言われます」は英語で？",
+   "a": "I get that a lot.",
+   "lead": "ほめられたり、だれかに似ていると言われたりしたとき、照れずに軽く返す言い方です。",
+   "opts": [
+    [
+     "I get that a lot.",
+     "よく言われます"
+    ],
+    [
+     "People often tell me that.",
+     "人によくそう言われます"
+    ],
+    [
+     "Really? Thanks!",
+     "ほんと？ありがとう！"
+    ]
+   ],
+   "ex": [
+    [
+     "You look like a famous actor. — I get that a lot.",
+     "有名な俳優に似てるね。—よく言われます。"
+    ],
+    [
+     "Your English is really good! — Really? Thanks!",
+     "英語うまいね！—ほんと？ありがとう！"
+    ]
+   ],
+   "ng": "ほめられたとき、日本語のように「いえいえ」と否定するより、Thank you. と受け取るほうが英語では自然です。",
+   "t": "「よく言われます」は英語で？I get that a lot"
+  },
+  {
+   "id": "i-overslept",
+   "k": 2,
+   "q": "「寝坊しちゃった」は英語で？",
+   "a": "I overslept.",
+   "lead": "朝起きられずに遅れてしまったとき、言いわけせずに伝えるひとことです。",
+   "opts": [
+    [
+     "I overslept.",
+     "寝坊しちゃった"
+    ],
+    [
+     "My alarm didn't go off.",
+     "目覚ましが鳴らなかった"
+    ],
+    [
+     "I slept through my alarm.",
+     "目覚ましに気づかず寝ていた"
+    ]
+   ],
+   "ex": [
+    [
+     "Sorry I'm late. I overslept.",
+     "遅れてごめん。寝坊しちゃった。"
+    ],
+    [
+     "I slept through my alarm again.",
+     "また目覚ましに気づかず寝てた。"
+    ]
+   ],
+   "ng": "oversleep は「寝すぎる」という意味で、過去の形は overslept になります。",
+   "t": "「寝坊した」は英語で？I overslept"
+  },
+  {
+   "id": "not-my-day",
+   "k": 2,
+   "q": "「今日はついてない」は英語で？",
+   "a": "It's not my day.",
+   "lead": "嫌なことが重なった日に、ため息まじりに言う決まり文句です。",
+   "opts": [
+    [
+     "It's not my day.",
+     "今日はついてない"
+    ],
+    [
+     "What bad luck!",
+     "ついてないね"
+    ],
+    [
+     "Just my luck.",
+     "やっぱりね、ついてない"
+    ]
+   ],
+   "ex": [
+    [
+     "I missed the bus and spilled my coffee. It's just not my day.",
+     "バスには乗り遅れるし、コーヒーはこぼすし。今日はついてない。"
+    ],
+    [
+     "It started raining right when I left. Just my luck.",
+     "出たとたんに雨が降ってきた。ほんとついてない。"
+    ]
+   ],
+   "ng": "Just my luck. は「いつものことだ」という皮肉まじりの言い方です。良いことがあったときには使いません。",
+   "t": "「ついてない」は英語で？It's not my dayの使い方"
+  },
+  {
+   "id": "break-a-leg",
+   "k": 3,
+   "q": "「がんばって（本番前に）」は英語で？",
+   "a": "Break a leg!",
+   "lead": "舞台や発表の前の人に「がんばって」と言うとき、英語にはちょっと変わった決まり文句があります。",
+   "opts": [
+    [
+     "Break a leg!",
+     "（本番前に）がんばって！"
+    ],
+    [
+     "Good luck!",
+     "がんばって、うまくいくといいね"
+    ],
+    [
+     "You've got this!",
+     "あなたならできる！"
+    ]
+   ],
+   "ex": [
+    [
+     "Your concert's tonight, right? Break a leg!",
+     "今夜コンサートでしょ？がんばってね！"
+    ],
+    [
+     "Big presentation today? You've got this!",
+     "今日大事な発表？あなたならできるよ！"
+    ]
+   ],
+   "ng": "「脚を折れ」というのは、舞台の世界で Good luck. と言うと逆に縁起が悪いとされたことから生まれた言い方だといわれます。",
+   "t": "「がんばって」は英語で？Break a leg!の意味"
+  },
+  {
+   "id": "rain-check",
+   "k": 3,
+   "q": "「また今度誘って」は英語で？",
+   "a": "Can I take a rain check?",
+   "lead": "誘いを断るけれど、また誘ってほしい気持ちを伝えたいときの言い方です。",
+   "opts": [
+    [
+     "Can I take a rain check?",
+     "また今度でもいい？"
+    ],
+    [
+     "Maybe next time.",
+     "また今度ね"
+    ],
+    [
+     "I'd love to, but I can't today.",
+     "行きたいけど、今日は無理なんだ"
+    ]
+   ],
+   "ex": [
+    [
+     "I'd love to, but I'm busy tonight. Can I take a rain check?",
+     "行きたいんだけど今夜は忙しくて。また今度でもいい？"
+    ],
+    [
+     "Sure, let's do it next week.",
+     "いいよ、来週にしよう。"
+    ]
+   ],
+   "ng": "もとは雨で中止になった野球の試合の観客に配られた、次の試合に使える券（rain check）から来た言葉です。",
+   "t": "「また今度」は英語で？rain checkの使い方"
+  },
+  {
+   "id": "im-all-set",
+   "k": 3,
+   "q": "「もう大丈夫です、準備OK」は英語で？",
+   "a": "I'm all set.",
+   "lead": "準備ができたときや、お店で「ほかに何かいりますか」と聞かれて「大丈夫です」と答えるときに便利な言い方です。",
+   "opts": [
+    [
+     "I'm all set.",
+     "準備OK、もう大丈夫です"
+    ],
+    [
+     "I'm good, thanks.",
+     "大丈夫です、ありがとう"
+    ],
+    [
+     "That's everything.",
+     "これで全部です"
+    ]
+   ],
+   "ex": [
+    [
+     "Do you need anything else? — No, I'm all set. Thanks.",
+     "ほかに何かご入り用ですか？—いえ、大丈夫です。ありがとう。"
+    ],
+    [
+     "Are you ready to go? — Yep, I'm all set.",
+     "出かける準備できた？—うん、ばっちり。"
+    ]
+   ],
+   "ng": "アメリカのお店やレストランでよく使われる言い方で、覚えておくと会話がスムーズになります。",
+   "t": "「もう大丈夫です」は英語で？I'm all setの使い方"
+  },
+  {
+   "id": "fingers-crossed",
+   "k": 3,
+   "q": "「うまくいくといいな」は英語で？",
+   "a": "Fingers crossed.",
+   "lead": "結果を待っているときに、幸運を祈る気持ちを伝える言い方です。",
+   "opts": [
+    [
+     "Fingers crossed.",
+     "うまくいくといいな"
+    ],
+    [
+     "I'll keep my fingers crossed for you.",
+     "うまくいくよう祈ってるね"
+    ],
+    [
+     "Hope it goes well.",
+     "うまくいくといいね"
+    ]
+   ],
+   "ex": [
+    [
+     "I'll hear about the job tomorrow. Fingers crossed!",
+     "明日仕事の結果がわかるんだ。うまくいくといいな！"
+    ],
+    [
+     "Good luck on your exam. I'll keep my fingers crossed for you.",
+     "試験がんばって。うまくいくよう祈ってるね。"
+    ]
+   ],
+   "ng": "人さし指と中指を重ねるしぐさで幸運を祈る習慣から来た言い方で、実際に指を交差させながら言うこともあります。",
+   "t": "「うまくいくといいな」は英語で？Fingers crossed"
+  },
+  {
+   "id": "lips-are-sealed",
+   "k": 3,
+   "q": "「絶対だれにも言わないよ」は英語で？",
+   "a": "My lips are sealed.",
+   "lead": "秘密を打ち明けられたとき、口がかたいことを伝える言い方です。",
+   "opts": [
+    [
+     "My lips are sealed.",
+     "絶対だれにも言わない"
+    ],
+    [
+     "I won't tell anyone.",
+     "だれにも言わないよ"
+    ],
+    [
+     "Your secret is safe with me.",
+     "秘密は守るよ"
+    ]
+   ],
+   "ex": [
+    [
+     "Please don't tell anyone. — Don't worry, my lips are sealed.",
+     "だれにも言わないでね。—大丈夫、絶対言わない。"
+    ],
+    [
+     "Your secret is safe with me.",
+     "あなたの秘密はちゃんと守るよ。"
+    ]
+   ],
+   "ng": "唇に封をした、というイメージの言い方です。口にチャックをするしぐさと一緒に使われることもあります。",
+   "t": "「だれにも言わない」は英語で？My lips are sealed"
+  },
+  {
+   "id": "same-old",
+   "k": 3,
+   "q": "「相変わらずだよ」は英語で？",
+   "a": "Same old, same old.",
+   "lead": "「最近どう？」と聞かれて、特に変わったことはないと答えるときの、くだけた言い方です。",
+   "opts": [
+    [
+     "Same old, same old.",
+     "相変わらずだよ"
+    ],
+    [
+     "Nothing much.",
+     "特に何も"
+    ],
+    [
+     "Not much has changed.",
+     "あまり変わってないよ"
+    ]
+   ],
+   "ex": [
+    [
+     "How's work? — Same old, same old.",
+     "仕事どう？—相変わらずだよ。"
+    ],
+    [
+     "What's new? — Nothing much. How about you?",
+     "最近どう？—特に何も。そっちは？"
+    ]
+   ],
+   "ng": "答えたあとに How about you? と聞き返すと、会話が続きやすくなります。",
+   "t": "「相変わらず」は英語で？Same old, same old"
+  },
+  {
+   "id": "keep-it-up",
+   "k": 3,
+   "q": "「その調子！」は英語で？",
+   "a": "Keep it up!",
+   "lead": "がんばっている人を見て、そのまま続けてほしいと励ますときの言い方です。",
+   "opts": [
+    [
+     "Keep it up!",
+     "その調子！"
+    ],
+    [
+     "Keep up the good work!",
+     "この調子でがんばって！"
+    ],
+    [
+     "You're doing great!",
+     "すごくいい感じだよ！"
+    ]
+   ],
+   "ex": [
+    [
+     "Your English is getting better. Keep it up!",
+     "英語どんどんうまくなってるね。その調子！"
+    ],
+    [
+     "Great job on the report. Keep up the good work!",
+     "レポートよくできてたよ。この調子でがんばって！"
+    ]
+   ],
+   "ng": "Keep up the good work! は職場で上司が部下をほめるときにもよく使われます。",
+   "t": "「その調子」は英語で？Keep it up!の使い方"
   }
  ]
 }
