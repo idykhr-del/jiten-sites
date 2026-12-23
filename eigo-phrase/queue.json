@@ -6726,6 +6726,666 @@
    ],
    "ng": "Keep up the good work! は職場で上司が部下をほめるときにもよく使われます。",
    "t": "「その調子」は英語で？Keep it up!の使い方"
+  },
+  {
+   "id": "placemat",
+   "k": 1,
+   "q": "「ランチョンマット」は luncheon mat でいい？",
+   "a": "placemat",
+   "lead": "食卓で使う「ランチョンマット」は日本でつくられた言葉で、英語ではふつう別の言い方をします。",
+   "opts": [
+    [
+     "placemat",
+     "ランチョンマット"
+    ],
+    [
+     "coaster",
+     "コースター"
+    ],
+    [
+     "tablecloth",
+     "テーブルクロス"
+    ]
+   ],
+   "ex": [
+    [
+     "Can you put the placemats on the table?",
+     "ランチョンマットをテーブルに敷いてくれる？"
+    ],
+    [
+     "Please use a coaster for your glass.",
+     "グラスにはコースターを使ってね。"
+    ]
+   ],
+   "ng": "place は「席」のことで、一人ひとりの席に敷くマットなので placemat と呼びます。",
+   "t": "「ランチョンマット」は英語で？placematの使い方"
+  },
+  {
+   "id": "sewing-machine",
+   "k": 1,
+   "q": "「ミシン」は英語で？",
+   "a": "sewing machine",
+   "lead": "「ミシン」は sewing machine の machine の部分がなまって日本語になった言葉です。",
+   "opts": [
+    [
+     "sewing machine",
+     "ミシン"
+    ],
+    [
+     "sew",
+     "縫う"
+    ],
+    [
+     "needle and thread",
+     "針と糸"
+    ]
+   ],
+   "ex": [
+    [
+     "My grandmother made this bag with her sewing machine.",
+     "祖母がミシンでこのかばんをつくってくれた。"
+    ],
+    [
+     "Can you sew a button back on?",
+     "ボタンを縫いつけ直してくれる？"
+    ]
+   ],
+   "ng": "machine だけだと「機械」の意味になるので、ミシンは必ず sewing machine と言います。sew は「ソウ」と読みます。",
+   "t": "「ミシン」は英語で？sewing machineの由来"
+  },
+  {
+   "id": "marker",
+   "k": 1,
+   "q": "「マジック（ペン）」は magic でいい？",
+   "a": "marker",
+   "lead": "油性ペンの「マジック」は日本の商品名がもとになった言葉で、英語の magic は「魔法」のことです。",
+   "opts": [
+    [
+     "marker",
+     "マジック、マーカー"
+    ],
+    [
+     "permanent marker",
+     "油性ペン"
+    ],
+    [
+     "highlighter",
+     "蛍光ペン"
+    ]
+   ],
+   "ex": [
+    [
+     "Write your name on the box with a marker.",
+     "マジックで箱に名前を書いて。"
+    ],
+    [
+     "I need a permanent marker for this.",
+     "これには油性ペンが必要だね。"
+    ]
+   ],
+   "ng": "アメリカでは Sharpie という商品名で呼ぶ人も多いです。",
+   "t": "「マジック」は英語で？markerの使い方"
+  },
+  {
+   "id": "box-cutter",
+   "k": 1,
+   "q": "「カッター」は cutter でいい？",
+   "a": "box cutter",
+   "lead": "刃を出して使う「カッター」を cutter だけで言うと、何を切る道具なのか伝わりにくいことがあります。",
+   "opts": [
+    [
+     "box cutter",
+     "カッター（段ボール用）"
+    ],
+    [
+     "utility knife",
+     "カッターナイフ"
+    ],
+    [
+     "scissors",
+     "はさみ"
+    ]
+   ],
+   "ex": [
+    [
+     "Do you have a box cutter? I need to open this package.",
+     "カッターある？この荷物を開けたいんだ。"
+    ],
+    [
+     "Be careful with that utility knife.",
+     "そのカッター、気をつけて使ってね。"
+    ]
+   ],
+   "ng": "はさみは刃が2枚あるので、いつも scissors と複数の形で言います。",
+   "t": "「カッター」は英語で？box cutterとutility knife"
+  },
+  {
+   "id": "ballpoint-pen",
+   "k": 1,
+   "q": "「ボールペン」は ball pen でいい？",
+   "a": "pen",
+   "lead": "「ボールペン」は日本で縮めた言葉です。英語では、ふだんは pen だけで十分です。",
+   "opts": [
+    [
+     "pen",
+     "ボールペン（ふだんの言い方）"
+    ],
+    [
+     "ballpoint pen",
+     "ボールペン（正確に言うと）"
+    ],
+    [
+     "Can I borrow a pen?",
+     "ペン借りてもいい？"
+    ]
+   ],
+   "ex": [
+    [
+     "Can I borrow a pen?",
+     "ボールペン借りてもいい？"
+    ],
+    [
+     "Please fill out the form with a black ballpoint pen.",
+     "黒のボールペンで記入してください。"
+    ]
+   ],
+   "ng": "英語で pen と言えば、たいていボールペンを思いうかべます。万年筆は fountain pen です。",
+   "t": "「ボールペン」は英語で？penとballpoint pen"
+  },
+  {
+   "id": "toaster-oven",
+   "k": 1,
+   "q": "「オーブントースター」は oven toaster でいい？",
+   "a": "toaster oven",
+   "lead": "日本語の「オーブントースター」は、英語では言葉の順番が逆になります。",
+   "opts": [
+    [
+     "toaster oven",
+     "オーブントースター"
+    ],
+    [
+     "toaster",
+     "（パンを立てて焼く）トースター"
+    ],
+    [
+     "oven",
+     "オーブン"
+    ]
+   ],
+   "ex": [
+    [
+     "I'll heat up the pizza in the toaster oven.",
+     "オーブントースターでピザを温めるね。"
+    ],
+    [
+     "The toast just popped up.",
+     "トーストがちょうど焼けて飛び出した。"
+    ]
+   ],
+   "ng": "英語で toaster だけだと、パンを差しこんで焼く縦型のトースターのことをいいます。",
+   "t": "「オーブントースター」は英語で？toaster oven"
+  },
+  {
+   "id": "building",
+   "k": 1,
+   "q": "「ビル」は bill でいい？",
+   "a": "building",
+   "lead": "「ビル」は building を縮めた日本語です。英語で bill と言うと、請求書やお札の意味になってしまいます。",
+   "opts": [
+    [
+     "building",
+     "ビル、建物"
+    ],
+    [
+     "office building",
+     "オフィスビル"
+    ],
+    [
+     "bill",
+     "請求書、お札（アメリカ）"
+    ]
+   ],
+   "ex": [
+    [
+     "My office is in that tall building.",
+     "私の会社はあの高いビルにある。"
+    ],
+    [
+     "I need to pay the electricity bill.",
+     "電気代の請求書を払わないと。"
+    ]
+   ],
+   "ng": "高層ビルは skyscraper とも言います。「空をこするもの」という意味です。",
+   "t": "「ビル」は英語で？buildingとbillの違い"
+  },
+  {
+   "id": "ill-do-my-best",
+   "k": 2,
+   "q": "「頑張ります」は英語で？",
+   "a": "I'll do my best.",
+   "lead": "仕事や挑戦を任されたとき、前向きな気持ちを伝える言い方です。",
+   "opts": [
+    [
+     "I'll do my best.",
+     "頑張ります、全力を尽くします"
+    ],
+    [
+     "I'll give it my all.",
+     "全力でやります"
+    ],
+    [
+     "I won't let you down.",
+     "期待を裏切りません"
+    ]
+   ],
+   "ex": [
+    [
+     "Thank you for the opportunity. I'll do my best.",
+     "機会をいただきありがとうございます。頑張ります。"
+    ],
+    [
+     "Leave it to me. I won't let you down.",
+     "任せてください。期待を裏切りません。"
+    ]
+   ],
+   "ng": "英語の I'll do my best. は「結果は約束できないけれど」という控えめな意味に聞こえることもあります。自信を見せたいときは I'll make it happen. なども使えます。",
+   "t": "「頑張ります」は英語で？I'll do my bestの使い方"
+  },
+  {
+   "id": "how-come",
+   "k": 2,
+   "q": "「なんで？」は英語で？",
+   "a": "How come?",
+   "lead": "理由を聞くとき、Why? だけでなく、会話でよく使われるやわらかい聞き方があります。",
+   "opts": [
+    [
+     "How come?",
+     "なんで？どうして？"
+    ],
+    [
+     "Why is that?",
+     "それはどうして？"
+    ],
+    [
+     "What for?",
+     "何のために？"
+    ]
+   ],
+   "ex": [
+    [
+     "I can't come tomorrow. — How come?",
+     "明日行けないんだ。—なんで？"
+    ],
+    [
+     "How come you're so tired?",
+     "なんでそんなに疲れてるの？"
+    ]
+   ],
+   "ng": "How come のあとは、How come you're tired? のように、疑問文にせず普通の文の順番で続けます。",
+   "t": "「なんで？」は英語で？How come?の使い方"
+  },
+  {
+   "id": "just-your-imagination",
+   "k": 2,
+   "q": "「気のせいだよ」は英語で？",
+   "a": "It's just your imagination.",
+   "lead": "相手の心配が思いすごしだと伝えるときの言い方です。",
+   "opts": [
+    [
+     "It's just your imagination.",
+     "気のせいだよ"
+    ],
+    [
+     "You're overthinking it.",
+     "考えすぎだよ"
+    ],
+    [
+     "I'm sure it's nothing.",
+     "きっと何でもないよ"
+    ]
+   ],
+   "ex": [
+    [
+     "Did you hear a noise? — It's just your imagination.",
+     "何か音がしなかった？—気のせいだよ。"
+    ],
+    [
+     "I think my boss is mad at me. — You're overthinking it.",
+     "上司が私に怒ってると思う。—考えすぎだよ。"
+    ]
+   ],
+   "ng": "相手の気持ちを否定しすぎないよう、I'm sure it's nothing.（きっと大丈夫）のように安心させる言い方も添えると親切です。",
+   "t": "「気のせい」は英語で？It's just your imaginationの使い方"
+  },
+  {
+   "id": "excuse-me-passing",
+   "k": 2,
+   "q": "人ごみで「すみません、通ります」は英語で？",
+   "a": "Excuse me.",
+   "lead": "電車の中や人ごみで、前の人に道をあけてもらいたいときの言い方です。",
+   "opts": [
+    [
+     "Excuse me.",
+     "すみません（通ります）"
+    ],
+    [
+     "Coming through.",
+     "通りまーす（くだけた言い方）"
+    ],
+    [
+     "Sorry, can I squeeze past?",
+     "すみません、通ってもいいですか"
+    ]
+   ],
+   "ex": [
+    [
+     "Excuse me, this is my stop.",
+     "すみません、ここで降ります。"
+    ],
+    [
+     "Sorry, can I just squeeze past?",
+     "すみません、ちょっと通してもらえますか？"
+    ]
+   ],
+   "ng": "ぶつかってしまったときは Sorry. と言います。Excuse me. は「これから通ります」、Sorry. は「ぶつかってごめんなさい」と使い分けます。",
+   "t": "「通ります」は英語で？Excuse meの使い方"
+  },
+  {
+   "id": "can-i-try",
+   "k": 2,
+   "q": "「ひとくち味見していい？」は英語で？",
+   "a": "Can I try some?",
+   "lead": "友だちの食べ物を少し分けてもらいたいときや、お店で試食したいときの言い方です。",
+   "opts": [
+    [
+     "Can I try some?",
+     "ちょっと味見していい？"
+    ],
+    [
+     "Can I have a bite?",
+     "ひとくちもらっていい？"
+    ],
+    [
+     "Can I get a sample?",
+     "試食できますか？（お店で）"
+    ]
+   ],
+   "ex": [
+    [
+     "That looks delicious. Can I try some?",
+     "おいしそう。ちょっと味見していい？"
+    ],
+    [
+     "Can I get a sample of this cheese?",
+     "このチーズを試食できますか？"
+    ]
+   ],
+   "ng": "飲み物なら Can I have a sip?（ひとくち飲んでいい？）と言います。",
+   "t": "「味見していい？」は英語で？Can I try some?"
+  },
+  {
+   "id": "under-the-weather",
+   "k": 3,
+   "q": "「ちょっと体調が悪い」は英語で？",
+   "a": "I'm feeling a bit under the weather.",
+   "lead": "ひどい病気ではないけれど、なんとなく調子が悪いときのやわらかい言い方です。",
+   "opts": [
+    [
+     "I'm feeling a bit under the weather.",
+     "ちょっと体調が悪い"
+    ],
+    [
+     "I'm not feeling well.",
+     "具合がよくない"
+    ],
+    [
+     "I think I'm coming down with something.",
+     "何か病気にかかりかけてるみたい"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm a bit under the weather, so I'll stay home today.",
+     "ちょっと体調が悪いから、今日は家にいるね。"
+    ],
+    [
+     "I think I'm coming down with a cold.",
+     "風邪をひきかけてるみたい。"
+    ]
+   ],
+   "ng": "仕事を休む連絡にも使える、角の立たない言い方です。",
+   "t": "「体調が悪い」は英語で？under the weatherの使い方"
+  },
+  {
+   "id": "arm-and-a-leg",
+   "k": 3,
+   "q": "「めちゃくちゃ高い」は英語で？",
+   "a": "It cost an arm and a leg.",
+   "lead": "値段がとても高いことを、大げさなたとえで言う決まり文句です。",
+   "opts": [
+    [
+     "It cost an arm and a leg.",
+     "めちゃくちゃ高かった"
+    ],
+    [
+     "It was a rip-off.",
+     "ぼったくりだった"
+    ],
+    [
+     "It's a bit pricey.",
+     "ちょっと高め"
+    ]
+   ],
+   "ex": [
+    [
+     "This bag cost an arm and a leg.",
+     "このかばん、めちゃくちゃ高かったんだ。"
+    ],
+    [
+     "Twenty dollars for a coffee? What a rip-off!",
+     "コーヒー1杯で20ドル？ぼったくりだ！"
+    ]
+   ],
+   "ng": "「腕と脚を差し出すほど高い」というたとえです。rip-off は不当に高いときに使い、ただ高いだけなら pricey が無難です。",
+   "t": "「めちゃくちゃ高い」は英語で？cost an arm and a leg"
+  },
+  {
+   "id": "once-in-a-blue-moon",
+   "k": 3,
+   "q": "「めったにない」は英語で？",
+   "a": "once in a blue moon",
+   "lead": "ほとんど起きないこと、たまにしかしないことを表すおもしろい言い方です。",
+   "opts": [
+    [
+     "once in a blue moon",
+     "めったにない、ごくたまに"
+    ],
+    [
+     "hardly ever",
+     "ほとんど〜ない"
+    ],
+    [
+     "every now and then",
+     "ときどき"
+    ]
+   ],
+   "ex": [
+    [
+     "I only eat fast food once in a blue moon.",
+     "ファストフードはごくたまにしか食べない。"
+    ],
+    [
+     "We still see each other every now and then.",
+     "今でもときどき会っているよ。"
+    ]
+   ],
+   "ng": "blue moon は、ひと月のうちに2回目に来る満月のことで、めったにないことのたとえになりました。",
+   "t": "「めったにない」は英語で？once in a blue moon"
+  },
+  {
+   "id": "play-it-by-ear",
+   "k": 3,
+   "q": "「その場の流れで決めよう」は英語で？",
+   "a": "Let's play it by ear.",
+   "lead": "細かく予定を決めず、状況を見ながら決めようと言うときの言い方です。",
+   "opts": [
+    [
+     "Let's play it by ear.",
+     "その場の流れで決めよう"
+    ],
+    [
+     "Let's see how it goes.",
+     "様子を見てみよう"
+    ],
+    [
+     "We'll decide on the day.",
+     "当日決めよう"
+    ]
+   ],
+   "ex": [
+    [
+     "Should we book a restaurant? — Let's just play it by ear.",
+     "レストラン予約する？—その場で決めようよ。"
+    ],
+    [
+     "I'm not sure about the weather. Let's see how it goes.",
+     "天気がわからないから、様子を見よう。"
+    ]
+   ],
+   "ng": "もとは楽譜を見ずに、聞いた音を頼りに演奏することを表す言葉です。",
+   "t": "「その場で決めよう」は英語で？play it by ear"
+  },
+  {
+   "id": "same-page",
+   "k": 3,
+   "q": "「認識をそろえよう」は英語で？",
+   "a": "Let's make sure we're on the same page.",
+   "lead": "仕事などで、みんなが同じ理解をしているか確かめたいときによく使う言い方です。",
+   "opts": [
+    [
+     "Let's make sure we're on the same page.",
+     "認識をそろえよう"
+    ],
+    [
+     "Are we all on the same page?",
+     "みんな同じ理解でいい？"
+    ],
+    [
+     "Just to clarify,",
+     "念のため確認すると"
+    ]
+   ],
+   "ex": [
+    [
+     "Before we start, let's make sure we're on the same page.",
+     "始める前に、認識をそろえておこう。"
+    ],
+    [
+     "Just to clarify, the deadline is Friday, right?",
+     "念のため確認すると、締め切りは金曜日だよね？"
+    ]
+   ],
+   "ng": "同じ本の同じページを開いている、というイメージの言い方で、会議でとてもよく使われます。",
+   "t": "「認識をそろえる」は英語で？on the same page"
+  },
+  {
+   "id": "spill-the-beans",
+   "k": 3,
+   "q": "「うっかり秘密をばらす」は英語で？",
+   "a": "spill the beans",
+   "lead": "隠していたことを、うっかり（またはわざと）話してしまうことを表す言い方です。",
+   "opts": [
+    [
+     "spill the beans",
+     "秘密をばらす"
+    ],
+    [
+     "let the cat out of the bag",
+     "うっかり秘密をもらす"
+    ],
+    [
+     "Don't tell anyone.",
+     "だれにも言わないで"
+    ]
+   ],
+   "ex": [
+    [
+     "Who spilled the beans about the surprise party?",
+     "サプライズパーティーのこと、だれがばらしたの？"
+    ],
+    [
+     "Oops, I let the cat out of the bag.",
+     "しまった、うっかり言っちゃった。"
+    ]
+   ],
+   "ng": "Come on, spill the beans!（ほら、白状しなよ）のように、話を聞き出したいときにも使えます。",
+   "t": "「秘密をばらす」は英語で？spill the beans"
+  },
+  {
+   "id": "hit-the-nail-on-the-head",
+   "k": 3,
+   "q": "「まさにそのとおり」は英語で？",
+   "a": "You hit the nail on the head.",
+   "lead": "相手が問題の核心をぴたりと言い当てたときの言い方です。",
+   "opts": [
+    [
+     "You hit the nail on the head.",
+     "まさにそのとおり、核心をついてる"
+    ],
+    [
+     "That's exactly it.",
+     "まさにそれ"
+    ],
+    [
+     "You're spot on.",
+     "ぴったりだよ"
+    ]
+   ],
+   "ex": [
+    [
+     "So the real problem is the budget? — You hit the nail on the head.",
+     "本当の問題は予算ってこと？—まさにそのとおり。"
+    ],
+    [
+     "Your guess was spot on.",
+     "君の予想はぴったりだった。"
+    ]
+   ],
+   "ng": "くぎの頭を正確に打つ、というたとえです。",
+   "t": "「まさにそのとおり」は英語で？hit the nail on the head"
+  },
+  {
+   "id": "not-rocket-science",
+   "k": 3,
+   "q": "「そんなに難しくないよ」は英語で？",
+   "a": "It's not rocket science.",
+   "lead": "難しそうに見えるけれど、実はかんたんだと伝えるときの言い方です。",
+   "opts": [
+    [
+     "It's not rocket science.",
+     "そんなに難しくないよ"
+    ],
+    [
+     "It's easier than it looks.",
+     "見た目よりかんたんだよ"
+    ],
+    [
+     "Anyone can do it.",
+     "だれでもできるよ"
+    ]
+   ],
+   "ex": [
+    [
+     "Don't worry, using this app isn't rocket science.",
+     "大丈夫、このアプリの使い方はそんなに難しくないよ。"
+    ],
+    [
+     "Cooking rice is easier than it looks.",
+     "ご飯を炊くのは見た目よりかんたんだよ。"
+    ]
+   ],
+   "ng": "ロケットの研究ほど難しくない、という大げさなたとえです。言い方によっては「こんなこともわからないの？」と聞こえるので注意しましょう。",
+   "t": "「難しくない」は英語で？It's not rocket science"
   }
  ]
 }
