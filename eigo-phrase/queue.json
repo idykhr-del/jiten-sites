@@ -1512,6 +1512,798 @@
    ],
    "ng": "Take care of it. は「それ、対処しておいて」の意味。of をつけると別の表現になります。",
    "t": "Take care.の意味は？別れ際に使うときのニュアンスと使い分け"
+  },
+  {
+   "id": "laptop",
+   "k": 1,
+   "q": "「ノートパソコン」は note PC でいい？",
+   "a": "laptop",
+   "lead": "「ノートパソコン」は日本で生まれた言い方で、英語で note PC と言っても通じないことがほとんどです。",
+   "opts": [
+    [
+     "laptop",
+     "ノートパソコン（いちばんふつう）"
+    ],
+    [
+     "notebook",
+     "ノートパソコン（やや古い言い方。紙のノートの意味もある）"
+    ],
+    [
+     "computer",
+     "パソコン全般"
+    ]
+   ],
+   "ex": [
+    [
+     "I'll bring my laptop to the meeting.",
+     "会議にノートパソコンを持っていきます。"
+    ],
+    [
+     "My laptop battery is almost dead.",
+     "ノートパソコンの電池がもうすぐ切れそう。"
+    ]
+   ],
+   "ng": "PC は通じますが、「パソコン」と同じく機械全体を指すことが多く、note PC という組み合わせは英語にはありません。",
+   "t": "「ノートパソコン」は英語で？note PCが通じない理由"
+  },
+  {
+   "id": "gas-station",
+   "k": 1,
+   "q": "「ガソリンスタンド」は gasoline stand でいい？",
+   "a": "gas station",
+   "lead": "「ガソリンスタンド」は和製英語です。英語の stand は屋台や台のことなので、別のものを思いうかべられてしまいます。",
+   "opts": [
+    [
+     "gas station",
+     "ガソリンスタンド（アメリカ）"
+    ],
+    [
+     "petrol station",
+     "ガソリンスタンド（イギリス）"
+    ],
+    [
+     "fill up the tank",
+     "満タンにする"
+    ]
+   ],
+   "ex": [
+    [
+     "Is there a gas station near here?",
+     "この近くにガソリンスタンドはありますか？"
+    ],
+    [
+     "Let's stop at a gas station and fill up.",
+     "ガソリンスタンドに寄って満タンにしよう。"
+    ]
+   ],
+   "ng": "アメリカでは gasoline を短くした gas がふつうで、gasoline stand とは言いません。",
+   "t": "「ガソリンスタンド」は英語で？和製英語に注意"
+  },
+  {
+   "id": "french-fries",
+   "k": 1,
+   "q": "「フライドポテト」は fried potato でいい？",
+   "a": "fries",
+   "lead": "fried potato でも意味は伝わりますが、ハンバーガー店で出てくる細長いポテトは、ふつう別の言い方をします。",
+   "opts": [
+    [
+     "fries / French fries",
+     "フライドポテト（アメリカ）"
+    ],
+    [
+     "chips",
+     "フライドポテト（イギリス）"
+    ],
+    [
+     "potato chips / crisps",
+     "ポテトチップス（アメリカ／イギリス）"
+    ]
+   ],
+   "ex": [
+    [
+     "Can I get a burger and fries?",
+     "ハンバーガーとポテトをください。"
+    ],
+    [
+     "Do you want fries with that?",
+     "ポテトもおつけしますか？"
+    ]
+   ],
+   "ng": "イギリスで chips と言うとフライドポテトのことです。ポテトチップスは crisps と言うので、国によって取り違えに気をつけましょう。",
+   "t": "「フライドポテト」は英語で？friesとchipsの違い"
+  },
+  {
+   "id": "plastic-bottle",
+   "k": 1,
+   "q": "「ペットボトル」は pet bottle でいい？",
+   "a": "plastic bottle",
+   "lead": "「ペットボトル」は素材の名前（PET）から来た日本の言い方です。英語で pet bottle と言うと、ペット（動物）用のボトルかと思われるかもしれません。",
+   "opts": [
+    [
+     "plastic bottle",
+     "ペットボトル"
+    ],
+    [
+     "a bottle of water",
+     "水のペットボトル1本"
+    ],
+    [
+     "reusable bottle",
+     "くり返し使える水筒・ボトル"
+    ]
+   ],
+   "ex": [
+    [
+     "Please put plastic bottles in this bin.",
+     "ペットボトルはこのごみ箱に入れてください。"
+    ],
+    [
+     "I'll grab a bottle of water.",
+     "水を1本買ってくるね。"
+    ]
+   ],
+   "ng": "PET bottle は専門的な場面で使われることはありますが、ふだんの会話では plastic bottle が自然です。",
+   "t": "「ペットボトル」は英語で？pet bottleが通じない理由"
+  },
+  {
+   "id": "part-time-job",
+   "k": 1,
+   "q": "「バイトしてる」は I do arbeit. でいい？",
+   "a": "I have a part-time job.",
+   "lead": "「アルバイト」はドイツ語の Arbeit（仕事）から来た言葉で、英語では通じません。",
+   "opts": [
+    [
+     "I have a part-time job.",
+     "アルバイトをしている"
+    ],
+    [
+     "I work part-time at a café.",
+     "カフェでアルバイトしている"
+    ],
+    [
+     "side job / side hustle",
+     "副業"
+    ]
+   ],
+   "ex": [
+    [
+     "I work part-time at a convenience store.",
+     "コンビニでバイトしています。"
+    ],
+    [
+     "I'm looking for a part-time job.",
+     "バイトを探しています。"
+    ]
+   ],
+   "ng": "part-time は「短時間の」という意味なので、学生のアルバイトもパートも同じように part-time job と言えます。",
+   "t": "「アルバイト」は英語で？part-time jobの使い方"
+  },
+  {
+   "id": "dress",
+   "k": 1,
+   "q": "「ワンピース」は one-piece でいい？",
+   "a": "dress",
+   "lead": "上下がつながった服を、英語では one-piece とはふつう言いません。one-piece は水着を思いうかべる人が多い言葉です。",
+   "opts": [
+    [
+     "dress",
+     "ワンピース"
+    ],
+    [
+     "one-piece (swimsuit)",
+     "ワンピースの水着"
+    ],
+    [
+     "skirt",
+     "スカート"
+    ]
+   ],
+   "ex": [
+    [
+     "That's a nice dress!",
+     "すてきなワンピースだね！"
+    ],
+    [
+     "She wore a black dress to the party.",
+     "彼女はパーティーに黒いワンピースを着ていった。"
+    ]
+   ],
+   "ng": "dress はドレスアップした服だけでなく、ふだん着のワンピースにも使えます。",
+   "t": "「ワンピース」は英語で？one-pieceが水着になる理由"
+  },
+  {
+   "id": "mechanical-pencil",
+   "k": 1,
+   "q": "「シャーペン」は sharp pencil でいい？",
+   "a": "mechanical pencil",
+   "lead": "「シャープペンシル」は日本の商品名から広まった言い方です。sharp pencil と言うと「先がとがったえんぴつ」になってしまいます。",
+   "opts": [
+    [
+     "mechanical pencil",
+     "シャーペン（アメリカ）"
+    ],
+    [
+     "propelling pencil",
+     "シャーペン（イギリス）"
+    ],
+    [
+     "lead",
+     "シャーペンの芯"
+    ]
+   ],
+   "ex": [
+    [
+     "Can I borrow a mechanical pencil?",
+     "シャーペン貸してくれる？"
+    ],
+    [
+     "I ran out of lead.",
+     "シャーペンの芯がなくなっちゃった。"
+    ]
+   ],
+   "ng": "芯の lead は「レッド」と発音します。動詞の lead（リード）と同じつづりなので注意しましょう。",
+   "t": "「シャーペン」は英語で？sharp pencilが通じない理由"
+  },
+  {
+   "id": "stapler",
+   "k": 1,
+   "q": "「ホッチキス」は hotchkiss でいい？",
+   "a": "stapler",
+   "lead": "「ホッチキス」は、日本に入ってきた製品の名前がそのまま広まった言い方です。英語では道具の名前で呼びます。",
+   "opts": [
+    [
+     "stapler",
+     "ホッチキス"
+    ],
+    [
+     "staple",
+     "ホッチキスの針"
+    ],
+    [
+     "staple these together",
+     "これをホッチキスで留める"
+    ]
+   ],
+   "ex": [
+    [
+     "Do you have a stapler?",
+     "ホッチキスある？"
+    ],
+    [
+     "Could you staple these pages together?",
+     "このページをホッチキスで留めてもらえますか？"
+    ]
+   ],
+   "ng": "Hotchkiss は英語圏では人の名字や会社名として受け取られ、文房具の意味では通じません。",
+   "t": "「ホッチキス」は英語で？staplerとstapleの違い"
+  },
+  {
+   "id": "say-hi-for-me",
+   "k": 2,
+   "q": "「〇〇によろしく伝えて」は英語で？",
+   "a": "Say hi to ~ for me.",
+   "lead": "「よろしく」は英語にぴったりの言葉がありませんが、「あいさつを伝えて」という言い方なら自然に言えます。",
+   "opts": [
+    [
+     "Say hi to ~ for me.",
+     "〇〇によろしく（くだけた言い方）"
+    ],
+    [
+     "Give my best to ~.",
+     "〇〇によろしくお伝えください（ていねい）"
+    ],
+    [
+     "Tell ~ I said hello.",
+     "〇〇にこんにちはって言っておいて"
+    ]
+   ],
+   "ex": [
+    [
+     "Say hi to your mom for me.",
+     "お母さんによろしく伝えてね。"
+    ],
+    [
+     "Please give my best to your team.",
+     "チームの皆さんによろしくお伝えください。"
+    ]
+   ],
+   "ng": "Please regard me to ~. のような言い方は英語では使いません。",
+   "t": "「よろしく伝えて」は英語で？Say hi to ~ for meの使い方"
+  },
+  {
+   "id": "what-a-waste",
+   "k": 2,
+   "q": "「もったいない」は英語で？",
+   "a": "What a waste.",
+   "lead": "「もったいない」は日本らしい言葉と言われますが、場面ごとに英語でも気持ちを伝えられます。",
+   "opts": [
+    [
+     "What a waste.",
+     "もったいない（むだにしている）"
+    ],
+    [
+     "It's a shame to throw it away.",
+     "捨てるのはもったいない"
+    ],
+    [
+     "Don't let it go to waste.",
+     "むだにしないでね"
+    ]
+   ],
+   "ex": [
+    [
+     "You're not going to eat that? What a waste!",
+     "それ食べないの？もったいない！"
+    ],
+    [
+     "It's a shame to throw away perfectly good food.",
+     "まだ食べられる食べ物を捨てるのはもったいない。"
+    ]
+   ],
+   "ng": "人の才能が生かされていないときは It's a waste of your talent.（才能がもったいない）のように言えます。",
+   "t": "「もったいない」は英語で？What a wasteの使い方"
+  },
+  {
+   "id": "so-so",
+   "k": 2,
+   "q": "「微妙」は英語で？",
+   "a": "It's so-so.",
+   "lead": "「微妙」は、よくも悪くもない、ちょっと残念、という気持ちをやわらかく伝える言葉です。英語にも近い言い方があります。",
+   "opts": [
+    [
+     "It's so-so.",
+     "まあまあ、微妙"
+    ],
+    [
+     "It's not great.",
+     "あまりよくない（遠回しに）"
+    ],
+    [
+     "I'm not sure about it.",
+     "うーん、どうかな"
+    ]
+   ],
+   "ex": [
+    [
+     "How was the movie? — Hmm, so-so.",
+     "映画どうだった？—うーん、微妙。"
+    ],
+    [
+     "The new menu is OK, but not great.",
+     "新しいメニューは悪くないけど、微妙かな。"
+    ]
+   ],
+   "ng": "subtle は「さりげない、繊細な」というよい意味が多く、「微妙（いまいち）」の意味では使いません。",
+   "t": "「微妙」は英語で？so-soとnot greatの使い分け"
+  },
+  {
+   "id": "thats-so-you",
+   "k": 2,
+   "q": "「さすが！」は英語で？",
+   "a": "I knew you could do it!",
+   "lead": "「さすが」は、その人ならできると思っていた、という気持ちのほめ言葉です。英語では場面に合わせて言い方を選びます。",
+   "opts": [
+    [
+     "I knew you could do it!",
+     "さすが！（できると思ってた）"
+    ],
+    [
+     "That's so you.",
+     "さすが、あなたらしい"
+    ],
+    [
+     "Way to go!",
+     "さすが、よくやった！"
+    ]
+   ],
+   "ex": [
+    [
+     "You passed the exam? I knew you could do it!",
+     "試験受かったの？さすが！"
+    ],
+    [
+     "You brought snacks for everyone? That's so you.",
+     "みんなにお菓子持ってきたの？さすがだね。"
+    ]
+   ],
+   "ng": "As expected. は「予想どおり」という冷めた意味になりやすく、ほめ言葉にはなりにくいです。",
+   "t": "「さすが！」は英語で？ほめ言葉の言い方"
+  },
+  {
+   "id": "thanks-for-having-me",
+   "k": 2,
+   "q": "「お邪魔します」は英語で？",
+   "a": "Thanks for having me.",
+   "lead": "「お邪魔します」をそのまま訳すと「迷惑をかけます」になってしまいます。英語では招いてくれたお礼を言うのがふつうです。",
+   "opts": [
+    [
+     "Thanks for having me.",
+     "お邪魔します（招いてくれてありがとう）"
+    ],
+    [
+     "Thanks for inviting me.",
+     "呼んでくれてありがとう"
+    ],
+    [
+     "What a lovely place!",
+     "すてきなお家ですね"
+    ]
+   ],
+   "ex": [
+    [
+     "Hi! Thanks for having me.",
+     "こんにちは！お邪魔します。"
+    ],
+    [
+     "Thanks for having me. I brought some dessert.",
+     "お邪魔します。デザートを持ってきました。"
+    ]
+   ],
+   "ng": "Sorry to disturb you. は仕事中の人に話しかけるときの言い方で、家を訪ねたあいさつには合いません。",
+   "t": "「お邪魔します」は英語で？Thanks for having meの使い方"
+  },
+  {
+   "id": "here-you-go",
+   "k": 2,
+   "q": "物を渡すときの「どうぞ」は英語で？",
+   "a": "Here you go.",
+   "lead": "「どうぞ」を please で言おうとすると不自然になることがあります。物を渡すときと、先をゆずるときで言い方が変わります。",
+   "opts": [
+    [
+     "Here you go.",
+     "（物を渡して）どうぞ"
+    ],
+    [
+     "Go ahead.",
+     "（先に・自由に）どうぞ"
+    ],
+    [
+     "Help yourself.",
+     "（食べ物などを）ご自由にどうぞ"
+    ]
+   ],
+   "ex": [
+    [
+     "Can I see the menu? — Here you go.",
+     "メニューを見せてもらえますか？—どうぞ。"
+    ],
+    [
+     "Can I use your pen? — Sure, go ahead.",
+     "ペン使ってもいい？—どうぞ。"
+    ]
+   ],
+   "ng": "please は「お願いします」の意味なので、物を渡すときに Please. だけ言うと意味が通りにくくなります。",
+   "t": "「どうぞ」は英語で？Here you goとGo aheadの違い"
+  },
+  {
+   "id": "lucky-you",
+   "k": 2,
+   "q": "「いいなあ（うらやましい）」は英語で？",
+   "a": "Lucky you!",
+   "lead": "友だちのいい話に「いいなあ」と言いたいとき、英語では軽いうらやましさを明るく伝える言い方がよく使われます。",
+   "opts": [
+    [
+     "Lucky you!",
+     "いいなあ！"
+    ],
+    [
+     "I'm so jealous!",
+     "うらやましい！（明るく言えば悪い意味ではない）"
+    ],
+    [
+     "That sounds amazing!",
+     "それ最高だね！"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm going to Hawaii next week. — Lucky you!",
+     "来週ハワイに行くんだ。—いいなあ！"
+    ],
+    [
+     "You got tickets? I'm so jealous!",
+     "チケット取れたの？うらやましい！"
+    ]
+   ],
+   "ng": "envy は「ねたむ」という重い感じが出やすいので、友だちとの会話では jealous を明るく使うほうが自然です。",
+   "t": "「いいなあ」は英語で？Lucky you!とI'm jealousの使い方"
+  },
+  {
+   "id": "looks-good",
+   "k": 2,
+   "q": "「いい感じ！」は英語で？",
+   "a": "Looks good!",
+   "lead": "「いい感じ」は、見た目にも進み具合にも使える便利な言葉です。英語では何がいい感じなのかで言い方を変えます。",
+   "opts": [
+    [
+     "Looks good!",
+     "（見た目が）いい感じ"
+    ],
+    [
+     "Sounds good!",
+     "（話・案が）いい感じ"
+    ],
+    [
+     "It's going well.",
+     "（物事が）いい感じに進んでいる"
+    ]
+   ],
+   "ex": [
+    [
+     "How's my presentation? — Looks good!",
+     "私のプレゼンどう？—いい感じ！"
+    ],
+    [
+     "Let's meet at 7. — Sounds good!",
+     "7時に会おう。—いいね！"
+    ]
+   ],
+   "ng": "good feeling は「いい予感がする」（I have a good feeling about this.）という意味で使うことが多いです。",
+   "t": "「いい感じ」は英語で？Looks goodとSounds goodの違い"
+  },
+  {
+   "id": "got-it",
+   "k": 3,
+   "q": "「了解！」は英語で？",
+   "a": "Got it.",
+   "lead": "「了解」を OK. だけで返すこともできますが、ネイティブは内容をわかったことを伝える短い言い方もよく使います。",
+   "opts": [
+    [
+     "Got it.",
+     "了解、わかった"
+    ],
+    [
+     "Sounds good.",
+     "了解、それでいいよ"
+    ],
+    [
+     "Will do.",
+     "了解、やっておくね"
+    ]
+   ],
+   "ex": [
+    [
+     "The meeting moved to 3. — Got it.",
+     "会議は3時に変わったよ。—了解。"
+    ],
+    [
+     "Can you send me the file? — Will do.",
+     "ファイル送ってくれる？—了解、送っておくね。"
+    ]
+   ],
+   "ng": "Roger. は無線や軍隊の言い方のイメージが強く、ふだん使うと冗談っぽく聞こえることがあります。",
+   "t": "「了解」は英語で？Got itとWill doの使い分け"
+  },
+  {
+   "id": "after-you",
+   "k": 3,
+   "q": "「お先にどうぞ」は英語で？",
+   "a": "After you.",
+   "lead": "ドアの前やエレベーターで相手に先をゆずるとき、ネイティブがよく使う短いひとことがあります。",
+   "opts": [
+    [
+     "After you.",
+     "お先にどうぞ"
+    ],
+    [
+     "Go ahead.",
+     "どうぞ、先に"
+    ],
+    [
+     "You first.",
+     "あなたからどうぞ（くだけた言い方）"
+    ]
+   ],
+   "ex": [
+    [
+     "After you. — Oh, thank you.",
+     "お先にどうぞ。—あ、ありがとう。"
+    ],
+    [
+     "Go ahead, I'm not in a hurry.",
+     "どうぞ先に。急いでいないので。"
+    ]
+   ],
+   "ng": "Please go first. でも通じますが、After you. のほうがスマートでよく使われます。",
+   "t": "「お先にどうぞ」は英語で？After you.の使い方"
+  },
+  {
+   "id": "that-makes-sense",
+   "k": 3,
+   "q": "「なるほど」は I see. だけ？",
+   "a": "That makes sense.",
+   "lead": "I see. も使えますが、そればかりだとあまり話を聞いていないように聞こえることがあります。納得したことを伝える言い方も覚えておきましょう。",
+   "opts": [
+    [
+     "That makes sense.",
+     "なるほど、納得"
+    ],
+    [
+     "I see.",
+     "なるほど、そうなんだ"
+    ],
+    [
+     "Oh, I didn't know that.",
+     "へえ、知らなかった"
+    ]
+   ],
+   "ex": [
+    [
+     "It's cheaper if you book early. — That makes sense.",
+     "早めに予約すると安いんだよ。—なるほどね。"
+    ],
+    [
+     "Oh, I didn't know that. Thanks!",
+     "へえ、知らなかった。ありがとう！"
+    ]
+   ],
+   "ng": "I understand. は「（事情を）承知しました」とかたく聞こえるので、あいづちには That makes sense. のほうが自然です。",
+   "t": "「なるほど」は英語で？I seeだけじゃないあいづち"
+  },
+  {
+   "id": "no-rush",
+   "k": 3,
+   "q": "「急がなくていいよ」は英語で？",
+   "a": "No rush.",
+   "lead": "相手をせかしたくないとき、Don't hurry. よりもやわらかく伝わる言い方があります。",
+   "opts": [
+    [
+     "No rush.",
+     "急がなくていいよ"
+    ],
+    [
+     "Take your time.",
+     "ゆっくりでいいよ"
+    ],
+    [
+     "Whenever you're ready.",
+     "準備ができたらでいいよ"
+    ]
+   ],
+   "ex": [
+    [
+     "Can you check this when you have time? No rush.",
+     "時間があるときに確認してもらえる？急がないので。"
+    ],
+    [
+     "Take your time. I'll wait here.",
+     "ゆっくりでいいよ。ここで待ってるね。"
+    ]
+   ],
+   "ng": "Don't hurry. は命令の形なので、言い方によっては指示に聞こえます。No rush. のほうが気づかいが伝わります。",
+   "t": "「急がなくていいよ」は英語で？No rushとTake your time"
+  },
+  {
+   "id": "just-in-case",
+   "k": 3,
+   "q": "「念のため」は英語で？",
+   "a": "just in case",
+   "lead": "「念のため確認します」「念のため傘を持っていく」など、日本語でよく使う「念のため」は、英語でも短い言い方で表せます。",
+   "opts": [
+    [
+     "just in case",
+     "念のため"
+    ],
+    [
+     "just to be sure",
+     "念のため確かめると"
+    ],
+    [
+     "to be on the safe side",
+     "念には念を入れて"
+    ]
+   ],
+   "ex": [
+    [
+     "Take an umbrella, just in case.",
+     "念のため傘を持っていきなよ。"
+    ],
+    [
+     "Just to be sure, the meeting is at 10, right?",
+     "念のためだけど、会議は10時だよね？"
+    ]
+   ],
+   "ng": "for safety は「安全のために」という意味になり、確認の「念のため」とは少しずれます。",
+   "t": "「念のため」は英語で？just in caseの使い方"
+  },
+  {
+   "id": "feel-better",
+   "k": 3,
+   "q": "「お大事に」は英語で？",
+   "a": "Feel better soon.",
+   "lead": "体調をくずした人への「お大事に」は、英語では「早くよくなってね」という言い方がよく使われます。",
+   "opts": [
+    [
+     "Feel better soon.",
+     "早くよくなってね"
+    ],
+    [
+     "Get well soon.",
+     "お大事に（カードなどにも）"
+    ],
+    [
+     "Take care of yourself.",
+     "体を大事にしてね"
+    ]
+   ],
+   "ex": [
+    [
+     "I have a cold today. — Oh no, feel better soon!",
+     "今日風邪ひいちゃって。—えー、お大事に！"
+    ],
+    [
+     "Get well soon! We miss you.",
+     "早く元気になってね！みんな待ってるよ。"
+    ]
+   ],
+   "ng": "Take care. だけだと別れ際のあいさつに聞こえるので、病気の人には Feel better soon. を添えると気持ちが伝わります。",
+   "t": "「お大事に」は英語で？Feel better soonとGet well soon"
+  },
+  {
+   "id": "hang-in-there",
+   "k": 3,
+   "q": "落ちこんでいる人に「元気出して」は？",
+   "a": "Hang in there.",
+   "lead": "つらい状況の人に Cheer up! と言うと、場面によっては軽く聞こえることがあります。状況に合わせて言い方を選びましょう。",
+   "opts": [
+    [
+     "Hang in there.",
+     "（つらい状況でも）がんばって、もう少しだよ"
+    ],
+    [
+     "Cheer up!",
+     "元気出して！（軽い落ちこみに）"
+    ],
+    [
+     "I'm here for you.",
+     "そばにいるからね"
+    ]
+   ],
+   "ex": [
+    [
+     "Work has been really tough lately. — Hang in there.",
+     "最近仕事がほんとうにきつくて。—がんばって、応援してるよ。"
+    ],
+    [
+     "I'm here for you if you want to talk.",
+     "話したくなったら、いつでも聞くよ。"
+    ]
+   ],
+   "ng": "大切な人を亡くした人などには Cheer up! は合いません。I'm so sorry.（本当に残念です）のように気持ちに寄りそう言い方をしましょう。",
+   "t": "「元気出して」は英語で？Hang in thereとCheer upの違い"
+  },
+  {
+   "id": "im-full",
+   "k": 3,
+   "q": "「おなかいっぱい」は英語で？",
+   "a": "I'm full.",
+   "lead": "食事のあとの「おなかいっぱい」は簡単な言い方で伝えられます。断るときのひとことも一緒に覚えておくと便利です。",
+   "opts": [
+    [
+     "I'm full.",
+     "おなかいっぱい"
+    ],
+    [
+     "I'm stuffed.",
+     "もう食べられない（くだけた言い方）"
+    ],
+    [
+     "I couldn't eat another bite.",
+     "もうひと口も入らない"
+    ]
+   ],
+   "ex": [
+    [
+     "Do you want more? — No thanks, I'm full.",
+     "もっと食べる？—ありがとう、もうおなかいっぱい。"
+    ],
+    [
+     "That was delicious. I'm stuffed!",
+     "おいしかった。もうおなかいっぱい！"
+    ]
+   ],
+   "ng": "I'm full of ~ は「〜でいっぱい」という意味で、I'm full of energy.（元気いっぱい）のようにも使います。",
+   "t": "「おなかいっぱい」は英語で？I'm fullとI'm stuffed"
   }
  ]
 }
