@@ -7386,6 +7386,666 @@
    ],
    "ng": "ロケットの研究ほど難しくない、という大げさなたとえです。言い方によっては「こんなこともわからないの？」と聞こえるので注意しましょう。",
    "t": "「難しくない」は英語で？It's not rocket science"
+  },
+  {
+   "id": "coin-locker",
+   "k": 1,
+   "q": "駅の「コインロッカー」は英語で？",
+   "a": "locker",
+   "lead": "「コインロッカー」でも意味は伝わりますが、英語ではふつう locker だけで言います。",
+   "opts": [
+    [
+     "locker",
+     "ロッカー、コインロッカー"
+    ],
+    [
+     "luggage storage",
+     "荷物預かり所"
+    ],
+    [
+     "Are there any lockers here?",
+     "ここにコインロッカーはありますか？"
+    ]
+   ],
+   "ex": [
+    [
+     "Are there any lockers at the station?",
+     "駅にコインロッカーはありますか？"
+    ],
+    [
+     "You can leave your bags at the luggage storage.",
+     "荷物は荷物預かり所に預けられますよ。"
+    ]
+   ],
+   "ng": "いまはカードやアプリで払うロッカーも多く、coin をつけない言い方が一般的です。",
+   "t": "「コインロッカー」は英語で？lockerの使い方"
+  },
+  {
+   "id": "outlet-mall",
+   "k": 1,
+   "q": "「アウトレット」は outlet だけで通じる？",
+   "a": "outlet mall",
+   "lead": "アメリカで outlet だけだと、壁のコンセントの意味になることもあります。",
+   "opts": [
+    [
+     "outlet mall",
+     "アウトレットモール"
+    ],
+    [
+     "outlet store",
+     "アウトレットの店"
+    ],
+    [
+     "outlet",
+     "（アメリカで）コンセント"
+    ]
+   ],
+   "ex": [
+    [
+     "Let's go shopping at the outlet mall.",
+     "アウトレットに買い物に行こう。"
+    ],
+    [
+     "Is there an outlet near the table?",
+     "テーブルの近くにコンセントはありますか？"
+    ]
+   ],
+   "ng": "outlet はもともと「出口、はけ口」という意味で、売れ残りを安く売る店やコンセントの意味が生まれました。",
+   "t": "「アウトレット」は英語で？outlet mallとoutletの違い"
+  },
+  {
+   "id": "cashier",
+   "k": 1,
+   "q": "お店の「レジ」は英語で？",
+   "a": "checkout",
+   "lead": "お店の「レジ」は register（レジスター）を縮めた言葉です。場所を言うときは、英語では別の言い方をよく使います。",
+   "opts": [
+    [
+     "checkout",
+     "レジ（スーパーなどの会計場所）"
+    ],
+    [
+     "cash register",
+     "レジの機械"
+    ],
+    [
+     "cashier",
+     "レジ係"
+    ]
+   ],
+   "ex": [
+    [
+     "Where's the checkout?",
+     "レジはどこですか？"
+    ],
+    [
+     "Please pay at the cashier.",
+     "お会計はレジでお願いします。"
+    ]
+   ],
+   "ng": "セルフレジは self-checkout と言います。",
+   "t": "お店の「レジ」は英語で？checkoutとcashier"
+  },
+  {
+   "id": "top-up",
+   "k": 1,
+   "q": "交通系ICカードに「チャージする」は charge でいい？",
+   "a": "top up",
+   "lead": "カードにお金を入れる「チャージ」を charge と言うと、「料金を請求する」という意味に聞こえてしまいます。",
+   "opts": [
+    [
+     "top up",
+     "チャージする（イギリスなど）"
+    ],
+    [
+     "add money to",
+     "お金を入れる（アメリカ）"
+    ],
+    [
+     "charge",
+     "料金を請求する、充電する"
+    ]
+   ],
+   "ex": [
+    [
+     "I need to top up my train card.",
+     "電車のカードにチャージしないと。"
+    ],
+    [
+     "How do I add money to this card?",
+     "このカードにはどうやってチャージするんですか？"
+    ]
+   ],
+   "ng": "charge は「スマホを充電する」ときにはそのまま使えます。I need to charge my phone.",
+   "t": "「チャージする」は英語で？top upの使い方"
+  },
+  {
+   "id": "takeout",
+   "k": 1,
+   "q": "「テイクアウトで」は英語で？",
+   "a": "To go, please.",
+   "lead": "お店で持ち帰りにしたいとき、アメリカとイギリスで言い方が少し違います。",
+   "opts": [
+    [
+     "To go, please.",
+     "持ち帰りで（アメリカ）"
+    ],
+    [
+     "Takeaway, please.",
+     "持ち帰りで（イギリス）"
+    ],
+    [
+     "For here, please.",
+     "店内で"
+    ]
+   ],
+   "ex": [
+    [
+     "For here or to go? — To go, please.",
+     "店内でお召し上がりですか、お持ち帰りですか？—持ち帰りで。"
+    ],
+    [
+     "Let's get takeout tonight.",
+     "今夜はテイクアウトにしよう。"
+    ]
+   ],
+   "ng": "持ち帰りの料理そのものは、アメリカでは takeout、イギリスでは takeaway と呼びます。",
+   "t": "「テイクアウトで」は英語で？To go, pleaseの使い方"
+  },
+  {
+   "id": "flea-market",
+   "k": 1,
+   "q": "「フリーマーケット」は free market でいい？",
+   "a": "flea market",
+   "lead": "「フリーマーケット」は free（無料）ではなく、flea（ノミ）の市場という意味です。",
+   "opts": [
+    [
+     "flea market",
+     "フリーマーケット、のみの市"
+    ],
+    [
+     "yard sale",
+     "（家の前で開く）不用品セール"
+    ],
+    [
+     "secondhand",
+     "中古の"
+    ]
+   ],
+   "ex": [
+    [
+     "I bought this lamp at a flea market.",
+     "このランプはフリマで買ったんだ。"
+    ],
+    [
+     "Our neighbors are having a yard sale this weekend.",
+     "お隣さんが今週末、不用品セールをするよ。"
+    ]
+   ],
+   "ng": "free market と言うと、経済の「自由市場」という意味になってしまいます。古着にノミがいたことが名前の由来ともいわれます。",
+   "t": "「フリーマーケット」は英語で？flea marketの由来"
+  },
+  {
+   "id": "layoff",
+   "k": 1,
+   "q": "会社の「リストラ」は restructure でいい？",
+   "a": "layoff",
+   "lead": "「リストラ」は restructuring（組織の立て直し）を縮めた言葉ですが、日本語では人を減らすことを指します。英語では別の言い方をよく使います。",
+   "opts": [
+    [
+     "layoff",
+     "（会社の都合による）人員削減"
+    ],
+    [
+     "be laid off",
+     "リストラされる"
+    ],
+    [
+     "restructuring",
+     "組織の立て直し"
+    ]
+   ],
+   "ex": [
+    [
+     "The company announced layoffs.",
+     "会社が人員削減を発表した。"
+    ],
+    [
+     "My friend was laid off last year.",
+     "友だちが去年リストラされた。"
+    ]
+   ],
+   "ng": "be fired は本人の問題でクビになることで、会社の都合による be laid off とは意味が違います。",
+   "t": "「リストラ」は英語で？layoffの使い方"
+  },
+  {
+   "id": "manufacturer",
+   "k": 1,
+   "q": "「メーカー」は maker でいい？",
+   "a": "manufacturer",
+   "lead": "「家電メーカー」のような意味で maker を使うと、英語では少し不自然に聞こえることがあります。",
+   "opts": [
+    [
+     "manufacturer",
+     "メーカー、製造会社"
+    ],
+    [
+     "brand",
+     "ブランド、メーカー名"
+    ],
+    [
+     "company",
+     "会社"
+    ]
+   ],
+   "ex": [
+    [
+     "Which manufacturer makes this camera?",
+     "このカメラはどこのメーカー？"
+    ],
+    [
+     "What brand is your phone?",
+     "あなたのスマホはどこのメーカー？"
+    ]
+   ],
+   "ng": "maker は coffee maker（コーヒーメーカー）のように「〜をつくる道具」の意味でよく使います。",
+   "t": "「メーカー」は英語で？manufacturerとmakerの違い"
+  },
+  {
+   "id": "not-a-big-fan",
+   "k": 2,
+   "q": "「〜はちょっと苦手」は英語で？",
+   "a": "I'm not a big fan of ~.",
+   "lead": "食べ物や物事が好きではないことを、角を立てずに伝える言い方です。",
+   "opts": [
+    [
+     "I'm not a big fan of ~.",
+     "〜はちょっと苦手"
+    ],
+    [
+     "~ isn't really my thing.",
+     "〜はあんまり好きじゃない"
+    ],
+    [
+     "I'm not good at ~.",
+     "〜は得意じゃない"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm not a big fan of spicy food.",
+     "辛いものはちょっと苦手なんだ。"
+    ],
+    [
+     "Karaoke isn't really my thing.",
+     "カラオケはあんまり好きじゃないんだ。"
+    ]
+   ],
+   "ng": "I hate ~. と言うと強すぎるので、苦手な気持ちをやわらかく伝えたいときに便利です。",
+   "t": "「ちょっと苦手」は英語で？not a big fanの使い方"
+  },
+  {
+   "id": "pick-me-up",
+   "k": 2,
+   "q": "「迎えに来てくれる？」は英語で？",
+   "a": "Can you pick me up?",
+   "lead": "駅や空港まで車で迎えに来てほしいときの言い方です。",
+   "opts": [
+    [
+     "Can you pick me up?",
+     "迎えに来てくれる？"
+    ],
+    [
+     "I'll pick you up at seven.",
+     "7時に迎えに行くね"
+    ],
+    [
+     "Could you come and get me?",
+     "迎えに来てもらえる？"
+    ]
+   ],
+   "ex": [
+    [
+     "Can you pick me up at the station?",
+     "駅まで迎えに来てくれる？"
+    ],
+    [
+     "I'll pick you up at seven.",
+     "7時に迎えに行くね。"
+    ]
+   ],
+   "ng": "pick up には「拾い上げる」「受け取る」という意味もあり、人を車で迎えるときにもよく使います。",
+   "t": "「迎えに来て」は英語で？pick me upの使い方"
+  },
+  {
+   "id": "drop-me-off",
+   "k": 2,
+   "q": "「（車で）そこで降ろして」は英語で？",
+   "a": "Can you drop me off here?",
+   "lead": "車で送ってもらうときや、タクシーで降りる場所を伝えるときの言い方です。",
+   "opts": [
+    [
+     "Can you drop me off here?",
+     "ここで降ろしてもらえる？"
+    ],
+    [
+     "Can you give me a ride?",
+     "車で送ってくれる？"
+    ],
+    [
+     "Just here is fine.",
+     "このへんで大丈夫です"
+    ]
+   ],
+   "ex": [
+    [
+     "Can you drop me off at the station?",
+     "駅で降ろしてもらえる？"
+    ],
+    [
+     "Just here is fine, thanks.",
+     "このへんで大丈夫です、ありがとう。"
+    ]
+   ],
+   "ng": "「車で送る」は give someone a ride、目的地で「降ろす」は drop off と使い分けます。",
+   "t": "「降ろして」は英語で？drop me offの使い方"
+  },
+  {
+   "id": "out-of-your-way",
+   "k": 2,
+   "q": "「わざわざありがとう」は英語で？",
+   "a": "Thanks for going out of your way.",
+   "lead": "相手が手間をかけて何かしてくれたことに感謝するときの言い方です。",
+   "opts": [
+    [
+     "Thanks for going out of your way.",
+     "わざわざありがとう"
+    ],
+    [
+     "You didn't have to do that.",
+     "そんなことまでしてくれなくてよかったのに"
+    ],
+    [
+     "I really appreciate it.",
+     "本当に感謝してる"
+    ]
+   ],
+   "ex": [
+    [
+     "Thanks for going out of your way to help me.",
+     "わざわざ手伝ってくれてありがとう。"
+    ],
+    [
+     "You brought me lunch? You didn't have to do that!",
+     "お昼持ってきてくれたの？そこまでしなくてよかったのに！"
+    ]
+   ],
+   "ng": "out of one's way は「自分の道からそれて」という意味で、わざわざ遠回りしてくれたような手間をあらわします。",
+   "t": "「わざわざありがとう」は英語で？out of your way"
+  },
+  {
+   "id": "take-you-up-on-that",
+   "k": 2,
+   "q": "「お言葉に甘えて」は英語で？",
+   "a": "I'll take you up on that.",
+   "lead": "相手の申し出をありがたく受けるときの言い方です。",
+   "opts": [
+    [
+     "I'll take you up on that.",
+     "お言葉に甘えて"
+    ],
+    [
+     "If you insist.",
+     "そこまで言うなら（お言葉に甘えて）"
+    ],
+    [
+     "That's very kind of you.",
+     "ご親切にありがとう"
+    ]
+   ],
+   "ex": [
+    [
+     "You can stay at my place. — Really? I'll take you up on that.",
+     "うちに泊まっていいよ。—ほんと？お言葉に甘えて。"
+    ],
+    [
+     "Let me pay. — Well, if you insist. Thank you!",
+     "払わせて。—じゃあ、お言葉に甘えて。ありがとう！"
+    ]
+   ],
+   "ng": "If you insist. は、一度断ったあとに相手がもう一度すすめてくれたときに使うのが自然です。",
+   "t": "「お言葉に甘えて」は英語で？take you up on that"
+  },
+  {
+   "id": "i-can-manage",
+   "k": 2,
+   "q": "「大丈夫、自分でできるよ」は英語で？",
+   "a": "I can manage.",
+   "lead": "手伝いを申し出てもらったけれど、自分でできるときの、感じのいい断り方です。",
+   "opts": [
+    [
+     "I can manage.",
+     "大丈夫、自分でできる"
+    ],
+    [
+     "I've got it, thanks.",
+     "大丈夫、ありがとう"
+    ],
+    [
+     "Thanks, but I'm OK.",
+     "ありがとう、でも平気だよ"
+    ]
+   ],
+   "ex": [
+    [
+     "Do you need help with those bags? — Thanks, I can manage.",
+     "その荷物、手伝おうか？—ありがとう、自分で持てるよ。"
+    ],
+    [
+     "Let me get that for you. — I've got it, thanks.",
+     "それ取ってあげるよ。—大丈夫、ありがとう。"
+    ]
+   ],
+   "ng": "断るときも Thanks を添えると、申し出をうれしく思っている気持ちが伝わります。",
+   "t": "「自分でできる」は英語で？I can manageの使い方"
+  },
+  {
+   "id": "keep-me-posted",
+   "k": 3,
+   "q": "「何かわかったら教えてね」は英語で？",
+   "a": "Keep me posted.",
+   "lead": "状況が変わったら知らせてほしいと頼むときの、仕事でも日常でも使える言い方です。",
+   "opts": [
+    [
+     "Keep me posted.",
+     "何かあったら教えてね"
+    ],
+    [
+     "Let me know how it goes.",
+     "どうなったか教えてね"
+    ],
+    [
+     "Keep me in the loop.",
+     "（仕事で）情報を共有してね"
+    ]
+   ],
+   "ex": [
+    [
+     "I'll call the doctor tomorrow. — OK, keep me posted.",
+     "明日病院に電話してみる。—わかった、何かわかったら教えてね。"
+    ],
+    [
+     "Please keep me in the loop on the project.",
+     "プロジェクトのことは私にも共有してください。"
+    ]
+   ],
+   "ng": "post には「知らせる」という意味があり、keep me posted で「ずっと知らせ続けて」という意味になります。",
+   "t": "「何かわかったら教えて」は英語で？Keep me posted"
+  },
+  {
+   "id": "up-in-the-air",
+   "k": 3,
+   "q": "「まだ決まってない」は英語で？",
+   "a": "It's still up in the air.",
+   "lead": "予定や計画がまだはっきり決まっていないことを伝える言い方です。",
+   "opts": [
+    [
+     "It's still up in the air.",
+     "まだ決まってない"
+    ],
+    [
+     "Nothing's been decided yet.",
+     "まだ何も決まってない"
+    ],
+    [
+     "It's not set in stone.",
+     "確定ではない"
+    ]
+   ],
+   "ex": [
+    [
+     "Are you going abroad this summer? — It's still up in the air.",
+     "この夏は海外に行くの？—まだ決まってないんだ。"
+    ],
+    [
+     "The date isn't set in stone yet.",
+     "日にちはまだ確定じゃないよ。"
+    ]
+   ],
+   "ng": "宙に浮いている、というイメージの言い方です。set in stone は「石に刻まれた」から「変わらない、確定の」という意味になります。",
+   "t": "「まだ決まってない」は英語で？up in the air"
+  },
+  {
+   "id": "thats-the-spirit",
+   "k": 3,
+   "q": "「その意気だ！」は英語で？",
+   "a": "That's the spirit!",
+   "lead": "前向きなことを言った相手を、元気よく応援する言い方です。",
+   "opts": [
+    [
+     "That's the spirit!",
+     "その意気だ！"
+    ],
+    [
+     "Now you're talking!",
+     "そうこなくっちゃ！"
+    ],
+    [
+     "Good attitude!",
+     "いい心がけだね"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm not giving up! — That's the spirit!",
+     "あきらめないよ！—その意気だ！"
+    ],
+    [
+     "OK, let's do it! — Now you're talking!",
+     "よし、やろう！—そうこなくっちゃ！"
+    ]
+   ],
+   "ng": "spirit は「気持ち、心意気」のことで、落ちこんでいた人が前を向いたときなどにぴったりです。",
+   "t": "「その意気だ」は英語で？That's the spiritの使い方"
+  },
+  {
+   "id": "ill-pass",
+   "k": 3,
+   "q": "「今回はやめておく」は英語で？",
+   "a": "I'll pass.",
+   "lead": "誘いや食べ物などを、軽く断りたいときの言い方です。",
+   "opts": [
+    [
+     "I'll pass.",
+     "今回はやめておく"
+    ],
+    [
+     "I think I'll sit this one out.",
+     "今回は見送るよ"
+    ],
+    [
+     "Maybe next time.",
+     "また今度ね"
+    ]
+   ],
+   "ex": [
+    [
+     "Want some more cake? — I'll pass, thanks.",
+     "ケーキもっといる？—やめておく、ありがとう。"
+    ],
+    [
+     "I'm tired, so I think I'll sit this one out.",
+     "疲れてるから、今回は見送るよ。"
+    ]
+   ],
+   "ng": "トランプなどのゲームで自分の番を見送る pass から来た言い方です。thanks をつけるとやわらかくなります。",
+   "t": "「今回はやめておく」は英語で？I'll passの使い方"
+  },
+  {
+   "id": "lets-get-together",
+   "k": 3,
+   "q": "「今度集まろうよ」は英語で？",
+   "a": "Let's get together sometime.",
+   "lead": "久しぶりに会った人や友だちと、また会おうと約束するときの言い方です。",
+   "opts": [
+    [
+     "Let's get together sometime.",
+     "今度集まろうよ"
+    ],
+    [
+     "We should catch up soon.",
+     "近いうちにゆっくり話そう"
+    ],
+    [
+     "Let's grab a coffee.",
+     "お茶でもしよう"
+    ]
+   ],
+   "ex": [
+    [
+     "It was great to see you. Let's get together sometime.",
+     "会えてよかった。今度また集まろうよ。"
+    ],
+    [
+     "We should catch up soon. Let's grab a coffee.",
+     "近いうちにゆっくり話そう。お茶でもしようよ。"
+    ]
+   ],
+   "ng": "sometime だけだとあいさつで終わることも多いので、本当に会いたいときは How about next Friday? のように日にちを出しましょう。",
+   "t": "「今度集まろう」は英語で？get togetherの使い方"
+  },
+  {
+   "id": "get-the-ball-rolling",
+   "k": 3,
+   "q": "「とりあえず始めよう」は英語で？",
+   "a": "Let's get the ball rolling.",
+   "lead": "会議や作業などを、まず動き出させようと言うときの言い方です。",
+   "opts": [
+    [
+     "Let's get the ball rolling.",
+     "とりあえず始めよう"
+    ],
+    [
+     "Let's get started.",
+     "始めましょう"
+    ],
+    [
+     "Let's kick things off.",
+     "さっそく始めよう"
+    ]
+   ],
+   "ex": [
+    [
+     "Everyone's here, so let's get the ball rolling.",
+     "みんなそろったから、始めよう。"
+    ],
+    [
+     "Let's kick things off with a quick update.",
+     "まずは簡単な報告から始めましょう。"
+    ]
+   ],
+   "ng": "ボールを転がし始める、というたとえで、一度動き出せば進んでいくというイメージです。",
+   "t": "「とりあえず始めよう」は英語で？get the ball rolling"
   }
  ]
 }
