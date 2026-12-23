@@ -8046,6 +8046,666 @@
    ],
    "ng": "ボールを転がし始める、というたとえで、一度動き出せば進んでいくというイメージです。",
    "t": "「とりあえず始めよう」は英語で？get the ball rolling"
+  },
+  {
+   "id": "not-punctual",
+   "k": 1,
+   "q": "時間に「ルーズ」は loose でいい？",
+   "a": "not punctual",
+   "lead": "時間や約束をきちんと守らない「ルーズな人」を loose と言うと、英語では「だらしない」「ふしだら」などの別の意味に取られることがあります。",
+   "opts": [
+    [
+     "not punctual",
+     "時間にルーズ"
+    ],
+    [
+     "always late",
+     "いつも遅れてくる"
+    ],
+    [
+     "sloppy",
+     "（仕事などが）いいかげんな"
+    ]
+   ],
+   "ex": [
+    [
+     "My brother isn't very punctual.",
+     "兄は時間にルーズなんだ。"
+    ],
+    [
+     "This report is a bit sloppy.",
+     "このレポートはちょっといいかげんだ。"
+    ]
+   ],
+   "ng": "punctual は「時間をきっちり守る」という意味で、She's always punctual. のようにほめ言葉としても使えます。",
+   "t": "時間に「ルーズ」は英語で？punctualの使い方"
+  },
+  {
+   "id": "in-a-rut",
+   "k": 1,
+   "q": "「マンネリ」は英語で？",
+   "a": "in a rut",
+   "lead": "毎日同じことのくり返しで新鮮さがない「マンネリ」は、mannerism（くせ、型にはまった表現）を縮めた言葉です。英語ではふつう別の言い方をします。",
+   "opts": [
+    [
+     "in a rut",
+     "マンネリになっている"
+    ],
+    [
+     "the same old routine",
+     "いつもと同じくり返し"
+    ],
+    [
+     "get out of a rut",
+     "マンネリから抜け出す"
+    ]
+   ],
+   "ex": [
+    [
+     "I feel like I'm stuck in a rut at work.",
+     "仕事がマンネリになってる気がする。"
+    ],
+    [
+     "Let's try something new to get out of this rut.",
+     "マンネリから抜け出すために新しいことをやってみよう。"
+    ]
+   ],
+   "ng": "rut は車輪が何度も通ってできた「わだち」のことで、そこから抜け出せない様子をたとえています。",
+   "t": "「マンネリ」は英語で？in a rutの使い方"
+  },
+  {
+   "id": "wealthy",
+   "k": 1,
+   "q": "「セレブ」はお金持ちの意味で使える？",
+   "a": "wealthy",
+   "lead": "日本語の「セレブ」は「お金持ち」の意味で使われますが、英語の celebrity（celeb）は「有名人」のことです。",
+   "opts": [
+    [
+     "wealthy / rich",
+     "お金持ちの"
+    ],
+    [
+     "celebrity",
+     "有名人"
+    ],
+    [
+     "fancy",
+     "高級な、しゃれた"
+    ]
+   ],
+   "ex": [
+    [
+     "My aunt lives in a wealthy neighborhood.",
+     "おばはお金持ちの多い地域に住んでいる。"
+    ],
+    [
+     "We stayed at a fancy hotel.",
+     "高級なホテルに泊まった。"
+    ]
+   ],
+   "ng": "お金持ちでも有名でなければ celebrity とは呼びません。逆に、有名人ならお金持ちでなくても celebrity です。",
+   "t": "「セレブ」は英語で？celebrityとwealthyの違い"
+  },
+  {
+   "id": "go-for-it",
+   "k": 1,
+   "q": "応援の「ファイト！」は fight でいい？",
+   "a": "Go for it!",
+   "lead": "がんばる人に「ファイト！」と声をかけても、英語の fight は「戦え、けんかしろ」という意味に聞こえてしまいます。",
+   "opts": [
+    [
+     "Go for it!",
+     "がんばって！やってみなよ！"
+    ],
+    [
+     "You can do it!",
+     "あなたならできる！"
+    ],
+    [
+     "Come on!",
+     "いけー！（試合の応援で）"
+    ]
+   ],
+   "ex": [
+    [
+     "You want to try out for the team? Go for it!",
+     "チームのテストを受けたいの？がんばって！"
+    ],
+    [
+     "Come on, you can do it!",
+     "いけー、あなたならできる！"
+    ]
+   ],
+   "ng": "スポーツの応援では、チーム名や選手の名前を呼んで Let's go! と言うのもよく聞かれます。",
+   "t": "応援の「ファイト」は英語で？Go for it!の使い方"
+  },
+  {
+   "id": "motorcycle",
+   "k": 1,
+   "q": "「バイク」は bike でいい？",
+   "a": "motorcycle",
+   "lead": "日本語の「バイク」はふつうオートバイのことですが、英語で bike と言うと、まず自転車だと思われます。",
+   "opts": [
+    [
+     "motorcycle",
+     "バイク、オートバイ"
+    ],
+    [
+     "scooter",
+     "スクーター"
+    ],
+    [
+     "bike",
+     "自転車（オートバイの意味のこともある）"
+    ]
+   ],
+   "ex": [
+    [
+     "My dad rides a motorcycle to work.",
+     "父はバイクで通勤している。"
+    ],
+    [
+     "I ride my bike to school.",
+     "自転車で学校に行っている。"
+    ]
+   ],
+   "ng": "英語でも bike がオートバイを指すことはありますが、はっきり伝えたいときは motorcycle と言うと誤解がありません。",
+   "t": "「バイク」は英語で？motorcycleとbikeの違い"
+  },
+  {
+   "id": "written-test",
+   "k": 1,
+   "q": "「ペーパーテスト」は paper test でいい？",
+   "a": "written test",
+   "lead": "筆記試験のことを「ペーパーテスト」と言いますが、英語では別の言い方がふつうです。",
+   "opts": [
+    [
+     "written test / written exam",
+     "筆記試験、ペーパーテスト"
+    ],
+    [
+     "oral exam",
+     "口述試験、面接試験"
+    ],
+    [
+     "practical test",
+     "実技試験"
+    ]
+   ],
+   "ex": [
+    [
+     "The driving test has a written test and a practical test.",
+     "運転免許の試験には筆記と実技がある。"
+    ],
+    [
+     "I passed the written exam!",
+     "筆記試験に受かった！"
+    ]
+   ],
+   "ng": "paper には「論文、レポート」という意味もあり、a paper test と言うと伝わりにくいことがあります。",
+   "t": "「ペーパーテスト」は英語で？written testの使い方"
+  },
+  {
+   "id": "nail-polish",
+   "k": 1,
+   "q": "「マニキュア」を塗るは英語で？",
+   "a": "nail polish",
+   "lead": "日本語の「マニキュア」は爪に塗るものを指しますが、英語の manicure は「手や爪のお手入れ」のことです。",
+   "opts": [
+    [
+     "nail polish",
+     "マニキュア（塗るもの）"
+    ],
+    [
+     "get a manicure",
+     "（お店で）爪の手入れをしてもらう"
+    ],
+    [
+     "paint my nails",
+     "爪にマニキュアを塗る"
+    ]
+   ],
+   "ex": [
+    [
+     "I like your nail polish!",
+     "そのマニキュアの色、いいね！"
+    ],
+    [
+     "I'm going to get a manicure this weekend.",
+     "週末にネイルサロンに行くんだ。"
+    ]
+   ],
+   "ng": "足の爪のお手入れは pedicure と言います。イギリスでは nail varnish とも言います。",
+   "t": "「マニキュア」は英語で？nail polishとmanicureの違い"
+  },
+  {
+   "id": "sorry-to-bother-you",
+   "k": 2,
+   "q": "「お手数ですが」は英語で？",
+   "a": "Sorry to bother you, but...",
+   "lead": "人に何かを頼むとき、ひとこと添えるとぐっとていねいに聞こえます。",
+   "opts": [
+    [
+     "Sorry to bother you, but...",
+     "お手数ですが、お忙しいところすみませんが"
+    ],
+    [
+     "I hate to ask, but...",
+     "頼みにくいんだけど"
+    ],
+    [
+     "If it's not too much trouble,",
+     "ご面倒でなければ"
+    ]
+   ],
+   "ex": [
+    [
+     "Sorry to bother you, but could you check this for me?",
+     "お手数ですが、これを確認していただけますか？"
+    ],
+    [
+     "If it's not too much trouble, could you send me the file?",
+     "ご面倒でなければ、ファイルを送っていただけますか？"
+    ]
+   ],
+   "ng": "メールでは Sorry to bother you の代わりに I hope this isn't too much trouble. のような書き方もよく使われます。",
+   "t": "「お手数ですが」は英語で？Sorry to bother youの使い方"
+  },
+  {
+   "id": "stomachache",
+   "k": 2,
+   "q": "「お腹が痛い」は英語で？",
+   "a": "I have a stomachache.",
+   "lead": "体調が悪いことを伝えるときの基本の言い方です。",
+   "opts": [
+    [
+     "I have a stomachache.",
+     "お腹が痛い"
+    ],
+    [
+     "My stomach hurts.",
+     "お腹が痛い（くだけた言い方）"
+    ],
+    [
+     "I feel sick.",
+     "気持ちが悪い、吐き気がする"
+    ]
+   ],
+   "ex": [
+    [
+     "I have a stomachache, so I'll skip lunch.",
+     "お腹が痛いから、お昼はやめておく。"
+    ],
+    [
+     "I feel sick. I think I ate too much.",
+     "気持ち悪い。食べすぎたみたい。"
+    ]
+   ],
+   "ng": "頭痛は headache、歯の痛みは toothache のように、痛む場所に ache をつけて言います。",
+   "t": "「お腹が痛い」は英語で？stomachacheの使い方"
+  },
+  {
+   "id": "transfer-trains",
+   "k": 2,
+   "q": "電車の「乗り換え」は英語で？",
+   "a": "change trains",
+   "lead": "駅で別の電車に乗り換えるとき、英語では「電車を替える」と言います。",
+   "opts": [
+    [
+     "change trains",
+     "電車を乗り換える"
+    ],
+    [
+     "transfer to the ~ Line",
+     "〜線に乗り換える"
+    ],
+    [
+     "Where do I change?",
+     "どこで乗り換えればいいですか？"
+    ]
+   ],
+   "ex": [
+    [
+     "You need to change trains at Shinjuku.",
+     "新宿で乗り換えが必要です。"
+    ],
+    [
+     "Transfer to the Yamanote Line at Tokyo Station.",
+     "東京駅で山手線に乗り換えてください。"
+    ]
+   ],
+   "ng": "電車は2本以上になるので、trains と複数の形にするのがポイントです。",
+   "t": "「乗り換え」は英語で？change trainsの使い方"
+  },
+  {
+   "id": "just-looking",
+   "k": 2,
+   "q": "お店で「見てるだけです」は英語で？",
+   "a": "I'm just looking.",
+   "lead": "店員さんに声をかけられたけれど、まだ見ているだけのときの決まった言い方です。",
+   "opts": [
+    [
+     "I'm just looking, thanks.",
+     "見てるだけです、ありがとう"
+    ],
+    [
+     "I'm just browsing.",
+     "ちょっと見ているだけです"
+    ],
+    [
+     "I'll let you know if I need help.",
+     "何かあったら声をかけますね"
+    ]
+   ],
+   "ex": [
+    [
+     "Can I help you find something? — I'm just looking, thanks.",
+     "何かお探しですか？—見てるだけです、ありがとう。"
+    ],
+    [
+     "I'm just browsing. I'll let you know if I need help.",
+     "ちょっと見てるだけです。何かあったら声をかけますね。"
+    ]
+   ],
+   "ng": "thanks を添えると、店員さんへの感じのよい返事になります。",
+   "t": "「見てるだけです」は英語で？I'm just lookingの使い方"
+  },
+  {
+   "id": "im-easy",
+   "k": 2,
+   "q": "「何でもいいよ」は英語で？",
+   "a": "I'm easy.",
+   "lead": "どこで食べるか、何をするかを聞かれて、こだわりがないときの言い方です。",
+   "opts": [
+    [
+     "I'm easy.",
+     "何でもいいよ、合わせるよ"
+    ],
+    [
+     "Anything is fine.",
+     "何でもいいよ"
+    ],
+    [
+     "I don't mind either way.",
+     "どっちでもいいよ"
+    ]
+   ],
+   "ex": [
+    [
+     "Pizza or sushi? — I'm easy. You choose.",
+     "ピザとお寿司どっちがいい？—何でもいいよ。選んで。"
+    ],
+    [
+     "I don't mind either way.",
+     "どっちでも大丈夫だよ。"
+    ]
+   ],
+   "ng": "I don't care. と言うと「どうでもいい」と冷たく聞こえることがあるので、I'm easy. や I don't mind. が無難です。",
+   "t": "「何でもいいよ」は英語で？I'm easyの使い方"
+  },
+  {
+   "id": "hit-the-books",
+   "k": 3,
+   "q": "「がっつり勉強する」は英語で？",
+   "a": "hit the books",
+   "lead": "テスト前などに、本気で勉強に取りかかることを表すくだけた言い方です。",
+   "opts": [
+    [
+     "hit the books",
+     "がっつり勉強する"
+    ],
+    [
+     "study hard",
+     "一生懸命勉強する"
+    ],
+    [
+     "pull an all-nighter",
+     "徹夜する"
+    ]
+   ],
+   "ex": [
+    [
+     "I have an exam tomorrow, so I need to hit the books tonight.",
+     "明日試験だから、今夜はがっつり勉強しないと。"
+    ],
+    [
+     "I pulled an all-nighter before the test.",
+     "テストの前に徹夜した。"
+    ]
+   ],
+   "ng": "本をたたくわけではなく、「本に向かってぶつかっていく」ような勢いを表しています。",
+   "t": "「がっつり勉強する」は英語で？hit the books"
+  },
+  {
+   "id": "call-it-even",
+   "k": 3,
+   "q": "「これでおあいこね」は英語で？",
+   "a": "Let's call it even.",
+   "lead": "貸し借りがなくなったときや、おたがいさまのときに使う言い方です。",
+   "opts": [
+    [
+     "Let's call it even.",
+     "これでおあいこね"
+    ],
+    [
+     "We're even.",
+     "これで貸し借りなしだね"
+    ],
+    [
+     "Now we're square.",
+     "これで帳消しだね"
+    ]
+   ],
+   "ex": [
+    [
+     "You paid for lunch, so I'll get the coffee. Let's call it even.",
+     "お昼出してくれたから、コーヒーは私が。これでおあいこね。"
+    ],
+    [
+     "Thanks for helping me move. — You helped me last time, so we're even.",
+     "引っ越し手伝ってくれてありがとう。—前に手伝ってもらったから、これでおあいこだよ。"
+    ]
+   ],
+   "ng": "even には「平らな、同じ」という意味があり、貸し借りがつり合った状態を表します。",
+   "t": "「おあいこ」は英語で？call it evenの使い方"
+  },
+  {
+   "id": "cut-to-the-chase",
+   "k": 3,
+   "q": "「単刀直入に言うと」は英語で？",
+   "a": "Let me cut to the chase.",
+   "lead": "前置きを省いて、すぐに本題に入りたいときの言い方です。",
+   "opts": [
+    [
+     "Let me cut to the chase.",
+     "単刀直入に言うと"
+    ],
+    [
+     "Let's get to the point.",
+     "本題に入ろう"
+    ],
+    [
+     "To put it simply,",
+     "簡単に言うと"
+    ]
+   ],
+   "ex": [
+    [
+     "I know you're busy, so let me cut to the chase.",
+     "忙しいだろうから、単刀直入に言うね。"
+    ],
+    [
+     "Let's get to the point. What do you need?",
+     "本題に入ろう。何が必要なの？"
+    ]
+   ],
+   "ng": "昔の映画で、退屈な場面を飛ばして追いかけっこ（chase）の場面に切りかえたことから生まれた言い方です。",
+   "t": "「単刀直入に」は英語で？cut to the chase"
+  },
+  {
+   "id": "cold-feet",
+   "k": 3,
+   "q": "「直前で怖気づく」は英語で？",
+   "a": "get cold feet",
+   "lead": "決めていたことを前にして、急に不安になって尻ごみすることを表す言い方です。",
+   "opts": [
+    [
+     "get cold feet",
+     "直前で怖気づく"
+    ],
+    [
+     "have second thoughts",
+     "考え直す、迷い始める"
+    ],
+    [
+     "chicken out",
+     "怖くなってやめる（くだけた言い方）"
+    ]
+   ],
+   "ex": [
+    [
+     "I was going to skydive, but I got cold feet.",
+     "スカイダイビングをするつもりだったけど、直前で怖気づいた。"
+    ],
+    [
+     "I'm having second thoughts about the trip.",
+     "旅行のこと、ちょっと迷い始めてる。"
+    ]
+   ],
+   "ng": "結婚式の前に不安になることを表すときにもよく使われます。",
+   "t": "「怖気づく」は英語で？get cold feetの使い方"
+  },
+  {
+   "id": "bite-the-bullet",
+   "k": 3,
+   "q": "「腹をくくってやる」は英語で？",
+   "a": "bite the bullet",
+   "lead": "嫌なことやつらいことを、覚悟を決めてやるときの言い方です。",
+   "opts": [
+    [
+     "bite the bullet",
+     "腹をくくってやる"
+    ],
+    [
+     "just do it",
+     "とにかくやる"
+    ],
+    [
+     "get it over with",
+     "さっさと済ませる"
+    ]
+   ],
+   "ex": [
+    [
+     "I hate going to the dentist, but I'll bite the bullet.",
+     "歯医者は嫌いだけど、腹をくくって行くよ。"
+    ],
+    [
+     "Let's just get it over with.",
+     "さっさと済ませちゃおう。"
+    ]
+   ],
+   "ng": "麻酔がなかった昔、治療の痛みに耐えるために弾丸をかんだという話が由来とされています。",
+   "t": "「腹をくくる」は英語で？bite the bulletの使い方"
+  },
+  {
+   "id": "beat-around-the-bush",
+   "k": 3,
+   "q": "「遠回しに言わないで」は英語で？",
+   "a": "Don't beat around the bush.",
+   "lead": "相手がなかなか本題を言わないとき、はっきり言ってほしいと伝える言い方です。",
+   "opts": [
+    [
+     "Don't beat around the bush.",
+     "遠回しに言わないで"
+    ],
+    [
+     "Just say it.",
+     "はっきり言って"
+    ],
+    [
+     "What are you trying to say?",
+     "何が言いたいの？"
+    ]
+   ],
+   "ex": [
+    [
+     "Stop beating around the bush and tell me what happened.",
+     "遠回しに言わないで、何があったか教えて。"
+    ],
+    [
+     "Just say it. I won't be mad.",
+     "はっきり言って。怒らないから。"
+    ]
+   ],
+   "ng": "茂み（bush）の周りをたたいて獲物を追い出すだけで、本当の獲物をとりに行かない、というたとえです。",
+   "t": "「遠回しに言わないで」は英語で？beat around the bush"
+  },
+  {
+   "id": "go-the-extra-mile",
+   "k": 3,
+   "q": "「期待以上のことをする」は英語で？",
+   "a": "go the extra mile",
+   "lead": "求められた以上の努力をすることを表す、ほめ言葉としてよく使われる言い方です。",
+   "opts": [
+    [
+     "go the extra mile",
+     "期待以上のことをする、ひと手間かける"
+    ],
+    [
+     "above and beyond",
+     "期待をはるかに超えて"
+    ],
+    [
+     "put in extra effort",
+     "さらに努力する"
+    ]
+   ],
+   "ex": [
+    [
+     "The hotel staff really went the extra mile for us.",
+     "ホテルのスタッフは私たちのために本当によくしてくれた。"
+    ],
+    [
+     "Our manager went above and beyond to help the team.",
+     "部長はチームのために期待をはるかに超えて頑張ってくれた。"
+    ]
+   ],
+   "ng": "仕事の評価や、お店へのお礼の言葉としても使われる、前向きな表現です。",
+   "t": "「期待以上」は英語で？go the extra mileの使い方"
+  },
+  {
+   "id": "over-the-moon",
+   "k": 3,
+   "q": "「大喜びしている」は英語で？",
+   "a": "I'm over the moon.",
+   "lead": "とてもうれしいことがあったときの、気持ちが舞い上がるような言い方です。",
+   "opts": [
+    [
+     "I'm over the moon.",
+     "大喜びしている、すごくうれしい"
+    ],
+    [
+     "I'm thrilled.",
+     "わくわくしている、大喜び"
+    ],
+    [
+     "I couldn't be happier.",
+     "これ以上ないくらいうれしい"
+    ]
+   ],
+   "ex": [
+    [
+     "I got the job! I'm over the moon!",
+     "仕事が決まった！すごくうれしい！"
+    ],
+    [
+     "I couldn't be happier for you.",
+     "あなたのことで、これ以上ないくらいうれしいよ。"
+    ]
+   ],
+   "ng": "月を飛びこえるほどうれしい、という意味で、イギリスでよく使われる言い方です。",
+   "t": "「大喜び」は英語で？over the moonの使い方"
   }
  ]
 }
