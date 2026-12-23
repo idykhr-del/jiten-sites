@@ -2,39 +2,6 @@
  "note": "未公開の記事。tools/publish_next.py で先頭から1本ずつ data.json へ移す",
  "items": [
   {
-   "id": "sounds-good",
-   "k": 3,
-   "q": "提案に「いいね」と返すなら？",
-   "a": "Sounds good.",
-   "lead": "「6時に駅で待ち合わせよう」と言われたとき。Good. や Yes. だけより自然な返し方があります。",
-   "opts": [
-    [
-     "Sounds good.",
-     "いいね、それでいこう"
-    ],
-    [
-     "Sounds like a plan.",
-     "決まりだね"
-    ],
-    [
-     "I'm in.",
-     "私も参加する"
-    ]
-   ],
-   "ex": [
-    [
-     "Let's meet at the station at six. — Sounds good.",
-     "6時に駅で会おう。—いいね。"
-    ],
-    [
-     "We're going bowling tonight. Wanna come? — I'm in!",
-     "今夜ボウリング行くけど来る？—行く！"
-    ]
-   ],
-   "ng": "Sounds good. の主語 That が省略された形です。メールやチャットでもそのまま使えます。",
-   "t": "提案に「いいね」は英語で？Sounds goodの使い方"
-  },
-  {
    "id": "have-a-seat",
    "k": 1,
    "q": "「座ってください」は Sit down, please. でいい？",
