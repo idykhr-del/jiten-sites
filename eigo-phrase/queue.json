@@ -2898,6 +2898,633 @@
    ],
    "ng": "What's up? に I'm fine. と答えると、質問とかみ合わない感じになります。",
    "t": "What's up?の答え方は？Not muchの使い方"
+  },
+  {
+   "id": "roller-coaster",
+   "k": 1,
+   "q": "「ジェットコースター」は jet coaster でいい？",
+   "a": "roller coaster",
+   "lead": "「ジェットコースター」は日本で生まれた言い方です。英語で jet coaster と言っても、ほとんど通じません。",
+   "opts": [
+    [
+     "roller coaster",
+     "ジェットコースター"
+    ],
+    [
+     "ride the roller coaster",
+     "ジェットコースターに乗る"
+    ],
+    [
+     "an emotional roller coaster",
+     "気持ちの浮き沈みが激しいこと"
+    ]
+   ],
+   "ex": [
+    [
+     "Do you want to ride the roller coaster?",
+     "ジェットコースター乗りたい？"
+    ],
+    [
+     "This week has been a roller coaster.",
+     "今週は浮き沈みが激しかった。"
+    ]
+   ],
+   "ng": "roller coaster は「浮き沈みの激しいこと」のたとえとしてもよく使われます。",
+   "t": "「ジェットコースター」は英語で？roller coasterの使い方"
+  },
+  {
+   "id": "stroller",
+   "k": 1,
+   "q": "「ベビーカー」は baby car でいい？",
+   "a": "stroller",
+   "lead": "「ベビーカー」は和製英語です。baby car と言うと、子ども用のおもちゃの車のように聞こえてしまいます。",
+   "opts": [
+    [
+     "stroller",
+     "ベビーカー（アメリカ）"
+    ],
+    [
+     "pushchair / buggy",
+     "ベビーカー（イギリス）"
+    ],
+    [
+     "pram",
+     "寝かせて乗せるタイプのベビーカー（イギリス）"
+    ]
+   ],
+   "ex": [
+    [
+     "Is there an elevator? I have a stroller.",
+     "エレベーターはありますか？ベビーカーがあるので。"
+    ],
+    [
+     "You can leave your stroller here.",
+     "ベビーカーはここに置いていいですよ。"
+    ]
+   ],
+   "ng": "baby car という言い方は英語ではふつう使いません。",
+   "t": "「ベビーカー」は英語で？strollerの使い方"
+  },
+  {
+   "id": "wake-up-call",
+   "k": 1,
+   "q": "ホテルの「モーニングコール」は morning call でいい？",
+   "a": "wake-up call",
+   "lead": "ホテルで起こしてもらう電話を、英語では morning call とは言いません。",
+   "opts": [
+    [
+     "wake-up call",
+     "モーニングコール"
+    ],
+    [
+     "Could I get a wake-up call at 6?",
+     "6時にモーニングコールをお願いできますか"
+    ],
+    [
+     "a wake-up call",
+     "（比喩で）目が覚めるような出来事"
+    ]
+   ],
+   "ex": [
+    [
+     "Could I get a wake-up call at 6:30, please?",
+     "6時半にモーニングコールをお願いします。"
+    ],
+    [
+     "Failing the test was a wake-up call for me.",
+     "テストに落ちたのが、目を覚ますきっかけになった。"
+    ]
+   ],
+   "ng": "wake-up call は「問題に気づかされるきっかけ」というたとえとしてもよく使われます。",
+   "t": "「モーニングコール」は英語で？wake-up callの使い方"
+  },
+  {
+   "id": "keychain",
+   "k": 1,
+   "q": "「キーホルダー」は key holder でいい？",
+   "a": "keychain",
+   "lead": "鍵につけるアクセサリーの「キーホルダー」は、英語ではふつう別の言い方をします。key holder は鍵をかけておく台などを指すことがあります。",
+   "opts": [
+    [
+     "keychain",
+     "キーホルダー（アメリカ）"
+    ],
+    [
+     "keyring",
+     "キーホルダー、鍵の輪（イギリス）"
+    ],
+    [
+     "key holder",
+     "鍵かけ、キーケース"
+    ]
+   ],
+   "ex": [
+    [
+     "I bought a cute keychain at the gift shop.",
+     "おみやげ屋さんでかわいいキーホルダーを買った。"
+    ],
+    [
+     "My keys are on a red keyring.",
+     "鍵は赤いキーホルダーについてるよ。"
+    ]
+   ],
+   "ng": "どちらの言い方でも通じることはありますが、飾りのついたキーホルダーなら keychain がいちばん伝わりやすいです。",
+   "t": "「キーホルダー」は英語で？keychainとkeyringの違い"
+  },
+  {
+   "id": "hoodie",
+   "k": 1,
+   "q": "「パーカー」は parka でいい？",
+   "a": "hoodie",
+   "lead": "日本語の「パーカー」はフードのついたスウェットのことが多いですが、英語の parka はフードつきの厚い防寒コートを指します。",
+   "opts": [
+    [
+     "hoodie",
+     "（スウェットの）パーカー"
+    ],
+    [
+     "zip-up hoodie",
+     "前がファスナーのパーカー"
+    ],
+    [
+     "parka",
+     "フードつきの防寒コート"
+    ]
+   ],
+   "ex": [
+    [
+     "I usually wear a hoodie at home.",
+     "家ではたいていパーカーを着ている。"
+    ],
+    [
+     "You'll need a parka in Hokkaido in winter.",
+     "冬の北海道には防寒コートがいるよ。"
+    ]
+   ],
+   "ng": "部屋着のパーカーを parka と言うと、分厚いコートを想像されることがあります。",
+   "t": "「パーカー」は英語で？hoodieとparkaの違い"
+  },
+  {
+   "id": "renovate",
+   "k": 1,
+   "q": "「家をリフォームする」は reform でいい？",
+   "a": "renovate",
+   "lead": "英語の reform は制度や社会を「改革する」という意味で、家や部屋を新しくするときには使いません。",
+   "opts": [
+    [
+     "renovate",
+     "（建物を）リフォームする"
+    ],
+    [
+     "remodel the kitchen",
+     "キッチンを改装する（アメリカ）"
+    ],
+    [
+     "do up the house",
+     "家を手直しする（イギリス）"
+    ]
+   ],
+   "ex": [
+    [
+     "We're renovating our bathroom.",
+     "お風呂場をリフォームしています。"
+    ],
+    [
+     "They remodeled the kitchen last year.",
+     "去年キッチンをリフォームしたそうだ。"
+    ]
+   ],
+   "ng": "reform は education reform（教育改革）のように使う言葉です。",
+   "t": "「リフォーム」は英語で？reformとrenovateの違い"
+  },
+  {
+   "id": "quota",
+   "k": 1,
+   "q": "仕事の「ノルマ」は英語で？",
+   "a": "quota",
+   "lead": "「ノルマ」はロシア語から来た言葉で、英語では通じません。",
+   "opts": [
+    [
+     "quota",
+     "ノルマ、割り当て"
+    ],
+    [
+     "sales target",
+     "営業目標"
+    ],
+    [
+     "meet the quota",
+     "ノルマを達成する"
+    ]
+   ],
+   "ex": [
+    [
+     "I need to meet my sales quota this month.",
+     "今月の営業ノルマを達成しないといけない。"
+    ],
+    [
+     "We hit our target for the quarter!",
+     "四半期の目標を達成した！"
+    ]
+   ],
+   "ng": "norma は英語ではほぼ使われないので、quota か target と言いかえましょう。",
+   "t": "「ノルマ」は英語で？quotaとtargetの使い方"
+  },
+  {
+   "id": "green-pepper",
+   "k": 1,
+   "q": "「ピーマン」は英語で？",
+   "a": "green pepper",
+   "lead": "「ピーマン」はフランス語の piment から来た言葉と言われ、英語では通じません。",
+   "opts": [
+    [
+     "green pepper",
+     "ピーマン（アメリカ）"
+    ],
+    [
+     "bell pepper",
+     "パプリカやピーマン（アメリカ）"
+    ],
+    [
+     "pepper",
+     "ピーマン類（イギリスではこれだけで通じる）"
+    ]
+   ],
+   "ex": [
+    [
+     "I don't like green peppers.",
+     "ピーマンが苦手です。"
+    ],
+    [
+     "Add some red and yellow bell peppers.",
+     "赤と黄色のパプリカを入れてね。"
+    ]
+   ],
+   "ng": "pepper だけだと、こしょうのことだと思われる場面もあるので、green pepper のように言うと確実です。",
+   "t": "「ピーマン」は英語で？green pepperとbell pepper"
+  },
+  {
+   "id": "happy-holidays-early",
+   "k": 2,
+   "q": "年末の「よいお年を」は英語で？",
+   "a": "Have a happy New Year!",
+   "lead": "「よいお年を」にあたる決まった言い方はありませんが、年末に別れるときは新年を先取りしてあいさつするのがふつうです。",
+   "opts": [
+    [
+     "Have a happy New Year!",
+     "よいお年を"
+    ],
+    [
+     "Happy holidays!",
+     "（年末に）よい休暇を"
+    ],
+    [
+     "See you next year!",
+     "また来年！"
+    ]
+   ],
+   "ex": [
+    [
+     "See you next year! Have a happy New Year!",
+     "また来年！よいお年を！"
+    ],
+    [
+     "Happy holidays! Enjoy your time off.",
+     "よい休暇を！ゆっくり休んでね。"
+    ]
+   ],
+   "ng": "Happy New Year! は年が明けてから言うあいさつとしても、年末に先取りして言うあいさつとしても使えます。",
+   "t": "「よいお年を」は英語で？年末のあいさつ"
+  },
+  {
+   "id": "happy-new-year",
+   "k": 2,
+   "q": "「あけましておめでとう」は英語で？",
+   "a": "Happy New Year!",
+   "lead": "英語圏の新年のあいさつはとてもシンプルです。日本の「今年もよろしく」にあたる言葉も添えられます。",
+   "opts": [
+    [
+     "Happy New Year!",
+     "あけましておめでとう"
+    ],
+    [
+     "Wishing you all the best in 2027.",
+     "2027年がよい年になりますように"
+    ],
+    [
+     "I look forward to working with you this year.",
+     "今年もよろしくお願いします（仕事で）"
+    ]
+   ],
+   "ex": [
+    [
+     "Happy New Year! Did you do anything fun?",
+     "あけましておめでとう！何か楽しいことした？"
+    ],
+    [
+     "Happy New Year! I look forward to working with you this year.",
+     "あけましておめでとうございます。今年もよろしくお願いいたします。"
+    ]
+   ],
+   "ng": "英語圏では、新年のあいさつは1月の最初の数日くらいまでで、日本のように長くは続けません。",
+   "t": "「あけましておめでとう」は英語で？今年もよろしくの言い方"
+  },
+  {
+   "id": "may-i-come-in",
+   "k": 2,
+   "q": "部屋に入るときの「失礼します」は英語で？",
+   "a": "May I come in?",
+   "lead": "「失礼します」をそのまま訳すことはできません。部屋に入るときは、入ってもいいかをたずねる言い方が自然です。",
+   "opts": [
+    [
+     "May I come in?",
+     "入ってもよろしいですか"
+    ],
+    [
+     "Do you have a moment?",
+     "少しお時間よろしいですか"
+    ],
+    [
+     "Excuse me.",
+     "すみません（声をかけるとき）"
+    ]
+   ],
+   "ex": [
+    [
+     "(knock knock) May I come in?",
+     "（ノック）失礼します。入ってもよろしいですか？"
+    ],
+    [
+     "Excuse me, do you have a moment?",
+     "失礼します、少しお時間よろしいですか？"
+    ]
+   ],
+   "ng": "Excuse me. は人の前を通るときや声をかけるときに使うので、入室だけなら May I come in? がぴったりです。",
+   "t": "入室の「失礼します」は英語で？May I come in?の使い方"
+  },
+  {
+   "id": "just-made-it",
+   "k": 2,
+   "q": "「ぎりぎりセーフ！」は英語で？",
+   "a": "Just made it!",
+   "lead": "「セーフ」は野球から来た言い方ですが、ぎりぎり間に合ったときは英語では別の決まり文句を使います。",
+   "opts": [
+    [
+     "Just made it!",
+     "ぎりぎり間に合った！"
+    ],
+    [
+     "That was close!",
+     "危なかった！"
+    ],
+    [
+     "Just in time!",
+     "ちょうど間に合った！"
+    ]
+   ],
+   "ex": [
+    [
+     "The train doors closed right behind me. Just made it!",
+     "電車のドアが後ろで閉まった。ぎりぎりセーフ！"
+    ],
+    [
+     "I almost missed the deadline. That was close!",
+     "締め切りに遅れるところだった。危なかった！"
+    ]
+   ],
+   "ng": "Safe! は野球の判定のときに使う言葉で、間に合ったという意味ではふつう使いません。",
+   "t": "「ぎりぎりセーフ」は英語で？Just made it!の使い方"
+  },
+  {
+   "id": "embarrassed",
+   "k": 2,
+   "q": "「恥ずかしい」は shy でいい？",
+   "a": "embarrassed",
+   "lead": "「恥ずかしい」にはいくつか意味があります。失敗して恥ずかしいときと、人見知りで恥ずかしいときでは、英語の言い方が違います。",
+   "opts": [
+    [
+     "I'm embarrassed.",
+     "（失敗して）恥ずかしい"
+    ],
+    [
+     "I'm shy.",
+     "（性格的に）人見知り、照れ屋"
+    ],
+    [
+     "That's so embarrassing!",
+     "それはほんとに恥ずかしい！"
+    ]
+   ],
+   "ex": [
+    [
+     "I called my teacher 'Mom.' I was so embarrassed.",
+     "先生を「お母さん」って呼んじゃった。すごく恥ずかしかった。"
+    ],
+    [
+     "She's a bit shy at first, but she's really friendly.",
+     "彼女は最初は人見知りだけど、すごく気さくだよ。"
+    ]
+   ],
+   "ng": "ashamed は「自分の行いを恥じる」という重い意味なので、ちょっとした失敗には embarrassed を使います。",
+   "t": "「恥ずかしい」は英語で？embarrassedとshyの違い"
+  },
+  {
+   "id": "cheers",
+   "k": 2,
+   "q": "「乾杯！」は英語で？",
+   "a": "Cheers!",
+   "lead": "グラスを合わせるときの「乾杯」は、英語では短いひとことで言います。",
+   "opts": [
+    [
+     "Cheers!",
+     "乾杯！"
+    ],
+    [
+     "Here's to ~!",
+     "〜に乾杯！"
+    ],
+    [
+     "Let's make a toast.",
+     "乾杯しましょう"
+    ]
+   ],
+   "ex": [
+    [
+     "Cheers! Thanks for coming tonight.",
+     "乾杯！今夜は来てくれてありがとう。"
+    ],
+    [
+     "Here's to the new project!",
+     "新しいプロジェクトに乾杯！"
+    ]
+   ],
+   "ng": "イギリスでは Cheers. が「ありがとう」の軽い言い方としてもよく使われます。",
+   "t": "「乾杯」は英語で？Cheers!とHere's toの使い方"
+  },
+  {
+   "id": "hope-youre-well",
+   "k": 2,
+   "q": "メールの「お世話になっております」は英語で？",
+   "a": "I hope you're doing well.",
+   "lead": "「お世話になっております」をそのまま訳す英語はありません。英語のメールでは、相手を気づかうひとことで始めることが多いです。",
+   "opts": [
+    [
+     "I hope you're doing well.",
+     "お元気でお過ごしのことと思います"
+    ],
+    [
+     "Thank you for your continued support.",
+     "いつもお世話になっております（感謝を強めに）"
+    ],
+    [
+     "Thanks for getting back to me.",
+     "ご返信ありがとうございます"
+    ]
+   ],
+   "ex": [
+    [
+     "Hi Sarah, I hope you're doing well.",
+     "サラさん、お世話になっております。"
+    ],
+    [
+     "Thank you for your continued support.",
+     "いつもご支援いただきありがとうございます。"
+    ]
+   ],
+   "ng": "毎回同じ書き出しにしなくても大丈夫です。返信なら Thanks for your reply. からいきなり本題に入ることもよくあります。",
+   "t": "「お世話になっております」は英語で？メールの書き出し"
+  },
+  {
+   "id": "bless-you",
+   "k": 3,
+   "q": "くしゃみをした人に何て言う？",
+   "a": "Bless you!",
+   "lead": "英語圏では、だれかがくしゃみをすると、まわりの人がひとこと声をかけるのが習慣になっています。",
+   "opts": [
+    [
+     "Bless you!",
+     "（くしゃみをした人に）お大事に"
+    ],
+    [
+     "Thank you.",
+     "（言われた人は）ありがとう"
+    ],
+    [
+     "Excuse me.",
+     "（くしゃみをした本人が）失礼"
+    ]
+   ],
+   "ex": [
+    [
+     "(achoo!) — Bless you! — Thanks.",
+     "（くしゃみ）—お大事に！—ありがとう。"
+    ],
+    [
+     "Excuse me. I think I'm catching a cold.",
+     "失礼。風邪をひきかけてるみたい。"
+    ]
+   ],
+   "ng": "言われたら Thank you. と返すのがマナーです。何も言わないと少しそっけなく感じられます。",
+   "t": "くしゃみに「Bless you!」とは？返し方も解説"
+  },
+  {
+   "id": "make-yourself-at-home",
+   "k": 3,
+   "q": "「くつろいでね」は英語で？",
+   "a": "Make yourself at home.",
+   "lead": "家に来たお客さんに「楽にしてね」と伝えるとき、ネイティブがよく使う決まった言い方があります。",
+   "opts": [
+    [
+     "Make yourself at home.",
+     "くつろいでね、自分の家だと思って"
+    ],
+    [
+     "Help yourself to anything.",
+     "何でも自由に取ってね"
+    ],
+    [
+     "Feel free to ~.",
+     "遠慮なく〜してね"
+    ]
+   ],
+   "ex": [
+    [
+     "Come on in! Make yourself at home.",
+     "どうぞ上がって！くつろいでね。"
+    ],
+    [
+     "Help yourself to drinks in the fridge.",
+     "冷蔵庫の飲み物、自由に飲んでね。"
+    ]
+   ],
+   "ng": "Please relax. でも意味は通じますが、お客さんを迎えるなら Make yourself at home. のほうがあたたかく聞こえます。",
+   "t": "「くつろいでね」は英語で？Make yourself at homeの使い方"
+  },
+  {
+   "id": "whats-wrong",
+   "k": 3,
+   "q": "元気がない人に「どうしたの？」は？",
+   "a": "What's wrong?",
+   "lead": "様子がおかしい友だちに声をかけるとき、What happened? 以外にもよく使われる言い方があります。",
+   "opts": [
+    [
+     "What's wrong?",
+     "どうしたの？（何か困ってる？）"
+    ],
+    [
+     "Are you OK?",
+     "大丈夫？"
+    ],
+    [
+     "Is everything all right?",
+     "何かあった？（ていねい）"
+    ]
+   ],
+   "ex": [
+    [
+     "You look upset. What's wrong?",
+     "なんだか落ちこんでるね。どうしたの？"
+    ],
+    [
+     "Is everything all right? You seem quiet today.",
+     "何かあった？今日は静かだね。"
+    ]
+   ],
+   "ng": "What's wrong with you? は「あなたおかしいんじゃない？」と非難するように聞こえるので注意しましょう。",
+   "t": "「どうしたの？」は英語で？What's wrong?の使い方と注意点"
+  },
+  {
+   "id": "drive-safe",
+   "k": 3,
+   "q": "車で帰る人に「気をつけてね」は？",
+   "a": "Drive safe!",
+   "lead": "別れ際の「気をつけてね」は、相手がどうやって帰るかで言い方を変えると気持ちが伝わります。",
+   "opts": [
+    [
+     "Drive safe!",
+     "（車の人に）気をつけて運転してね"
+    ],
+    [
+     "Get home safe!",
+     "気をつけて帰ってね"
+    ],
+    [
+     "Text me when you get home.",
+     "着いたら連絡してね"
+    ]
+   ],
+   "ex": [
+    [
+     "It's late. Drive safe!",
+     "遅いから、気をつけて運転してね！"
+    ],
+    [
+     "Get home safe! Text me when you get there.",
+     "気をつけて帰ってね！着いたら連絡して。"
+    ]
+   ],
+   "ng": "Be careful. は「危ないから注意して」という警告のように聞こえることがあるので、別れ際には Get home safe. のほうが自然です。",
+   "t": "「気をつけて帰ってね」は英語で？Drive safeとGet home safe"
   }
  ]
 }
