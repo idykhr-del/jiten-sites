@@ -4779,6 +4779,666 @@
    ],
    "ng": "全身が耳になったように聞いている、というイメージの言い方です。皮肉っぽく使われることもあるので、表情や口調も大切です。",
    "t": "「ぜひ聞かせて」は英語で？I'm all earsの使い方"
+  },
+  {
+   "id": "windshield",
+   "k": 1,
+   "q": "車の「フロントガラス」は front glass でいい？",
+   "a": "windshield",
+   "lead": "車の「フロントガラス」は日本でつくられた言葉で、英語では風をさえぎるもの、という意味の言葉を使います。",
+   "opts": [
+    [
+     "windshield",
+     "フロントガラス（アメリカ）"
+    ],
+    [
+     "windscreen",
+     "フロントガラス（イギリス）"
+    ],
+    [
+     "windshield wipers",
+     "ワイパー"
+    ]
+   ],
+   "ex": [
+    [
+     "There's a crack in the windshield.",
+     "フロントガラスにひびが入っている。"
+    ],
+    [
+     "Can you turn on the windshield wipers?",
+     "ワイパーをつけてくれる？"
+    ]
+   ],
+   "ng": "アメリカとイギリスで言い方が違う車の言葉はほかにも多く、トランクはアメリカで trunk、イギリスで boot です。",
+   "t": "「フロントガラス」は英語で？windshieldとwindscreen"
+  },
+  {
+   "id": "duct-tape",
+   "k": 1,
+   "q": "「ガムテープ」は gum tape でいい？",
+   "a": "packing tape",
+   "lead": "段ボールを留める「ガムテープ」を gum tape と言っても、あまり通じません。",
+   "opts": [
+    [
+     "packing tape",
+     "（荷造り用の）ガムテープ"
+    ],
+    [
+     "duct tape",
+     "布テープ、ダクトテープ"
+    ],
+    [
+     "masking tape",
+     "マスキングテープ"
+    ]
+   ],
+   "ex": [
+    [
+     "Do you have any packing tape? I need to seal this box.",
+     "ガムテープある？この箱を閉じたいんだ。"
+    ],
+    [
+     "You can fix almost anything with duct tape.",
+     "布テープがあればたいていのものは直せる。"
+    ]
+   ],
+   "ng": "昔のガムテープは、裏ののり（gum）を水でぬらして貼るものだったことが名前の由来です。",
+   "t": "「ガムテープ」は英語で？packing tapeとduct tape"
+  },
+  {
+   "id": "scotch-tape",
+   "k": 1,
+   "q": "「セロテープ」は英語で？",
+   "a": "Scotch tape",
+   "lead": "「セロテープ」は日本の商品名がもとになった言葉です。英語圏でも、商品名で呼ぶのがふつうです。",
+   "opts": [
+    [
+     "Scotch tape",
+     "セロテープ（アメリカ）"
+    ],
+    [
+     "Sellotape",
+     "セロテープ（イギリス）"
+    ],
+    [
+     "clear tape",
+     "透明なテープ"
+    ]
+   ],
+   "ex": [
+    [
+     "Can I borrow some Scotch tape?",
+     "セロテープ借りてもいい？"
+    ],
+    [
+     "I wrapped the present and used too much Sellotape.",
+     "プレゼントを包んで、セロテープを使いすぎた。"
+    ]
+   ],
+   "ng": "国によって呼び名の商品名が違うので、迷ったら clear tape と言えばどこでも通じます。",
+   "t": "「セロテープ」は英語で？Scotch tapeとSellotape"
+  },
+  {
+   "id": "balcony",
+   "k": 1,
+   "q": "「ベランダ」は veranda でいい？",
+   "a": "balcony",
+   "lead": "マンションの「ベランダ」を veranda と言うと、1階の家の周りにある屋根つきの縁側のようなものを思いうかべる人が多いです。",
+   "opts": [
+    [
+     "balcony",
+     "ベランダ、バルコニー（2階以上）"
+    ],
+    [
+     "veranda / porch",
+     "（1階の）屋根つきの縁側、玄関前"
+    ],
+    [
+     "patio",
+     "（1階の）テラス"
+    ]
+   ],
+   "ex": [
+    [
+     "I hang my laundry out on the balcony.",
+     "洗濯物はベランダに干している。"
+    ],
+    [
+     "We sat on the porch and watched the sunset.",
+     "玄関前のポーチに座って夕日を見た。"
+    ]
+   ],
+   "ng": "アメリカでは家の前の屋根つきの部分を porch と呼ぶことが多く、veranda は少し古風な言い方です。",
+   "t": "「ベランダ」は英語で？balconyとverandaの違い"
+  },
+  {
+   "id": "laundromat",
+   "k": 1,
+   "q": "「コインランドリー」は coin laundry でいい？",
+   "a": "laundromat",
+   "lead": "「コインランドリー」でも意味はなんとなく伝わりますが、アメリカでは別の言葉がよく使われます。",
+   "opts": [
+    [
+     "laundromat",
+     "コインランドリー（アメリカ）"
+    ],
+    [
+     "launderette",
+     "コインランドリー（イギリス）"
+    ],
+    [
+     "do (the) laundry",
+     "洗濯をする"
+    ]
+   ],
+   "ex": [
+    [
+     "Is there a laundromat near the hotel?",
+     "ホテルの近くにコインランドリーはありますか？"
+    ],
+    [
+     "I need to do laundry this weekend.",
+     "週末は洗濯しないと。"
+    ]
+   ],
+   "ng": "laundry だけだと「洗濯物」や「クリーニング店」の意味にもなります。",
+   "t": "「コインランドリー」は英語で？laundromatの使い方"
+  },
+  {
+   "id": "flat-tire",
+   "k": 1,
+   "q": "タイヤの「パンク」は punk でいい？",
+   "a": "flat tire",
+   "lead": "「パンク」は puncture（穴をあけること）を縮めた言葉です。punk と言うと、音楽のパンクのことになってしまいます。",
+   "opts": [
+    [
+     "flat tire",
+     "パンクしたタイヤ（アメリカ）"
+    ],
+    [
+     "flat tyre / puncture",
+     "パンク（イギリス）"
+    ],
+    [
+     "get a flat",
+     "パンクする"
+    ]
+   ],
+   "ex": [
+    [
+     "I got a flat tire on the way to work.",
+     "仕事に行く途中でパンクした。"
+    ],
+    [
+     "My bike has a puncture.",
+     "自転車がパンクしている。"
+    ]
+   ],
+   "ng": "flat は「平らな」という意味で、空気がぬけてぺしゃんこになったタイヤの様子を表しています。",
+   "t": "タイヤの「パンク」は英語で？flat tireの使い方"
+  },
+  {
+   "id": "heater",
+   "k": 1,
+   "q": "暖房の「ストーブ」は stove でいい？",
+   "a": "heater",
+   "lead": "部屋を暖める「ストーブ」を stove と言うと、英語ではふつう料理用のコンロのことになります。",
+   "opts": [
+    [
+     "heater",
+     "ストーブ、暖房器具"
+    ],
+    [
+     "space heater",
+     "（持ち運べる）小型の暖房器具"
+    ],
+    [
+     "stove",
+     "コンロ（アメリカ）"
+    ]
+   ],
+   "ex": [
+    [
+     "Can you turn on the heater? It's freezing.",
+     "ストーブつけてくれる？すごく寒い。"
+    ],
+    [
+     "Don't leave the pan on the stove.",
+     "フライパンをコンロに置きっぱなしにしないで。"
+    ]
+   ],
+   "ng": "暖房全体を言うときは heating も使います。The heating isn't working.（暖房が効かない）のように言えます。",
+   "t": "「ストーブ」は英語で？heaterとstoveの違い"
+  },
+  {
+   "id": "plastic-bag",
+   "k": 1,
+   "q": "「ビニール袋」は vinyl bag でいい？",
+   "a": "plastic bag",
+   "lead": "「ビニール袋」をそのまま vinyl bag と言うと、レコードを入れる袋などを思いうかべられることがあります。",
+   "opts": [
+    [
+     "plastic bag",
+     "ビニール袋、レジ袋"
+    ],
+    [
+     "Do you need a bag?",
+     "袋はご入り用ですか？"
+    ],
+    [
+     "I have my own bag.",
+     "袋は持っています（マイバッグ）"
+    ]
+   ],
+   "ex": [
+    [
+     "Can I get a plastic bag, please?",
+     "ビニール袋をもらえますか？"
+    ],
+    [
+     "No thanks, I have my own bag.",
+     "大丈夫です、袋は持っています。"
+    ]
+   ],
+   "ng": "英語の vinyl は「レコード」の意味でもよく使われます。ふだんの袋は plastic でまとめて言います。",
+   "t": "「ビニール袋」は英語で？plastic bagの使い方"
+  },
+  {
+   "id": "night-game",
+   "k": 1,
+   "q": "野球の「ナイター」は nighter でいい？",
+   "a": "night game",
+   "lead": "「ナイター」は日本でつくられた野球の言葉で、英語では通じません。",
+   "opts": [
+    [
+     "night game",
+     "ナイター"
+    ],
+    [
+     "day game",
+     "デーゲーム"
+    ],
+    [
+     "doubleheader",
+     "ダブルヘッダー"
+    ]
+   ],
+   "ex": [
+    [
+     "Are you going to the night game tonight?",
+     "今夜のナイター観に行く？"
+    ],
+    [
+     "There's a doubleheader on Sunday.",
+     "日曜日はダブルヘッダーがある。"
+    ]
+   ],
+   "ng": "野球の言葉には、和製英語と英語がまざっています。「デッドボール」は英語では hit by a pitch です。",
+   "t": "野球の「ナイター」は英語で？night gameの使い方"
+  },
+  {
+   "id": "prime-time",
+   "k": 1,
+   "q": "テレビの「ゴールデンタイム」は golden time でいい？",
+   "a": "prime time",
+   "lead": "いちばん多くの人がテレビを見る「ゴールデンタイム」は日本でつくられた言葉で、英語では別の言い方をします。",
+   "opts": [
+    [
+     "prime time",
+     "ゴールデンタイム"
+    ],
+    [
+     "air",
+     "放送する"
+    ],
+    [
+     "late-night show",
+     "深夜番組"
+    ]
+   ],
+   "ex": [
+    [
+     "The show airs during prime time.",
+     "その番組はゴールデンタイムに放送される。"
+    ],
+    [
+     "I like watching late-night shows.",
+     "深夜番組を見るのが好き。"
+    ]
+   ],
+   "ng": "prime は「いちばんよい、主要な」という意味で、prime minister（総理大臣）の prime と同じです。",
+   "t": "「ゴールデンタイム」は英語で？prime timeの使い方"
+  },
+  {
+   "id": "what-should-i-do",
+   "k": 2,
+   "q": "「どうしよう！」は英語で？",
+   "a": "What should I do?",
+   "lead": "困ったことが起きて、どうしたらいいかわからないとき。英語でもあわてた気持ちを伝える言い方がいくつかあります。",
+   "opts": [
+    [
+     "What should I do?",
+     "どうしよう？（どうすればいい？）"
+    ],
+    [
+     "Oh no, what am I going to do?",
+     "うわ、どうしよう！"
+    ],
+    [
+     "I don't know what to do.",
+     "どうしたらいいかわからない"
+    ]
+   ],
+   "ex": [
+    [
+     "I missed the last train. What should I do?",
+     "終電を逃しちゃった。どうしよう？"
+    ],
+    [
+     "Oh no, I left my passport at home! What am I going to do?",
+     "うわ、パスポートを家に忘れた！どうしよう！"
+    ]
+   ],
+   "ng": "What should I do? は相手に意見を求める感じ、What am I going to do? はひとりごとのようにあわてる感じが出ます。",
+   "t": "「どうしよう」は英語で？What should I do?の使い方"
+  },
+  {
+   "id": "so-relatable",
+   "k": 2,
+   "q": "「あるある！」は英語で？",
+   "a": "So relatable!",
+   "lead": "「わかる、それよくある！」と共感したとき。若い人を中心によく使われる言い方があります。",
+   "opts": [
+    [
+     "So relatable!",
+     "あるある！"
+    ],
+    [
+     "I know, right?",
+     "だよね！"
+    ],
+    [
+     "That's so true.",
+     "ほんとそれ"
+    ]
+   ],
+   "ex": [
+    [
+     "When you open the fridge and forget why. — So relatable!",
+     "冷蔵庫を開けて何しに来たか忘れるやつ。—あるある！"
+    ],
+    [
+     "Mondays are the worst. — I know, right?",
+     "月曜って最悪だよね。—だよね！"
+    ]
+   ],
+   "ng": "relatable は「共感できる」という意味で、SNSの投稿へのコメントでもよく見かけます。",
+   "t": "「あるある」は英語で？So relatable!の使い方"
+  },
+  {
+   "id": "im-beat",
+   "k": 2,
+   "q": "「もうクタクタ」は英語で？",
+   "a": "I'm exhausted.",
+   "lead": "とても疲れたとき、I'm tired. より強い気持ちを伝える言い方があります。",
+   "opts": [
+    [
+     "I'm exhausted.",
+     "もうクタクタ"
+    ],
+    [
+     "I'm beat.",
+     "疲れた（くだけた言い方）"
+    ],
+    [
+     "I'm worn out.",
+     "疲れ果てた"
+    ]
+   ],
+   "ex": [
+    [
+     "I worked twelve hours today. I'm exhausted.",
+     "今日は12時間働いた。もうクタクタ。"
+    ],
+    [
+     "Long day? — Yeah, I'm beat.",
+     "長い一日だった？—うん、へとへと。"
+    ]
+   ],
+   "ng": "exhausted は very tired よりずっと強い言葉なので、very をつけずにそのまま使います。",
+   "t": "「クタクタ」は英語で？I'm exhaustedの使い方"
+  },
+  {
+   "id": "had-a-great-time",
+   "k": 2,
+   "q": "「楽しかった！」は英語で？",
+   "a": "I had a great time!",
+   "lead": "遊びや食事のあと、相手にお礼の気持ちもこめて「楽しかった」と伝える決まった言い方です。",
+   "opts": [
+    [
+     "I had a great time!",
+     "楽しかった！"
+    ],
+    [
+     "That was so much fun!",
+     "すごく楽しかった！"
+    ],
+    [
+     "Let's do this again.",
+     "またやろうね"
+    ]
+   ],
+   "ex": [
+    [
+     "Thanks for dinner. I had a great time!",
+     "ごちそうさま。楽しかった！"
+    ],
+    [
+     "That was so much fun! Let's do this again soon.",
+     "すごく楽しかった！またすぐやろうね。"
+    ]
+   ],
+   "ng": "I was fun. と言うと「私はおもしろい人だった」という意味になってしまうので注意しましょう。",
+   "t": "「楽しかった」は英語で？I had a great timeの使い方"
+  },
+  {
+   "id": "cant-take-it",
+   "k": 2,
+   "q": "「もう限界！」は英語で？",
+   "a": "I can't take it anymore.",
+   "lead": "がまんできないほど大変なとき、気持ちを強く伝える言い方です。",
+   "opts": [
+    [
+     "I can't take it anymore.",
+     "もう限界、がまんできない"
+    ],
+    [
+     "I've had enough.",
+     "もうたくさんだ"
+    ],
+    [
+     "I'm at my limit.",
+     "もう限界"
+    ]
+   ],
+   "ex": [
+    [
+     "The noise is driving me crazy. I can't take it anymore.",
+     "騒音がひどくて、もう限界。"
+    ],
+    [
+     "I've had enough of this job.",
+     "この仕事はもうたくさんだ。"
+    ]
+   ],
+   "ng": "take には「受け止める、がまんする」という意味があり、I can't take it. で「耐えられない」になります。",
+   "t": "「もう限界」は英語で？I can't take it anymore"
+  },
+  {
+   "id": "easier-said-than-done",
+   "k": 3,
+   "q": "「言うのは簡単だけどね」は英語で？",
+   "a": "Easier said than done.",
+   "lead": "アドバイスは正しいけれど、実際にやるのは難しい、と言いたいときの決まり文句です。",
+   "opts": [
+    [
+     "Easier said than done.",
+     "言うのは簡単だけどね"
+    ],
+    [
+     "That's harder than it sounds.",
+     "思ったより難しいよ"
+    ],
+    [
+     "I'll try my best.",
+     "がんばってみる"
+    ]
+   ],
+   "ex": [
+    [
+     "Just stop eating sweets. — Easier said than done.",
+     "甘いものをやめればいいじゃん。—言うのは簡単だけどね。"
+    ],
+    [
+     "Getting up at 5 a.m. is harder than it sounds.",
+     "朝5時に起きるのは、思ったより難しい。"
+    ]
+   ],
+   "ng": "相手を責めるのではなく、軽く苦笑いしながら言うと感じよく聞こえます。",
+   "t": "「言うのは簡単」は英語で？Easier said than done"
+  },
+  {
+   "id": "piece-of-cake",
+   "k": 3,
+   "q": "「楽勝だよ」は英語で？",
+   "a": "It's a piece of cake.",
+   "lead": "とても簡単なことを、ケーキをひと切れ食べるくらい楽だ、とたとえる言い方です。",
+   "opts": [
+    [
+     "It's a piece of cake.",
+     "楽勝だよ"
+    ],
+    [
+     "It's a breeze.",
+     "かんたんだよ"
+    ],
+    [
+     "No problem at all.",
+     "全然問題ないよ"
+    ]
+   ],
+   "ex": [
+    [
+     "How was the test? — It was a piece of cake.",
+     "テストどうだった？—楽勝だった。"
+    ],
+    [
+     "Setting up the app is a breeze.",
+     "アプリの設定はかんたんだよ。"
+    ]
+   ],
+   "ng": "人に教えるとき It's a piece of cake. と言うと、相手が難しく感じていたら少しプレッシャーになることもあります。",
+   "t": "「楽勝」は英語で？piece of cakeの使い方"
+  },
+  {
+   "id": "sleep-on-it",
+   "k": 3,
+   "q": "「一晩考えさせて」は英語で？",
+   "a": "Let me sleep on it.",
+   "lead": "その場ですぐに決めず、ゆっくり考えてから返事をしたいときの言い方です。",
+   "opts": [
+    [
+     "Let me sleep on it.",
+     "一晩考えさせて"
+    ],
+    [
+     "Can I get back to you?",
+     "あとで返事してもいい？"
+    ],
+    [
+     "Let me think about it.",
+     "ちょっと考えさせて"
+    ]
+   ],
+   "ex": [
+    [
+     "It's a great offer, but let me sleep on it.",
+     "いい話だけど、一晩考えさせて。"
+    ],
+    [
+     "Can I get back to you tomorrow?",
+     "明日お返事してもいいですか？"
+    ]
+   ],
+   "ng": "仕事の場面では Let me think it over. や I'll get back to you by Friday. のように期限を添えると、ていねいに伝わります。",
+   "t": "「一晩考えさせて」は英語で？sleep on itの使い方"
+  },
+  {
+   "id": "running-late",
+   "k": 3,
+   "q": "「ちょっと遅れそう」は英語で？",
+   "a": "I'm running late.",
+   "lead": "待ち合わせに間に合わなさそうなとき、先に連絡を入れるときの決まった言い方です。",
+   "opts": [
+    [
+     "I'm running late.",
+     "ちょっと遅れそう"
+    ],
+    [
+     "I'll be there in ten minutes.",
+     "あと10分で着く"
+    ],
+    [
+     "Go ahead without me.",
+     "先に始めてて"
+    ]
+   ],
+   "ex": [
+    [
+     "Sorry, I'm running a bit late. I'll be there in ten minutes.",
+     "ごめん、ちょっと遅れそう。あと10分で着くね。"
+    ],
+    [
+     "Go ahead and order without me.",
+     "先に注文しておいて。"
+    ]
+   ],
+   "ng": "まだ遅れていなくても、遅れそうなときに使えるのが便利なところです。着いてから謝るときは Sorry I'm late. と言います。",
+   "t": "「遅れそう」は英語で？I'm running lateの使い方"
+  },
+  {
+   "id": "better-late-than-never",
+   "k": 3,
+   "q": "「遅くてもやらないよりまし」は英語で？",
+   "a": "Better late than never.",
+   "lead": "遅れてしまっても、やらないよりはずっといい。遅れたことを前向きに言うときのことわざです。",
+   "opts": [
+    [
+     "Better late than never.",
+     "遅くてもやらないよりまし"
+    ],
+    [
+     "It's never too late.",
+     "遅すぎることはない"
+    ],
+    [
+     "Thanks for coming anyway.",
+     "それでも来てくれてありがとう"
+    ]
+   ],
+   "ex": [
+    [
+     "I started learning English at 50. Better late than never!",
+     "50歳で英語を始めたんだ。やらないよりましでしょ！"
+    ],
+    [
+     "It's never too late to try something new.",
+     "新しいことを始めるのに遅すぎることはない。"
+    ]
+   ],
+   "ng": "遅れてきた人を迎えるときに使うこともありますが、言い方によっては嫌みに聞こえるので、笑顔で言いましょう。",
+   "t": "「遅くてもやらないよりまし」は英語で？"
   }
  ]
 }
