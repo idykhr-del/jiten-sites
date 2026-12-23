@@ -5439,6 +5439,633 @@
    ],
    "ng": "遅れてきた人を迎えるときに使うこともありますが、言い方によっては嫌みに聞こえるので、笑顔で言いましょう。",
    "t": "「遅くてもやらないよりまし」は英語で？"
+  },
+  {
+   "id": "my-pace",
+   "k": 1,
+   "q": "「マイペース」は my pace でいい？",
+   "a": "do things at my own pace",
+   "lead": "「マイペースな人」をそのまま my pace と言っても、英語では意味が伝わりません。",
+   "opts": [
+    [
+     "do things at my own pace",
+     "マイペースでやる"
+    ],
+    [
+     "go at your own pace",
+     "自分のペースでどうぞ"
+    ],
+    [
+     "easygoing",
+     "のんびりした、おおらかな"
+    ]
+   ],
+   "ex": [
+    [
+     "I like to do things at my own pace.",
+     "私はマイペースでやるのが好き。"
+    ],
+    [
+     "There's no rush. Go at your own pace.",
+     "急がなくていいよ。自分のペースでどうぞ。"
+    ]
+   ],
+   "ng": "人の性格として言うなら easygoing（おおらか）や laid-back（のんびりした）が近い言い方です。",
+   "t": "「マイペース」は英語で？at my own paceの使い方"
+  },
+  {
+   "id": "commuter-town",
+   "k": 1,
+   "q": "「ベッドタウン」は bed town でいい？",
+   "a": "commuter town",
+   "lead": "都心に通う人が多く住む「ベッドタウン」は日本でつくられた言葉です。",
+   "opts": [
+    [
+     "commuter town",
+     "ベッドタウン"
+    ],
+    [
+     "suburb",
+     "郊外、郊外の住宅地"
+    ],
+    [
+     "commute",
+     "通勤する、通勤"
+    ]
+   ],
+   "ex": [
+    [
+     "I live in a commuter town about an hour from Tokyo.",
+     "東京から1時間ほどのベッドタウンに住んでいる。"
+    ],
+    [
+     "My commute takes about 40 minutes.",
+     "通勤に40分くらいかかる。"
+    ]
+   ],
+   "ng": "イギリスでは dormitory town とも言います。dormitory は「寮」のことで、寝に帰る町という発想は日本語と同じです。",
+   "t": "「ベッドタウン」は英語で？commuter townの使い方"
+  },
+  {
+   "id": "breakfast-special",
+   "k": 1,
+   "q": "喫茶店の「モーニング」は英語で？",
+   "a": "breakfast special",
+   "lead": "喫茶店の「モーニング（モーニングセット）」を morning と言うと、ただ「朝」という意味になってしまいます。",
+   "opts": [
+    [
+     "breakfast special",
+     "モーニングセット"
+    ],
+    [
+     "breakfast set",
+     "朝食のセット"
+    ],
+    [
+     "served until 11 a.m.",
+     "午前11時まで提供"
+    ]
+   ],
+   "ex": [
+    [
+     "The café has a great breakfast special.",
+     "その喫茶店はモーニングがお得なんだ。"
+    ],
+    [
+     "The breakfast set is served until 11 a.m.",
+     "朝食セットは午前11時までです。"
+    ]
+   ],
+   "ng": "special は「特別料理、お得なメニュー」という意味で、lunch special（ランチセット）のようにも使います。",
+   "t": "喫茶店の「モーニング」は英語で？breakfast special"
+  },
+  {
+   "id": "corn-dog",
+   "k": 1,
+   "q": "「アメリカンドッグ」は american dog でいい？",
+   "a": "corn dog",
+   "lead": "ソーセージに衣をつけて揚げた「アメリカンドッグ」は日本での呼び名で、アメリカでは別の名前があります。",
+   "opts": [
+    [
+     "corn dog",
+     "アメリカンドッグ"
+    ],
+    [
+     "hot dog",
+     "ホットドッグ"
+    ],
+    [
+     "on a stick",
+     "串に刺した"
+    ]
+   ],
+   "ex": [
+    [
+     "I had a corn dog at the fair.",
+     "お祭りでアメリカンドッグを食べた。"
+    ],
+    [
+     "Everything tastes better on a stick.",
+     "串に刺すと何でもおいしく感じる。"
+    ]
+   ],
+   "ng": "衣にトウモロコシの粉（cornmeal）を使うことから corn dog と呼ばれます。",
+   "t": "「アメリカンドッグ」は英語で？corn dogの由来"
+  },
+  {
+   "id": "soft-serve",
+   "k": 1,
+   "q": "「ソフトクリーム」は soft cream でいい？",
+   "a": "soft serve",
+   "lead": "「ソフトクリーム」を soft cream と言うと、やわらかいクリーム（化粧品など）のように聞こえることがあります。",
+   "opts": [
+    [
+     "soft serve",
+     "ソフトクリーム"
+    ],
+    [
+     "ice cream cone",
+     "コーンのアイス"
+    ],
+    [
+     "a cup or a cone?",
+     "カップにしますか、コーンにしますか？"
+    ]
+   ],
+   "ex": [
+    [
+     "Let's get some soft serve.",
+     "ソフトクリーム食べよう。"
+    ],
+    [
+     "Would you like a cup or a cone?",
+     "カップとコーン、どちらにしますか？"
+    ]
+   ],
+   "ng": "serve は「出す」という意味で、機械からやわらかく出てくるアイスなので soft serve と呼ばれます。",
+   "t": "「ソフトクリーム」は英語で？soft serveの使い方"
+  },
+  {
+   "id": "paper-towel",
+   "k": 1,
+   "q": "「キッチンペーパー」は kitchen paper でいい？",
+   "a": "paper towel",
+   "lead": "台所で使う「キッチンペーパー」は、アメリカでは別の言い方をするのがふつうです。",
+   "opts": [
+    [
+     "paper towel",
+     "キッチンペーパー（アメリカ）"
+    ],
+    [
+     "kitchen roll",
+     "キッチンペーパー（イギリス）"
+    ],
+    [
+     "napkin",
+     "紙ナプキン"
+    ]
+   ],
+   "ex": [
+    [
+     "Can you pass me a paper towel?",
+     "キッチンペーパー取ってくれる？"
+    ],
+    [
+     "We're out of kitchen roll.",
+     "キッチンペーパーが切れてる。"
+    ]
+   ],
+   "ng": "ロールのまま言うときは a roll of paper towels と言います。",
+   "t": "「キッチンペーパー」は英語で？paper towelの使い方"
+  },
+  {
+   "id": "website",
+   "k": 1,
+   "q": "「ホームページ」は homepage でいい？",
+   "a": "website",
+   "lead": "会社やお店の「ホームページ」と言いたいとき、英語の homepage は「サイトの最初のページ」という意味になります。",
+   "opts": [
+    [
+     "website",
+     "ホームページ（サイト全体）"
+    ],
+    [
+     "homepage",
+     "トップページ"
+    ],
+    [
+     "check out our website",
+     "ホームページをご覧ください"
+    ]
+   ],
+   "ex": [
+    [
+     "For more information, check out our website.",
+     "くわしくはホームページをご覧ください。"
+    ],
+    [
+     "Their homepage has a link to the online store.",
+     "トップページにオンラインショップへのリンクがある。"
+    ]
+   ],
+   "ng": "サイト全体のことは website、最初に開くページのことは homepage と使い分けます。",
+   "t": "「ホームページ」は英語で？websiteとhomepageの違い"
+  },
+  {
+   "id": "restroom",
+   "k": 1,
+   "q": "「トイレはどこですか？」は toilet でいい？",
+   "a": "Where's the restroom?",
+   "lead": "アメリカで toilet と言うと便器そのものを指すことが多く、少し直接的に聞こえます。",
+   "opts": [
+    [
+     "Where's the restroom?",
+     "トイレはどこですか（アメリカ・お店など）"
+    ],
+    [
+     "Where's the bathroom?",
+     "トイレはどこ（家など）"
+    ],
+    [
+     "Where are the toilets?",
+     "トイレはどこですか（イギリス）"
+    ]
+   ],
+   "ex": [
+    [
+     "Excuse me, where's the restroom?",
+     "すみません、トイレはどこですか？"
+    ],
+    [
+     "Can I use your bathroom?",
+     "トイレを借りてもいい？"
+    ]
+   ],
+   "ng": "イギリスでは toilet がふつうの言い方で、the loo というくだけた言い方もあります。",
+   "t": "「トイレはどこ」は英語で？restroomとbathroom"
+  },
+  {
+   "id": "bad-time",
+   "k": 2,
+   "q": "「ごめん、今ちょっと忙しい」は英語で？",
+   "a": "Sorry, this is a bad time.",
+   "lead": "話しかけられたり電話がかかってきたりしたけれど、今は手がはなせないとき。感じよく断る言い方があります。",
+   "opts": [
+    [
+     "Sorry, this is a bad time.",
+     "ごめん、今ちょっとタイミングが悪くて"
+    ],
+    [
+     "Can I call you back?",
+     "かけ直してもいい？"
+    ],
+    [
+     "I'm a little busy right now.",
+     "今ちょっと忙しい"
+    ]
+   ],
+   "ex": [
+    [
+     "Sorry, this is a bad time. Can I call you back in an hour?",
+     "ごめん、今ちょっと手がはなせなくて。1時間後にかけ直してもいい？"
+    ],
+    [
+     "I'm a little busy right now. Can we talk later?",
+     "今ちょっと忙しいんだ。あとで話せる？"
+    ]
+   ],
+   "ng": "I'm busy. だけだと冷たく聞こえることがあるので、sorry やあとで話す提案を添えると感じがよくなります。",
+   "t": "「今ちょっと忙しい」は英語で？bad timeの使い方"
+  },
+  {
+   "id": "let-me-see",
+   "k": 2,
+   "q": "「えーと」は英語で？",
+   "a": "Let me see.",
+   "lead": "考えながら話すとき、日本語の「えーと」「うーん」にあたる言葉を知っていると、会話が止まりにくくなります。",
+   "opts": [
+    [
+     "Let me see.",
+     "えーと、そうだなあ"
+    ],
+    [
+     "Let me think.",
+     "ちょっと考えさせて"
+    ],
+    [
+     "Well...",
+     "うーん、そうですね"
+    ]
+   ],
+   "ex": [
+    [
+     "What time is it? — Let me see... it's almost three.",
+     "今何時？—えーと、もうすぐ3時。"
+    ],
+    [
+     "Well, I'm not sure, but I think so.",
+     "うーん、はっきりわからないけど、そうだと思う。"
+    ]
+   ],
+   "ng": "um や uh も使われますが、何度も続けると自信がなさそうに聞こえます。Let me see. のほうが落ち着いた印象です。",
+   "t": "「えーと」は英語で？Let me seeの使い方"
+  },
+  {
+   "id": "thoughtful",
+   "k": 2,
+   "q": "「気が利くね」は英語で？",
+   "a": "That's so thoughtful of you.",
+   "lead": "相手が自分のことを考えて何かしてくれたとき、その気づかいをほめる言い方です。",
+   "opts": [
+    [
+     "That's so thoughtful of you.",
+     "気が利くね、ありがとう"
+    ],
+    [
+     "You thought of everything.",
+     "何から何まで気がついてくれたね"
+    ],
+    [
+     "How sweet of you.",
+     "やさしいね"
+    ]
+   ],
+   "ex": [
+    [
+     "You brought an umbrella for me? That's so thoughtful of you.",
+     "傘を持ってきてくれたの？気が利くね。"
+    ],
+    [
+     "How sweet of you to remember my birthday!",
+     "誕生日を覚えていてくれるなんて、やさしいね！"
+    ]
+   ],
+   "ng": "thoughtful は「よく考えてくれる、思いやりのある」という意味で、人をほめるときによく使います。",
+   "t": "「気が利くね」は英語で？thoughtfulの使い方"
+  },
+  {
+   "id": "sorry-for-the-trouble",
+   "k": 2,
+   "q": "「ご迷惑をおかけしました」は英語で？",
+   "a": "Sorry for the trouble.",
+   "lead": "相手に手間をかけさせてしまったとき、謝る気持ちを伝える言い方です。",
+   "opts": [
+    [
+     "Sorry for the trouble.",
+     "ご迷惑をおかけしました"
+    ],
+    [
+     "Sorry for the inconvenience.",
+     "ご不便をおかけしました（ていねい）"
+    ],
+    [
+     "Thanks for your patience.",
+     "お待ちいただきありがとうございます"
+    ]
+   ],
+   "ex": [
+    [
+     "Sorry for the trouble, and thank you for your help.",
+     "ご迷惑をおかけしました。助けてくれてありがとう。"
+    ],
+    [
+     "We apologize for the inconvenience.",
+     "ご不便をおかけして申し訳ありません。"
+    ]
+   ],
+   "ng": "英語では謝るだけでなく、Thanks for your help. のようにお礼を添えると、前向きな印象になります。",
+   "t": "「ご迷惑をおかけしました」は英語で？"
+  },
+  {
+   "id": "im-on-it",
+   "k": 3,
+   "q": "「すぐやります」は英語で？",
+   "a": "I'm on it.",
+   "lead": "頼まれたことにすぐ取りかかると伝えるとき、仕事でも日常でもよく使う短い言い方です。",
+   "opts": [
+    [
+     "I'm on it.",
+     "すぐやります、任せて"
+    ],
+    [
+     "I'll get right on it.",
+     "すぐに取りかかります"
+    ],
+    [
+     "Consider it done.",
+     "やっておきます（任せて）"
+    ]
+   ],
+   "ex": [
+    [
+     "Can you send me the file? — I'm on it.",
+     "ファイル送ってもらえる？—すぐやります。"
+    ],
+    [
+     "Could you book the room? — Consider it done.",
+     "会議室を予約してくれる？—任せて。"
+    ]
+   ],
+   "ng": "上司やお客さんに対しても使えますが、とてもあらたまった場面では I'll take care of it right away. のほうが無難です。",
+   "t": "「すぐやります」は英語で？I'm on itの使い方"
+  },
+  {
+   "id": "slipped-my-mind",
+   "k": 3,
+   "q": "「うっかり忘れてた」は英語で？",
+   "a": "It slipped my mind.",
+   "lead": "忘れていたことを、言いわけっぽくならずに伝えたいとき。I forgot. よりやわらかく聞こえる言い方です。",
+   "opts": [
+    [
+     "It slipped my mind.",
+     "うっかり忘れてた"
+    ],
+    [
+     "I totally forgot.",
+     "完全に忘れてた"
+    ],
+    [
+     "Thanks for reminding me.",
+     "思い出させてくれてありがとう"
+    ]
+   ],
+   "ex": [
+    [
+     "Sorry, it completely slipped my mind.",
+     "ごめん、すっかり忘れてた。"
+    ],
+    [
+     "Oh, thanks for reminding me!",
+     "あ、言ってくれてありがとう！"
+    ]
+   ],
+   "ng": "slip は「すべり落ちる」という意味で、記憶から抜け落ちてしまった感じを表しています。",
+   "t": "「うっかり忘れてた」は英語で？slipped my mind"
+  },
+  {
+   "id": "no-hard-feelings",
+   "k": 3,
+   "q": "「恨みっこなしね」は英語で？",
+   "a": "No hard feelings.",
+   "lead": "勝ち負けや断りのあとで、相手との関係を悪くしたくないときに使う言い方です。",
+   "opts": [
+    [
+     "No hard feelings.",
+     "恨みっこなし、気にしないで"
+    ],
+    [
+     "It's nothing personal.",
+     "あなた個人のことじゃないよ"
+    ],
+    [
+     "We're still friends, right?",
+     "これからも仲よくしようね"
+    ]
+   ],
+   "ex": [
+    [
+     "You won fair and square. No hard feelings.",
+     "正々堂々と勝ったんだから、恨みっこなしだよ。"
+    ],
+    [
+     "I can't come, but it's nothing personal.",
+     "行けないけど、あなたが嫌なわけじゃないからね。"
+    ]
+   ],
+   "ng": "hard feelings は「わだかまり、恨み」という意味で、No hard feelings? と聞けば「怒ってない？」という確認にもなります。",
+   "t": "「恨みっこなし」は英語で？No hard feelings"
+  },
+  {
+   "id": "long-story-short",
+   "k": 3,
+   "q": "「簡単に言うと」は英語で？",
+   "a": "Long story short,",
+   "lead": "いろいろあった話を、結論だけ手短に伝えたいときの決まった言い方です。",
+   "opts": [
+    [
+     "Long story short,",
+     "かいつまんで言うと"
+    ],
+    [
+     "In short,",
+     "要するに"
+    ],
+    [
+     "To make a long story short,",
+     "長い話を短くすると"
+    ]
+   ],
+   "ex": [
+    [
+     "Long story short, we missed the flight.",
+     "簡単に言うと、飛行機に乗り遅れたんだ。"
+    ],
+    [
+     "In short, the plan didn't work.",
+     "要するに、その計画はうまくいかなかった。"
+    ]
+   ],
+   "ng": "To make a long story short が元の形で、会話ではよく Long story short だけに縮めて言います。",
+   "t": "「簡単に言うと」は英語で？Long story shortの使い方"
+  },
+  {
+   "id": "better-safe-than-sorry",
+   "k": 3,
+   "q": "「念には念を入れて」は英語で？",
+   "a": "Better safe than sorry.",
+   "lead": "あとで後悔するより、今のうちに用心しておこう、と言いたいときのことわざです。",
+   "opts": [
+    [
+     "Better safe than sorry.",
+     "念には念を入れて、用心にこしたことはない"
+    ],
+    [
+     "Just to be safe,",
+     "念のため"
+    ],
+    [
+     "You can never be too careful.",
+     "用心しすぎることはない"
+    ]
+   ],
+   "ex": [
+    [
+     "Bring an umbrella. Better safe than sorry.",
+     "傘を持っていきなよ。用心にこしたことはないから。"
+    ],
+    [
+     "Just to be safe, let's leave a little early.",
+     "念のため、少し早めに出よう。"
+    ]
+   ],
+   "ng": "just in case（万が一のために）と同じような場面で使えますが、こちらは「後悔するより」という気持ちが強く出ます。",
+   "t": "「念には念を」は英語で？Better safe than sorry"
+  },
+  {
+   "id": "catch-you-later",
+   "k": 3,
+   "q": "「じゃ、またあとでね」は英語で？",
+   "a": "Catch you later.",
+   "lead": "友だちと別れるときの、軽くてくだけた言い方です。",
+   "opts": [
+    [
+     "Catch you later.",
+     "じゃ、またあとでね"
+    ],
+    [
+     "See you around.",
+     "またどこかで"
+    ],
+    [
+     "Talk to you later.",
+     "またあとで話そう（電話など）"
+    ]
+   ],
+   "ex": [
+    [
+     "I've got to go. Catch you later!",
+     "もう行かなきゃ。またあとでね！"
+    ],
+    [
+     "Thanks for calling. Talk to you later.",
+     "電話ありがとう。またね。"
+    ]
+   ],
+   "ng": "仕事の相手やあらたまった場面では、See you later. や Have a good day. のほうが無難です。",
+   "t": "「またあとでね」は英語で？Catch you laterの使い方"
+  },
+  {
+   "id": "slept-like-a-log",
+   "k": 3,
+   "q": "「ぐっすり眠れた」は英語で？",
+   "a": "I slept like a log.",
+   "lead": "よく眠れた朝に使う、ネイティブらしいたとえの言い方です。",
+   "opts": [
+    [
+     "I slept like a log.",
+     "ぐっすり眠った（丸太のように）"
+    ],
+    [
+     "I slept like a baby.",
+     "ぐっすり眠った（赤ちゃんのように）"
+    ],
+    [
+     "I didn't sleep a wink.",
+     "一睡もできなかった"
+    ]
+   ],
+   "ex": [
+    [
+     "How did you sleep? — Like a log!",
+     "よく眠れた？—ぐっすり！"
+    ],
+    [
+     "I was so nervous that I didn't sleep a wink.",
+     "緊張しすぎて一睡もできなかった。"
+    ]
+   ],
+   "ng": "log は「丸太」のことで、ぴくりとも動かずに眠る様子をたとえています。",
+   "t": "「ぐっすり眠れた」は英語で？slept like a log"
   }
  ]
 }
