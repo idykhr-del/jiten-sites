@@ -4119,6 +4119,666 @@
    ],
    "ng": "チップの習慣がある国では、お釣りを渡すことがお礼の気持ちになります。",
    "t": "「お釣りはいいです」は英語で？Keep the changeの使い方"
+  },
+  {
+   "id": "earrings",
+   "k": 1,
+   "q": "「ピアス」は pierce でいい？",
+   "a": "earrings",
+   "lead": "耳につける「ピアス」を英語で pierce と言うと、「穴をあける」という動詞になってしまいます。",
+   "opts": [
+    [
+     "earrings",
+     "ピアス、イヤリング"
+    ],
+    [
+     "get my ears pierced",
+     "ピアスの穴をあける"
+    ],
+    [
+     "piercing",
+     "（体にあけた）ピアスの穴、ボディピアス"
+    ]
+   ],
+   "ex": [
+    [
+     "I like your earrings!",
+     "そのピアス、すてきだね！"
+    ],
+    [
+     "I got my ears pierced last week.",
+     "先週ピアスの穴をあけたんだ。"
+    ]
+   ],
+   "ng": "英語の earrings は、穴をあけるタイプも挟むタイプも含みます。区別したいときは pierced earrings、clip-on earrings と言います。",
+   "t": "「ピアス」は英語で？earringsとpierceの違い"
+  },
+  {
+   "id": "priority-seat",
+   "k": 1,
+   "q": "「シルバーシート」は silver seat で通じる？",
+   "a": "priority seat",
+   "lead": "電車やバスの「シルバーシート」は日本でつくられた言葉で、英語では通じません。",
+   "opts": [
+    [
+     "priority seat",
+     "優先席"
+    ],
+    [
+     "Please offer your seat to...",
+     "〜に席をお譲りください"
+    ],
+    [
+     "Would you like to sit down?",
+     "座りますか？（席を譲るとき）"
+    ]
+   ],
+   "ex": [
+    [
+     "This is a priority seat for elderly or pregnant passengers.",
+     "こちらはお年寄りや妊娠中の方のための優先席です。"
+    ],
+    [
+     "Would you like to sit down?",
+     "よかったら座りますか？"
+    ]
+   ],
+   "ng": "日本でも今は「優先席」と言うことが多く、英語の priority seat とそのまま対応しています。",
+   "t": "「シルバーシート」は英語で？priority seatの使い方"
+  },
+  {
+   "id": "one-size",
+   "k": 1,
+   "q": "「フリーサイズ」は free size でいい？",
+   "a": "one size fits all",
+   "lead": "服の「フリーサイズ」を free size と言うと、「サイズが無料」のように聞こえてしまいます。",
+   "opts": [
+    [
+     "one size fits all",
+     "フリーサイズ（だれでも着られる）"
+    ],
+    [
+     "one size",
+     "ワンサイズ（値札の表記）"
+    ],
+    [
+     "adjustable",
+     "サイズ調節ができる"
+    ]
+   ],
+   "ex": [
+    [
+     "This hat is one size fits all.",
+     "この帽子はフリーサイズです。"
+    ],
+    [
+     "Is this adjustable?",
+     "これはサイズを調節できますか？"
+    ]
+   ],
+   "ng": "英語の free は「自由な」のほかに「無料の」という意味が強いので、組み合わせる言葉に気をつけましょう。",
+   "t": "「フリーサイズ」は英語で？one size fits all"
+  },
+  {
+   "id": "one-on-one",
+   "k": 1,
+   "q": "「マンツーマン」は man-to-man でいい？",
+   "a": "one-on-one",
+   "lead": "「マンツーマンのレッスン」と言いたいとき、英語では one-on-one を使うのがふつうです。",
+   "opts": [
+    [
+     "one-on-one",
+     "1対1の、マンツーマンの"
+    ],
+    [
+     "private lesson",
+     "個人レッスン"
+    ],
+    [
+     "man-to-man defense",
+     "（バスケなどの）マンツーマンディフェンス"
+    ]
+   ],
+   "ex": [
+    [
+     "I take one-on-one English lessons online.",
+     "オンラインでマンツーマンの英語レッスンを受けている。"
+    ],
+    [
+     "Can we have a one-on-one meeting?",
+     "1対1で話す時間をもらえますか？"
+    ]
+   ],
+   "ng": "man-to-man は「男どうしの、腹を割った」という意味にもなるので、レッスンや面談には one-on-one が自然です。",
+   "t": "「マンツーマン」は英語で？one-on-oneの使い方"
+  },
+  {
+   "id": "cream-puff",
+   "k": 1,
+   "q": "「シュークリーム」は shoe cream でいい？",
+   "a": "cream puff",
+   "lead": "「シュークリーム」をそのまま shoe cream と言うと、靴みがきのクリームだと思われてしまいます。",
+   "opts": [
+    [
+     "cream puff",
+     "シュークリーム"
+    ],
+    [
+     "eclair",
+     "エクレア"
+    ],
+    [
+     "shoe polish",
+     "靴みがきクリーム"
+    ]
+   ],
+   "ex": [
+    [
+     "This bakery is famous for its cream puffs.",
+     "このパン屋さんはシュークリームが有名なんだ。"
+    ],
+    [
+     "Let's get some cream puffs for dessert.",
+     "デザートにシュークリームを買おう。"
+    ]
+   ],
+   "ng": "「シュー」はフランス語の chou（キャベツ）から来ていて、膨らんだ生地の形がキャベツに似ているのが名前の由来です。",
+   "t": "「シュークリーム」は英語で？cream puffの由来"
+  },
+  {
+   "id": "dress-shirt",
+   "k": 1,
+   "q": "「ワイシャツ」は Y-shirt でいい？",
+   "a": "dress shirt",
+   "lead": "「ワイシャツ」は white shirt が日本語になまった言葉といわれ、英語では通じません。",
+   "opts": [
+    [
+     "dress shirt",
+     "ワイシャツ（アメリカ）"
+    ],
+    [
+     "button-down shirt",
+     "ボタンで前を留めるシャツ"
+    ],
+    [
+     "shirt",
+     "（イギリスでは）ワイシャツ"
+    ]
+   ],
+   "ex": [
+    [
+     "I need to buy a new dress shirt for work.",
+     "仕事用に新しいワイシャツを買わないと。"
+    ],
+    [
+     "He's wearing a white button-down shirt.",
+     "彼は白いシャツを着ている。"
+    ]
+   ],
+   "ng": "白でなくても、えりとボタンのある仕事用のシャツは dress shirt と呼べます。",
+   "t": "「ワイシャツ」は英語で？dress shirtの使い方"
+  },
+  {
+   "id": "custom-made",
+   "k": 1,
+   "q": "「オーダーメイド」は order made でいい？",
+   "a": "custom-made",
+   "lead": "「オーダーメイド」は日本でつくられた言葉です。英語では別の言い方で「注文してつくった」ことを表します。",
+   "opts": [
+    [
+     "custom-made",
+     "オーダーメイドの"
+    ],
+    [
+     "made-to-order",
+     "注文を受けてからつくる"
+    ],
+    [
+     "tailor-made",
+     "（服などを）仕立てた、ぴったり合わせた"
+    ]
+   ],
+   "ex": [
+    [
+     "I had a custom-made suit for my wedding.",
+     "結婚式のためにオーダーメイドのスーツをつくった。"
+    ],
+    [
+     "All our sandwiches are made to order.",
+     "サンドイッチはすべて注文を受けてからおつくりします。"
+    ]
+   ],
+   "ng": "tailor-made は「ぴったりの」という意味でも使われ、a tailor-made plan（その人に合わせた計画）のようにも言えます。",
+   "t": "「オーダーメイド」は英語で？custom-madeの使い方"
+  },
+  {
+   "id": "paper-driver",
+   "k": 1,
+   "q": "「ペーパードライバー」は英語で？",
+   "a": "I have a license, but I hardly ever drive.",
+   "lead": "「ペーパードライバー」は日本でつくられた言葉で、paper driver と言っても意味が伝わりません。",
+   "opts": [
+    [
+     "I have a license, but I hardly ever drive.",
+     "免許はあるけど、ほとんど運転しない"
+    ],
+    [
+     "I'm not used to driving.",
+     "運転に慣れていない"
+    ],
+    [
+     "I'm a bit rusty.",
+     "久しぶりで腕がなまっている"
+    ]
+   ],
+   "ex": [
+    [
+     "I have a license, but I hardly ever drive.",
+     "免許はあるけど、ペーパードライバーなんだ。"
+    ],
+    [
+     "I haven't driven in years, so I'm a bit rusty.",
+     "何年も運転していないから、ちょっと自信がない。"
+    ]
+   ],
+   "ng": "英語では短い呼び名にせず、状態を文で説明するのが自然です。rusty は「さびついた」から「腕がなまった」という意味になります。",
+   "t": "「ペーパードライバー」は英語で？運転しない人の言い方"
+  },
+  {
+   "id": "backpack",
+   "k": 1,
+   "q": "「リュック」は英語で？",
+   "a": "backpack",
+   "lead": "「リュック」はドイツ語の Rucksack から来た言葉で、英語でも rucksack と言うことはありますが、ふつうは別の言い方をします。",
+   "opts": [
+    [
+     "backpack",
+     "リュック（アメリカ・一般的）"
+    ],
+    [
+     "rucksack",
+     "リュック（イギリス、登山用など）"
+    ],
+    [
+     "daypack",
+     "小さめのリュック"
+    ]
+   ],
+   "ex": [
+    [
+     "I always carry a backpack to work.",
+     "仕事にはいつもリュックで行く。"
+    ],
+    [
+     "Can I leave my backpack here?",
+     "リュックをここに置いてもいいですか？"
+    ]
+   ],
+   "ng": "rucksack はイギリスでは今も使われますが、少し古風に聞こえることもあります。迷ったら backpack で通じます。",
+   "t": "「リュック」は英語で？backpackとrucksack"
+  },
+  {
+   "id": "physical-affection",
+   "k": 1,
+   "q": "「スキンシップ」は skinship でいい？",
+   "a": "physical affection",
+   "lead": "「スキンシップ」は日本でつくられた言葉で、英語圏ではほとんど通じません。",
+   "opts": [
+    [
+     "physical affection",
+     "スキンシップ（愛情を示すふれあい）"
+    ],
+    [
+     "physical contact",
+     "体のふれあい、接触"
+    ],
+    [
+     "touchy-feely",
+     "スキンシップが多い（くだけた言い方）"
+    ]
+   ],
+   "ex": [
+    [
+     "Babies need lots of physical affection.",
+     "赤ちゃんにはたくさんのスキンシップが必要だ。"
+    ],
+    [
+     "My family isn't very touchy-feely.",
+     "うちの家族はあまりスキンシップをしない。"
+    ]
+   ],
+   "ng": "physical contact はスポーツなどの接触にも使うので、愛情のこもったふれあいなら physical affection がぴったりです。",
+   "t": "「スキンシップ」は英語で？physical affectionの使い方"
+  },
+  {
+   "id": "okagesama",
+   "k": 2,
+   "q": "「おかげさまで」は英語で？",
+   "a": "Thanks to you.",
+   "lead": "「おかげさまで」は相手のおかげかどうかに関係なく使う日本語のあいさつですが、英語では場面ごとに言い方を変えます。",
+   "opts": [
+    [
+     "Thanks to you.",
+     "あなたのおかげで"
+    ],
+    [
+     "I'm doing well, thanks for asking.",
+     "おかげさまで元気です"
+    ],
+    [
+     "Everything went well.",
+     "おかげさまでうまくいきました"
+    ]
+   ],
+   "ex": [
+    [
+     "Thanks to you, I passed the exam.",
+     "あなたのおかげで試験に受かったよ。"
+    ],
+    [
+     "How's your mother? — She's doing well, thanks for asking.",
+     "お母さんの具合は？—おかげさまで元気です。"
+    ]
+   ],
+   "ng": "本当に助けてくれた相手には Thanks to you.、ただの近況報告なら thanks for asking. を添えるのが自然です。",
+   "t": "「おかげさまで」は英語で？Thanks to youの使い方"
+  },
+  {
+   "id": "sekkaku",
+   "k": 2,
+   "q": "「せっかくだから」は英語で？",
+   "a": "while we're here",
+   "lead": "「せっかく」はぴったり当てはまる英語がない言葉ですが、場面に合わせて言いかえれば気持ちは伝わります。",
+   "opts": [
+    [
+     "while we're here",
+     "せっかく来たんだから"
+    ],
+    [
+     "make the most of it",
+     "せっかくの機会を生かす"
+    ],
+    [
+     "after all the trouble",
+     "せっかく苦労したのに"
+    ]
+   ],
+   "ex": [
+    [
+     "While we're here, let's try the local food.",
+     "せっかく来たんだから、地元の料理を食べてみよう。"
+    ],
+    [
+     "It's a rare day off, so I want to make the most of it.",
+     "せっかくの休みだから、有効に使いたい。"
+    ]
+   ],
+   "ng": "「せっかく〜したのに」のように残念な気持ちを言うときは、after all that work（あんなにがんばったのに）なども使えます。",
+   "t": "「せっかく」は英語で？while we're hereの使い方"
+  },
+  {
+   "id": "im-torn",
+   "k": 2,
+   "q": "「迷ってる」は英語で？",
+   "a": "I'm torn.",
+   "lead": "2つのうちどちらにするか決められないとき、ネイティブがよく使う短い言い方があります。",
+   "opts": [
+    [
+     "I'm torn.",
+     "どっちにするか迷ってる"
+    ],
+    [
+     "I can't decide.",
+     "決められない"
+    ],
+    [
+     "I'm on the fence.",
+     "まだ決めかねている"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm torn between the red one and the blue one.",
+     "赤と青で迷ってる。"
+    ],
+    [
+     "I'm still on the fence about the trip.",
+     "旅行に行くかどうか、まだ決めかねてる。"
+    ]
+   ],
+   "ng": "道に迷ったときは I'm lost. なので、選ぶのに迷っているときとは使い分けましょう。",
+   "t": "「迷ってる」は英語で？I'm tornの使い方"
+  },
+  {
+   "id": "what-a-relief",
+   "k": 2,
+   "q": "「ほっとした」は英語で？",
+   "a": "What a relief!",
+   "lead": "心配していたことが無事にすんで、肩の力がぬけたとき。気持ちが伝わる決まった言い方があります。",
+   "opts": [
+    [
+     "What a relief!",
+     "ほっとした！"
+    ],
+    [
+     "That's a relief.",
+     "それはよかった、安心した"
+    ],
+    [
+     "I'm so relieved.",
+     "本当に安心した"
+    ]
+   ],
+   "ex": [
+    [
+     "The flight wasn't canceled. What a relief!",
+     "飛行機が欠航にならなかった。ほっとした！"
+    ],
+    [
+     "You found your wallet? That's a relief.",
+     "財布見つかったの？よかった。"
+    ]
+   ],
+   "ng": "relief は「安心」、relieved は「安心した」という意味です。I'm relieved. の形でも使えます。",
+   "t": "「ほっとした」は英語で？What a relief!の使い方"
+  },
+  {
+   "id": "im-nervous",
+   "k": 2,
+   "q": "「緊張してドキドキする」は英語で？",
+   "a": "I'm nervous.",
+   "lead": "発表や面接の前にドキドキするとき。英語には、おもしろいたとえを使った言い方もあります。",
+   "opts": [
+    [
+     "I'm nervous.",
+     "緊張してる"
+    ],
+    [
+     "I have butterflies in my stomach.",
+     "（緊張で）胸がドキドキする"
+    ],
+    [
+     "My heart is pounding.",
+     "心臓がバクバクしている"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm so nervous about the interview tomorrow.",
+     "明日の面接、すごく緊張する。"
+    ],
+    [
+     "I always get butterflies before I go on stage.",
+     "舞台に出る前はいつもドキドキする。"
+    ]
+   ],
+   "ng": "恋のドキドキには nervous より excited や My heart skipped a beat.（胸がときめいた）などが合います。",
+   "t": "「緊張してドキドキ」は英語で？I'm nervousの使い方"
+  },
+  {
+   "id": "so-annoying",
+   "k": 2,
+   "q": "「むかつく」は英語で？",
+   "a": "That's so annoying.",
+   "lead": "イライラすることがあったとき、英語でも気持ちを言い表すいろいろな言い方があります。",
+   "opts": [
+    [
+     "That's so annoying.",
+     "それ、むかつく"
+    ],
+    [
+     "It drives me crazy.",
+     "イライラしてたまらない"
+    ],
+    [
+     "It gets on my nerves.",
+     "神経にさわる"
+    ]
+   ],
+   "ex": [
+    [
+     "My phone keeps freezing. It's so annoying.",
+     "スマホがすぐ固まる。ほんとむかつく。"
+    ],
+    [
+     "The noise from upstairs really gets on my nerves.",
+     "上の階の音が本当に神経にさわる。"
+    ]
+   ],
+   "ng": "人に向かって You're annoying. と言うとかなりきつく聞こえるので、親しい間柄でも気をつけましょう。",
+   "t": "「むかつく」は英語で？annoyingの使い方"
+  },
+  {
+   "id": "call-it-a-day",
+   "k": 3,
+   "q": "「今日はここまでにしよう」は英語で？",
+   "a": "Let's call it a day.",
+   "lead": "仕事や作業をきりのいいところで終わりにするとき、ネイティブがよく使う決まり文句です。",
+   "opts": [
+    [
+     "Let's call it a day.",
+     "今日はここまでにしよう"
+    ],
+    [
+     "Let's wrap it up.",
+     "そろそろ終わりにしよう"
+    ],
+    [
+     "That's it for today.",
+     "今日はこれで終わり"
+    ]
+   ],
+   "ex": [
+    [
+     "It's getting late. Let's call it a day.",
+     "遅くなってきたね。今日はここまでにしよう。"
+    ],
+    [
+     "OK, that's it for today. Great work, everyone.",
+     "では今日はここまで。みなさんお疲れさまでした。"
+    ]
+   ],
+   "ng": "夜に終わるときは call it a night とも言います。",
+   "t": "「今日はここまで」は英語で？call it a dayの使い方"
+  },
+  {
+   "id": "i-owe-you-one",
+   "k": 3,
+   "q": "「借りができたね」は英語で？",
+   "a": "I owe you one.",
+   "lead": "助けてもらったとき、Thank you. に添えて「今度お返しするね」という気持ちを伝える言い方です。",
+   "opts": [
+    [
+     "I owe you one.",
+     "借りができたね、今度お返しするね"
+    ],
+    [
+     "I really appreciate it.",
+     "本当に感謝してる"
+    ],
+    [
+     "You saved my life.",
+     "本当に助かった（大げさな言い方）"
+    ]
+   ],
+   "ex": [
+    [
+     "Thanks for covering my shift. I owe you one.",
+     "シフト代わってくれてありがとう。借りができたね。"
+    ],
+    [
+     "You found my keys? You saved my life!",
+     "鍵見つけてくれたの？本当に助かった！"
+    ]
+   ],
+   "ng": "owe は「借りがある」という意味です。言われたら Anytime.（いつでもどうぞ）などと返します。",
+   "t": "「借りができたね」は英語で？I owe you oneの使い方"
+  },
+  {
+   "id": "speak-of-the-devil",
+   "k": 3,
+   "q": "「噂をすれば」は英語で？",
+   "a": "Speak of the devil.",
+   "lead": "ちょうど話していた人が現れたとき。英語にも日本語とそっくりの決まり文句があります。",
+   "opts": [
+    [
+     "Speak of the devil.",
+     "噂をすれば（影がさす）"
+    ],
+    [
+     "We were just talking about you.",
+     "ちょうどあなたの話をしてたところ"
+    ],
+    [
+     "Talk of the devil.",
+     "噂をすれば（イギリス）"
+    ]
+   ],
+   "ex": [
+    [
+     "Speak of the devil! We were just talking about you.",
+     "噂をすれば！ちょうどあなたの話をしてたんだよ。"
+    ],
+    [
+     "Oh, speak of the devil, here comes Ken.",
+     "あ、噂をすれば、ケンが来た。"
+    ]
+   ],
+   "ng": "devil（悪魔）と言っても悪い意味はなく、親しい人に冗談まじりに使えます。",
+   "t": "「噂をすれば」は英語で？Speak of the devilの使い方"
+  },
+  {
+   "id": "im-all-ears",
+   "k": 3,
+   "q": "「ぜひ聞かせて」は英語で？",
+   "a": "I'm all ears.",
+   "lead": "相手の話にとても興味があって、しっかり聞く準備ができていることを伝える言い方です。",
+   "opts": [
+    [
+     "I'm all ears.",
+     "ぜひ聞かせて、聞く準備はできてる"
+    ],
+    [
+     "Go ahead.",
+     "どうぞ話して"
+    ],
+    [
+     "Tell me everything.",
+     "全部聞かせて"
+    ]
+   ],
+   "ex": [
+    [
+     "You have an idea? I'm all ears.",
+     "アイデアがあるの？ぜひ聞かせて。"
+    ],
+    [
+     "How was your first date? Tell me everything!",
+     "初デートどうだった？全部聞かせて！"
+    ]
+   ],
+   "ng": "全身が耳になったように聞いている、というイメージの言い方です。皮肉っぽく使われることもあるので、表情や口調も大切です。",
+   "t": "「ぜひ聞かせて」は英語で？I'm all earsの使い方"
   }
  ]
 }
