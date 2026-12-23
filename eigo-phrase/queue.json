@@ -2304,6 +2304,600 @@
    ],
    "ng": "I'm full of ~ は「〜でいっぱい」という意味で、I'm full of energy.（元気いっぱい）のようにも使います。",
    "t": "「おなかいっぱい」は英語で？I'm fullとI'm stuffed"
+  },
+  {
+   "id": "air-conditioner",
+   "k": 1,
+   "q": "「クーラー」は cooler でいい？",
+   "a": "air conditioner",
+   "lead": "日本語の「クーラー」は部屋を冷やす機械のことですが、英語の cooler はふつう飲み物を冷やしておく箱を指します。",
+   "opts": [
+    [
+     "air conditioner",
+     "エアコン・クーラー"
+    ],
+    [
+     "AC",
+     "エアコン（くだけた言い方）"
+    ],
+    [
+     "turn on the AC",
+     "エアコンをつける"
+    ]
+   ],
+   "ex": [
+    [
+     "Can you turn on the AC? It's so hot.",
+     "クーラーつけてくれる？すごく暑い。"
+    ],
+    [
+     "The air conditioner isn't working.",
+     "エアコンが動かない。"
+    ]
+   ],
+   "ng": "a cooler と言うと、キャンプで使うクーラーボックスを思いうかべる人が多いです。",
+   "t": "「クーラー」は英語で？coolerが箱になる理由"
+  },
+  {
+   "id": "steering-wheel",
+   "k": 1,
+   "q": "車の「ハンドル」は handle でいい？",
+   "a": "steering wheel",
+   "lead": "車の「ハンドル」を英語で handle と言うと、ドアの取っ手などを思いうかべられてしまいます。",
+   "opts": [
+    [
+     "steering wheel",
+     "車のハンドル"
+    ],
+    [
+     "handlebars",
+     "自転車のハンドル"
+    ],
+    [
+     "door handle",
+     "ドアの取っ手"
+    ]
+   ],
+   "ex": [
+    [
+     "Keep both hands on the steering wheel.",
+     "ハンドルは両手で持ってね。"
+    ],
+    [
+     "My bike's handlebars are loose.",
+     "自転車のハンドルがぐらぐらする。"
+    ]
+   ],
+   "ng": "「ハンドルを切る」は turn the wheel のように言います。",
+   "t": "車の「ハンドル」は英語で？steering wheelとhandleの違い"
+  },
+  {
+   "id": "security-guard",
+   "k": 1,
+   "q": "「ガードマン」は guard man でいい？",
+   "a": "security guard",
+   "lead": "「ガードマン」は和製英語です。英語では guard だけでも通じますが、建物などの警備員は別の言い方がふつうです。",
+   "opts": [
+    [
+     "security guard",
+     "警備員、ガードマン"
+    ],
+    [
+     "bodyguard",
+     "ボディーガード（要人の護衛）"
+    ],
+    [
+     "security",
+     "警備（担当の人たち）"
+    ]
+   ],
+   "ex": [
+    [
+     "Ask the security guard at the entrance.",
+     "入り口の警備員さんに聞いてみて。"
+    ],
+    [
+     "Security checked my bag.",
+     "警備の人にかばんを調べられた。"
+    ]
+   ],
+   "ng": "guard man という組み合わせは英語ではほとんど使われません。",
+   "t": "「ガードマン」は英語で？security guardの使い方"
+  },
+  {
+   "id": "play-cards",
+   "k": 1,
+   "q": "「トランプしよう」は Let's play trump. でいい？",
+   "a": "Let's play cards.",
+   "lead": "英語の trump は「切り札」という意味で、トランプのカード遊びそのものは別の言い方をします。",
+   "opts": [
+    [
+     "Let's play cards.",
+     "トランプしよう"
+    ],
+    [
+     "a deck of cards",
+     "トランプ1組"
+    ],
+    [
+     "shuffle the cards",
+     "カードを切る"
+    ]
+   ],
+   "ex": [
+    [
+     "Do you want to play cards after dinner?",
+     "夜ごはんのあとトランプしない？"
+    ],
+    [
+     "Do you have a deck of cards?",
+     "トランプある？"
+    ]
+   ],
+   "ng": "trump card は「切り札」の意味で、That's my trump card.（それが私の切り札だ）のように使います。",
+   "t": "「トランプ」は英語で？play cardsの使い方"
+  },
+  {
+   "id": "office-worker",
+   "k": 1,
+   "q": "「サラリーマン」は salaryman でいい？",
+   "a": "office worker",
+   "lead": "「サラリーマン」は和製英語です。英語の会話では、会社で働いていることをもっとふつうの言い方で表します。",
+   "opts": [
+    [
+     "office worker",
+     "会社員"
+    ],
+    [
+     "I work for a company.",
+     "会社に勤めています"
+    ],
+    [
+     "I work in sales.",
+     "営業の仕事をしています"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm an office worker in Tokyo.",
+     "東京で会社員をしています。"
+    ],
+    [
+     "I work in marketing at a tech company.",
+     "IT企業でマーケティングの仕事をしています。"
+    ]
+   ],
+   "ng": "salaryman は「日本の会社員」を説明する言葉として知られてはいますが、自分の仕事を言うときは具体的な仕事内容を伝えるほうが自然です。",
+   "t": "「サラリーマン」は英語で？自分の仕事の伝え方"
+  },
+  {
+   "id": "toll-free",
+   "k": 1,
+   "q": "「フリーダイヤル」は free dial でいい？",
+   "a": "toll-free number",
+   "lead": "「フリーダイヤル」は日本の商標から広まった言い方です。英語では通話料が無料の番号を別の言い方で呼びます。",
+   "opts": [
+    [
+     "toll-free number",
+     "フリーダイヤル（アメリカ）"
+    ],
+    [
+     "freephone number",
+     "フリーダイヤル（イギリス）"
+    ],
+    [
+     "call for free",
+     "無料で電話する"
+    ]
+   ],
+   "ex": [
+    [
+     "You can call this toll-free number.",
+     "このフリーダイヤルにお電話ください。"
+    ],
+    [
+     "Is this number toll-free?",
+     "この番号は通話料無料ですか？"
+    ]
+   ],
+   "ng": "free dial は英語では意味が通じにくい組み合わせです。",
+   "t": "「フリーダイヤル」は英語で？toll-free numberの使い方"
+  },
+  {
+   "id": "heading-out",
+   "k": 2,
+   "q": "先に帰るときの「お先に失礼します」は英語で？",
+   "a": "I'm heading out.",
+   "lead": "「お先に失礼します」をそのまま訳す言い方はありません。英語では、帰ることをさらっと伝えるのがふつうです。",
+   "opts": [
+    [
+     "I'm heading out.",
+     "そろそろ帰ります"
+    ],
+    [
+     "See you tomorrow.",
+     "また明日"
+    ],
+    [
+     "Have a good evening.",
+     "よい夜を"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm heading out. See you tomorrow!",
+     "お先に失礼します。また明日！"
+    ],
+    [
+     "I'm off. Have a good weekend!",
+     "お先に。よい週末を！"
+    ]
+   ],
+   "ng": "Excuse me first. のような言い方は英語では使いません。",
+   "t": "「お先に失礼します」は英語で？I'm heading outの使い方"
+  },
+  {
+   "id": "share-some",
+   "k": 2,
+   "q": "「おすそ分けです」は英語で？",
+   "a": "I made too much, so I brought you some.",
+   "lead": "「おすそ分け」にぴったりの単語はありませんが、理由をひとこと添えて渡せば、気持ちは十分伝わります。",
+   "opts": [
+    [
+     "I brought you some.",
+     "少し持ってきました"
+    ],
+    [
+     "I made too much.",
+     "作りすぎちゃって"
+    ],
+    [
+     "I wanted to share these with you.",
+     "あなたにも分けたくて"
+    ]
+   ],
+   "ex": [
+    [
+     "I made too much curry, so I brought you some.",
+     "カレーを作りすぎたので、おすそ分けです。"
+    ],
+    [
+     "My parents sent me apples. I wanted to share some with you.",
+     "実家からリンゴが届いたので、おすそ分けです。"
+    ]
+   ],
+   "ng": "share は「分け合う」という意味なので、おすそ分けの気持ちを伝えるのにぴったりです。",
+   "t": "「おすそ分け」は英語で？shareを使った言い方"
+  },
+  {
+   "id": "in-the-middle",
+   "k": 2,
+   "q": "「今ちょっと手がはなせない」は英語で？",
+   "a": "I'm in the middle of something.",
+   "lead": "話しかけられたけれど、すぐには対応できないとき。I'm busy. だけだと少しつき放した感じに聞こえることがあります。",
+   "opts": [
+    [
+     "I'm in the middle of something.",
+     "今ちょっと手がはなせない"
+    ],
+    [
+     "Can I get back to you?",
+     "あとで連絡してもいい？"
+    ],
+    [
+     "Give me a minute.",
+     "少し待って"
+    ]
+   ],
+   "ex": [
+    [
+     "Sorry, I'm in the middle of something. Can I call you back?",
+     "ごめん、今手がはなせなくて。かけ直してもいい？"
+    ],
+    [
+     "Give me a minute, I'm almost done.",
+     "ちょっと待って、もうすぐ終わるから。"
+    ]
+   ],
+   "ng": "I'm busy now. は事実を言っているだけですが、言い方によっては「話しかけないで」と聞こえることがあります。",
+   "t": "「手がはなせない」は英語で？I'm in the middle of somethingの使い方"
+  },
+  {
+   "id": "better-than-expected",
+   "k": 2,
+   "q": "「思ったよりよかった」は英語で？",
+   "a": "It was better than I expected.",
+   "lead": "期待していなかったけれど、実際はよかったとき。日本語でよく使うこの気持ちは、比べる形で言うと自然です。",
+   "opts": [
+    [
+     "It was better than I expected.",
+     "思ったよりよかった"
+    ],
+    [
+     "It was surprisingly good.",
+     "意外とよかった"
+    ],
+    [
+     "It wasn't as bad as I thought.",
+     "思ったほど悪くなかった"
+    ]
+   ],
+   "ex": [
+    [
+     "How was the new ramen place? — Better than I expected!",
+     "新しいラーメン屋どうだった？—思ったよりおいしかった！"
+    ],
+    [
+     "The test wasn't as hard as I thought.",
+     "テストは思ったほど難しくなかった。"
+    ]
+   ],
+   "ng": "surprisingly は「意外にも」という意味で、よい意味でも悪い意味でも使えます。",
+   "t": "「思ったよりよかった」は英語で？better than I expectedの使い方"
+  },
+  {
+   "id": "perfect-timing",
+   "k": 3,
+   "q": "「ちょうどよかった！」は英語で？",
+   "a": "Perfect timing!",
+   "lead": "ちょうどいいときに人が来たり、連絡がきたりしたときの「ちょうどよかった」は、短いひとことで言えます。",
+   "opts": [
+    [
+     "Perfect timing!",
+     "ちょうどよかった！（タイミングがぴったり）"
+    ],
+    [
+     "Just in time!",
+     "ぎりぎり間に合った！"
+    ],
+    [
+     "You're just the person I wanted to see.",
+     "ちょうど会いたかったんだ"
+    ]
+   ],
+   "ex": [
+    [
+     "Oh, perfect timing! I was just about to call you.",
+     "あ、ちょうどよかった！今電話しようと思ってたの。"
+    ],
+    [
+     "You're just the person I wanted to see. Do you have a minute?",
+     "ちょうど会いたかったんだ。今ちょっといい？"
+    ]
+   ],
+   "ng": "Just in time. は「締め切りや出発にぎりぎり間に合った」という意味が強く、タイミングがいいだけなら Perfect timing. が合います。",
+   "t": "「ちょうどよかった」は英語で？Perfect timing!の使い方"
+  },
+  {
+   "id": "good-for-you",
+   "k": 3,
+   "q": "「よかったね！」は英語で？",
+   "a": "Good for you!",
+   "lead": "友だちのうれしい知らせに「よかったね」と返すとき、ネイティブがよく使う決まった言い方があります。",
+   "opts": [
+    [
+     "Good for you!",
+     "よかったね！"
+    ],
+    [
+     "I'm so happy for you!",
+     "私もうれしい！"
+    ],
+    [
+     "That's great news!",
+     "すごくいい知らせだね！"
+    ]
+   ],
+   "ex": [
+    [
+     "I got the job! — Good for you!",
+     "仕事が決まったよ！—よかったね！"
+    ],
+    [
+     "We're getting married. — I'm so happy for you!",
+     "結婚するんだ。—本当におめでとう！"
+    ]
+   ],
+   "ng": "Good for you. は言い方によっては「ふーん、よかったね」と皮肉にも聞こえるので、明るい声で言いましょう。",
+   "t": "「よかったね」は英語で？Good for you!の使い方"
+  },
+  {
+   "id": "im-on-my-way",
+   "k": 3,
+   "q": "「今向かってる！」は英語で？",
+   "a": "I'm on my way.",
+   "lead": "待ち合わせに向かっていることを伝えるとき、ネイティブは短い決まった言い方をよく使います。",
+   "opts": [
+    [
+     "I'm on my way.",
+     "今向かってる"
+    ],
+    [
+     "I'll be there in 10 minutes.",
+     "あと10分で着く"
+    ],
+    [
+     "Running a bit late.",
+     "ちょっと遅れてる"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm on my way! See you soon.",
+     "今向かってる！もうすぐ着くね。"
+    ],
+    [
+     "Running a bit late. I'll be there in 10.",
+     "ちょっと遅れてる。あと10分で着く。"
+    ]
+   ],
+   "ng": "I'm going now. でも通じますが、すでに向かっているなら I'm on my way. のほうが自然です。",
+   "t": "「今向かってる」は英語で？I'm on my wayの使い方"
+  },
+  {
+   "id": "got-a-minute",
+   "k": 3,
+   "q": "「ちょっといい？」と話しかけるときは？",
+   "a": "Got a minute?",
+   "lead": "忙しそうな人に話しかけるとき、いきなり用件に入るよりも、ひとこと断るのが英語でもふつうです。",
+   "opts": [
+    [
+     "Got a minute?",
+     "ちょっといい？"
+    ],
+    [
+     "Do you have a second?",
+     "少し時間ある？"
+    ],
+    [
+     "Can I ask you something?",
+     "ちょっと聞いてもいい？"
+    ]
+   ],
+   "ex": [
+    [
+     "Hey, got a minute? I have a quick question.",
+     "ねえ、ちょっといい？すぐ済む質問なんだけど。"
+    ],
+    [
+     "Do you have a second? I need your advice.",
+     "少し時間ある？相談したいことがあって。"
+    ]
+   ],
+   "ng": "a minute や a second は実際の時間ではなく「少しだけ」という意味で使われています。",
+   "t": "「ちょっといい？」は英語で？Got a minute?の使い方"
+  },
+  {
+   "id": "must-have-been-hard",
+   "k": 3,
+   "q": "「それは大変だったね」は英語で？",
+   "a": "That must have been hard.",
+   "lead": "相手のつらい話を聞いたとき、気持ちに寄りそうひとことを返すと会話がやわらかくなります。",
+   "opts": [
+    [
+     "That must have been hard.",
+     "それは大変だったね"
+    ],
+    [
+     "That sounds tough.",
+     "それはきついね"
+    ],
+    [
+     "I'm sorry to hear that.",
+     "それは残念だったね"
+    ]
+   ],
+   "ex": [
+    [
+     "I had to work until midnight all week. — That sounds tough.",
+     "1週間ずっと夜中まで仕事だった。—それはきついね。"
+    ],
+    [
+     "My flight got canceled. — Oh no, that must have been stressful.",
+     "飛行機が欠航になっちゃって。—えー、大変だったね。"
+    ]
+   ],
+   "ng": "I'm sorry. は謝るだけでなく「気の毒に思う」という意味でも使えます。",
+   "t": "「大変だったね」は英語で？That must have been hardの使い方"
+  },
+  {
+   "id": "good-question",
+   "k": 3,
+   "q": "「いい質問ですね」と時間をかせぐには？",
+   "a": "That's a good question.",
+   "lead": "すぐに答えられない質問をされたとき、考える時間をつくる便利なひとことがあります。",
+   "opts": [
+    [
+     "That's a good question.",
+     "いい質問ですね"
+    ],
+    [
+     "Let me think about that.",
+     "少し考えさせてください"
+    ],
+    [
+     "I'm not sure, but...",
+     "はっきりはわからないけど…"
+    ]
+   ],
+   "ex": [
+    [
+     "Why did you choose this company? — That's a good question. Let me think.",
+     "なぜこの会社を選んだのですか？—いい質問ですね。少し考えさせてください。"
+    ],
+    [
+     "I'm not sure, but I think it starts at 9.",
+     "はっきりはわからないけど、9時開始だと思う。"
+    ]
+   ],
+   "ng": "答えに困ったときにだまってしまうより、こうしたひとことで考えていることを伝えるほうが自然です。",
+   "t": "「いい質問ですね」は英語で？考える時間をつくるひとこと"
+  },
+  {
+   "id": "keep-in-touch",
+   "k": 3,
+   "q": "「また連絡するね」は英語で？",
+   "a": "I'll be in touch.",
+   "lead": "別れ際やメールの終わりに「また連絡します」と言いたいとき、in touch を使った言い方がよく使われます。",
+   "opts": [
+    [
+     "I'll be in touch.",
+     "また連絡するね"
+    ],
+    [
+     "Let's keep in touch.",
+     "連絡を取り合おうね"
+    ],
+    [
+     "I'll text you later.",
+     "あとでメッセージするね"
+    ]
+   ],
+   "ex": [
+    [
+     "It was great seeing you. Let's keep in touch!",
+     "会えてよかった。連絡取り合おうね！"
+    ],
+    [
+     "Thanks for the meeting. I'll be in touch soon.",
+     "打ち合わせありがとうございました。また近いうちにご連絡します。"
+    ]
+   ],
+   "ng": "contact は動詞として I'll contact you. とも言えますが、少しかたい印象になります。",
+   "t": "「また連絡するね」は英語で？keep in touchの使い方"
+  },
+  {
+   "id": "whats-up",
+   "k": 3,
+   "q": "あいさつの What's up? には何と答える？",
+   "a": "Not much.",
+   "lead": "What's up? は「何してる？」「元気？」くらいの軽いあいさつです。くわしく答える必要はありません。",
+   "opts": [
+    [
+     "Not much.",
+     "とくに何も（いつもどおり）"
+    ],
+    [
+     "Not much. You?",
+     "別に。そっちは？"
+    ],
+    [
+     "Just working.",
+     "仕事してるだけ"
+    ]
+   ],
+   "ex": [
+    [
+     "Hey, what's up? — Not much. You?",
+     "よう、元気？—まあね。そっちは？"
+    ],
+    [
+     "What's up? — Just chilling at home.",
+     "何してる？—家でのんびりしてる。"
+    ]
+   ],
+   "ng": "What's up? に I'm fine. と答えると、質問とかみ合わない感じになります。",
+   "t": "What's up?の答え方は？Not muchの使い方"
   }
  ]
 }
