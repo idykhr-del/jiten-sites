@@ -3525,6 +3525,600 @@
    ],
    "ng": "Be careful. は「危ないから注意して」という警告のように聞こえることがあるので、別れ際には Get home safe. のほうが自然です。",
    "t": "「気をつけて帰ってね」は英語で？Drive safeとGet home safe"
+  },
+  {
+   "id": "convenience-store",
+   "k": 1,
+   "q": "「コンビニ」は conveni で通じる？",
+   "a": "convenience store",
+   "lead": "「コンビニ」は日本で縮めた言い方なので、英語で conveni と言っても通じません。",
+   "opts": [
+    [
+     "convenience store",
+     "コンビニ"
+    ],
+    [
+     "corner store",
+     "近所の小さな店（アメリカ）"
+    ],
+    [
+     "7-Eleven",
+     "店の名前で言うことも多い"
+    ]
+   ],
+   "ex": [
+    [
+     "I'll grab something at the convenience store.",
+     "コンビニで何か買ってくるね。"
+    ],
+    [
+     "Is there a convenience store near the station?",
+     "駅の近くにコンビニはありますか？"
+    ]
+   ],
+   "ng": "英語では長い言葉を日本語のように縮めることは少ないので、そのまま convenience store と言いましょう。",
+   "t": "「コンビニ」は英語で？convenience storeの使い方"
+  },
+  {
+   "id": "phone",
+   "k": 1,
+   "q": "「スマホ」は sumaho で通じる？",
+   "a": "phone",
+   "lead": "「スマホ」は日本語の略語です。英語では smartphone と言えますが、ふだんの会話では phone だけで済ませることがほとんどです。",
+   "opts": [
+    [
+     "phone",
+     "スマホ（ふだんはこれで十分）"
+    ],
+    [
+     "smartphone",
+     "スマートフォン（説明するとき）"
+    ],
+    [
+     "cell phone / mobile",
+     "携帯電話（アメリカ／イギリス）"
+    ]
+   ],
+   "ex": [
+    [
+     "I left my phone at home.",
+     "スマホを家に忘れた。"
+    ],
+    [
+     "Can I charge my phone here?",
+     "ここでスマホを充電してもいいですか？"
+    ]
+   ],
+   "ng": "いまは phone と言えばスマホのことだと思われるので、わざわざ smartphone と言う場面は多くありません。",
+   "t": "「スマホ」は英語で？phoneとsmartphoneの使い分け"
+  },
+  {
+   "id": "soda",
+   "k": 1,
+   "q": "「サイダー」は cider でいい？",
+   "a": "soda",
+   "lead": "日本の炭酸飲料「サイダー」を英語で cider と言うと、リンゴの飲み物やお酒だと思われます。",
+   "opts": [
+    [
+     "soda / pop",
+     "炭酸飲料（アメリカ）"
+    ],
+    [
+     "lemonade",
+     "（イギリスで）レモン味の炭酸飲料"
+    ],
+    [
+     "cider",
+     "リンゴジュース、リンゴ酒"
+    ]
+   ],
+   "ex": [
+    [
+     "Can I get a soda?",
+     "炭酸のジュースをください。"
+    ],
+    [
+     "In the UK, cider usually means an alcoholic apple drink.",
+     "イギリスで cider といえば、ふつうリンゴのお酒のことだ。"
+    ]
+   ],
+   "ng": "アメリカの cider はにごったリンゴジュース、イギリスの cider はリンゴのお酒のことが多いです。",
+   "t": "「サイダー」は英語で？ciderがリンゴ酒になる理由"
+  },
+  {
+   "id": "front-desk",
+   "k": 1,
+   "q": "ホテルの「フロント」は front でいい？",
+   "a": "front desk",
+   "lead": "ホテルの「フロント」を front だけで言うと、「前のほう」という意味になってしまいます。",
+   "opts": [
+    [
+     "front desk",
+     "フロント（アメリカ）"
+    ],
+    [
+     "reception",
+     "フロント、受付（イギリス）"
+    ],
+    [
+     "call the front desk",
+     "フロントに電話する"
+    ]
+   ],
+   "ex": [
+    [
+     "Please leave your key at the front desk.",
+     "鍵はフロントに預けてください。"
+    ],
+    [
+     "I'll ask at reception.",
+     "受付で聞いてみるね。"
+    ]
+   ],
+   "ng": "in front は「前に」という意味なので、場所としてのフロントは desk や reception を付けて言いましょう。",
+   "t": "ホテルの「フロント」は英語で？front deskとreception"
+  },
+  {
+   "id": "microwave",
+   "k": 1,
+   "q": "「レンジでチンして」は英語で？",
+   "a": "microwave it",
+   "lead": "「レンジ」をそのまま range と言うと、コンロやオーブンのことになってしまいます。",
+   "opts": [
+    [
+     "microwave",
+     "電子レンジ（動詞で「チンする」）"
+    ],
+    [
+     "heat it up in the microwave",
+     "レンジで温める"
+    ],
+    [
+     "range",
+     "コンロ、レンジ台（調理台）"
+    ]
+   ],
+   "ex": [
+    [
+     "Just microwave it for two minutes.",
+     "2分チンすればいいよ。"
+    ],
+    [
+     "Can I heat this up in the microwave?",
+     "これ、レンジで温めてもいい？"
+    ]
+   ],
+   "ng": "microwave は名詞（電子レンジ）としても、動詞（レンジで温める）としても使えます。",
+   "t": "「レンジでチン」は英語で？microwaveの使い方"
+  },
+  {
+   "id": "survey",
+   "k": 1,
+   "q": "「アンケート」は enquete でいい？",
+   "a": "survey",
+   "lead": "「アンケート」はフランス語の enquête から来た言葉で、英語では通じません。",
+   "opts": [
+    [
+     "survey",
+     "アンケート、調査"
+    ],
+    [
+     "questionnaire",
+     "アンケート用紙"
+    ],
+    [
+     "fill out a survey",
+     "アンケートに答える"
+    ]
+   ],
+   "ex": [
+    [
+     "Could you fill out this short survey?",
+     "この短いアンケートに答えていただけますか？"
+    ],
+    [
+     "Thank you for completing the questionnaire.",
+     "アンケートにご協力ありがとうございました。"
+    ]
+   ],
+   "ng": "survey はアンケートそのものも、アンケートによる調査も表せる便利な言葉です。",
+   "t": "「アンケート」は英語で？surveyとquestionnaire"
+  },
+  {
+   "id": "sticker",
+   "k": 1,
+   "q": "「シール」は seal でいい？",
+   "a": "sticker",
+   "lead": "子どもが集めるような「シール」を英語で seal と言うと、封をするための印や判のことになってしまいます。",
+   "opts": [
+    [
+     "sticker",
+     "シール"
+    ],
+    [
+     "label",
+     "ラベル（品名や値段のシール）"
+    ],
+    [
+     "seal",
+     "封印、印章（アザラシの意味も）"
+    ]
+   ],
+   "ex": [
+    [
+     "My daughter loves collecting stickers.",
+     "娘はシールを集めるのが大好き。"
+    ],
+    [
+     "Please put a name label on your bag.",
+     "かばんに名前のシールを貼ってください。"
+    ]
+   ],
+   "ng": "seal には「アザラシ」の意味もあるので、言い間違えると思わぬ誤解になるかもしれません。",
+   "t": "「シール」は英語で？stickerとsealの違い"
+  },
+  {
+   "id": "ask-a-favor",
+   "k": 2,
+   "q": "「お願いがあるんだけど」は英語で？",
+   "a": "Can I ask you a favor?",
+   "lead": "頼みごとをする前に、ひとことクッションを入れると、ずっとていねいに聞こえます。",
+   "opts": [
+    [
+     "Can I ask you a favor?",
+     "お願いがあるんだけど"
+    ],
+    [
+     "Could you do me a favor?",
+     "ひとつお願いしてもいい？"
+    ],
+    [
+     "Would you mind ~ing?",
+     "〜してもらえますか（ていねい）"
+    ]
+   ],
+   "ex": [
+    [
+     "Can I ask you a favor? Could you water my plants this weekend?",
+     "お願いがあるんだけど、週末に植物に水をあげてくれない？"
+    ],
+    [
+     "Would you mind closing the window?",
+     "窓を閉めていただけますか？"
+    ]
+   ],
+   "ng": "Would you mind ~ing? に「いいですよ」と答えるときは Not at all.（全然かまいません）のように答えます。Yes. だと「いやです」になるので注意しましょう。",
+   "t": "「お願いがあるんだけど」は英語で？Can I ask you a favor?"
+  },
+  {
+   "id": "starving",
+   "k": 2,
+   "q": "「おなかペコペコ」は英語で？",
+   "a": "I'm starving.",
+   "lead": "「おなかすいた」は I'm hungry. で言えますが、とてもおなかがすいたときは、もっと気持ちの伝わる言い方があります。",
+   "opts": [
+    [
+     "I'm starving.",
+     "おなかペコペコ"
+    ],
+    [
+     "I'm hungry.",
+     "おなかすいた"
+    ],
+    [
+     "I could eat a horse.",
+     "めちゃくちゃおなかすいた（くだけた言い方）"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm starving. Let's get lunch.",
+     "おなかペコペコ。お昼にしよう。"
+    ],
+    [
+     "I skipped breakfast, so I'm really hungry.",
+     "朝ごはんを抜いたから、すごくおなかがすいてる。"
+    ]
+   ],
+   "ng": "starving はもともと「飢えている」という意味ですが、会話では「とてもおなかがすいた」という大げさな言い方として気軽に使われます。",
+   "t": "「おなかペコペコ」は英語で？I'm starvingの使い方"
+  },
+  {
+   "id": "sleepy",
+   "k": 2,
+   "q": "「眠い」は sleepy でいい？",
+   "a": "I'm tired.",
+   "lead": "sleepy でも間違いではありませんが、疲れて眠いときは、ネイティブは tired をよく使います。",
+   "opts": [
+    [
+     "I'm tired.",
+     "疲れて眠い"
+    ],
+    [
+     "I'm sleepy.",
+     "眠たい、うとうとする"
+    ],
+    [
+     "I can barely keep my eyes open.",
+     "眠くて目を開けていられない"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm so tired. I'm going to bed.",
+     "すごく眠い。もう寝るね。"
+    ],
+    [
+     "The lecture was so boring I could barely keep my eyes open.",
+     "講義が退屈すぎて、眠くて目を開けていられなかった。"
+    ]
+   ],
+   "ng": "sleepy は子どもっぽく聞こえることがあり、大人どうしでは tired のほうが自然な場面が多いです。",
+   "t": "「眠い」は英語で？sleepyとtiredの違い"
+  },
+  {
+   "id": "discount",
+   "k": 2,
+   "q": "「もう少し安くなりませんか？」は英語で？",
+   "a": "Could you give me a discount?",
+   "lead": "市場や個人店で値段の交渉をするとき、ていねいに聞けば感じよく伝わります。",
+   "opts": [
+    [
+     "Could you give me a discount?",
+     "安くしてもらえますか"
+    ],
+    [
+     "Is that your best price?",
+     "それがいちばん安い値段ですか"
+    ],
+    [
+     "Can you do any better?",
+     "もう少しなんとかなりませんか"
+    ]
+   ],
+   "ex": [
+    [
+     "I'd like to buy two. Could you give me a discount?",
+     "2つ買いたいのですが、安くしてもらえますか？"
+    ],
+    [
+     "Is that your best price?",
+     "それ以上は下がりませんか？"
+    ]
+   ],
+   "ng": "Make it cheaper. のような命令の形は、失礼に聞こえるので避けましょう。",
+   "t": "「安くなりませんか」は英語で？値段交渉のフレーズ"
+  },
+  {
+   "id": "thats-enough",
+   "k": 2,
+   "q": "「いいかげんにして」は英語で？",
+   "a": "That's enough.",
+   "lead": "子どものいたずらや、しつこい冗談をやめてほしいとき。強さの違う言い方を知っておくと便利です。",
+   "opts": [
+    [
+     "That's enough.",
+     "もういいかげんにして"
+    ],
+    [
+     "Knock it off.",
+     "やめてよ（くだけた言い方）"
+    ],
+    [
+     "Cut it out.",
+     "それやめて"
+    ]
+   ],
+   "ex": [
+    [
+     "OK, that's enough. Go to bed now.",
+     "はい、もういいかげんにして。もう寝なさい。"
+    ],
+    [
+     "Knock it off, it's not funny.",
+     "やめてよ、おもしろくないから。"
+    ]
+   ],
+   "ng": "どれもはっきり相手を止める言い方なので、目上の人や仕事の場面では使わないほうが安全です。",
+   "t": "「いいかげんにして」は英語で？That's enoughの使い方"
+  },
+  {
+   "id": "guess-what",
+   "k": 3,
+   "q": "「ねえ、聞いて！」は英語で？",
+   "a": "Guess what!",
+   "lead": "話したいことがあって、相手の注意を引きたいときに、ネイティブがよく使う決まり文句があります。",
+   "opts": [
+    [
+     "Guess what!",
+     "ねえ聞いて！（当ててみて）"
+    ],
+    [
+     "You won't believe this.",
+     "信じられないと思うけど"
+    ],
+    [
+     "I have news!",
+     "ニュースがあるの！"
+    ]
+   ],
+   "ex": [
+    [
+     "Guess what! I passed my driving test!",
+     "ねえ聞いて！運転免許の試験に受かったよ！"
+    ],
+    [
+     "You won't believe this, but I saw a famous actor today.",
+     "信じられないと思うけど、今日有名な俳優を見たんだ。"
+    ]
+   ],
+   "ng": "Guess what! と言われたら What?（何？）と返すのがお決まりです。本当に当てようとしなくて大丈夫です。",
+   "t": "「ねえ聞いて！」は英語で？Guess what!の使い方"
+  },
+  {
+   "id": "for-now",
+   "k": 3,
+   "q": "「とりあえずビール」の「とりあえず」は英語で？",
+   "a": "for now",
+   "lead": "「とりあえず」は日本語でとてもよく使いますが、英語では「今のところは」という言い方で表すことが多いです。",
+   "opts": [
+    [
+     "for now",
+     "とりあえず、今のところは"
+    ],
+    [
+     "to start with",
+     "まず最初に"
+    ],
+    [
+     "for the time being",
+     "当分のあいだ"
+    ]
+   ],
+   "ex": [
+    [
+     "I'll have a beer to start with.",
+     "とりあえずビールで。"
+    ],
+    [
+     "Let's go with this plan for now.",
+     "とりあえずこの案でいこう。"
+    ]
+   ],
+   "ng": "「とりあえず」を first だけで言うと、順番を言っているように聞こえることがあります。",
+   "t": "「とりあえず」は英語で？for nowとto start with"
+  },
+  {
+   "id": "sorry-to-keep-you-waiting",
+   "k": 3,
+   "q": "「お待たせしました」は英語で？",
+   "a": "Sorry to keep you waiting.",
+   "lead": "相手を待たせたときのひとことは、待たせた長さや場面によって言い方を変えられます。",
+   "opts": [
+    [
+     "Sorry to keep you waiting.",
+     "お待たせしてすみません"
+    ],
+    [
+     "Thanks for waiting.",
+     "待っててくれてありがとう"
+    ],
+    [
+     "Sorry I'm late.",
+     "遅れてごめん"
+    ]
+   ],
+   "ex": [
+    [
+     "Sorry to keep you waiting. Let's get started.",
+     "お待たせしました。始めましょう。"
+    ],
+    [
+     "Thanks for waiting! Here's your coffee.",
+     "お待たせしました！コーヒーです。"
+    ]
+   ],
+   "ng": "お店で店員さんが言う「お待たせしました」は、Thanks for waiting. のほうが明るく聞こえます。",
+   "t": "「お待たせしました」は英語で？Sorry to keep you waiting"
+  },
+  {
+   "id": "check-please",
+   "k": 3,
+   "q": "「お会計お願いします」は英語で？",
+   "a": "Can I get the check?",
+   "lead": "レストランで会計を頼むとき、アメリカとイギリスで使う言葉が少し違います。",
+   "opts": [
+    [
+     "Can I get the check?",
+     "お会計お願いします（アメリカ）"
+    ],
+    [
+     "Could we have the bill, please?",
+     "お会計お願いします（イギリス）"
+    ],
+    [
+     "Can we pay separately?",
+     "別々に払えますか"
+    ]
+   ],
+   "ex": [
+    [
+     "Excuse me, can I get the check, please?",
+     "すみません、お会計をお願いします。"
+    ],
+    [
+     "Could we pay separately?",
+     "別々に払ってもいいですか？"
+    ]
+   ],
+   "ng": "アメリカで bill と言うとお札（紙幣）のことにもなるので、レストランでは check がふつうです。",
+   "t": "「お会計お願いします」は英語で？checkとbillの違い"
+  },
+  {
+   "id": "what-do-you-mean",
+   "k": 3,
+   "q": "「どういう意味？」は英語で？",
+   "a": "What do you mean?",
+   "lead": "相手の言ったことがよくわからないとき、What? だけだと強く聞こえることがあります。",
+   "opts": [
+    [
+     "What do you mean?",
+     "どういう意味？"
+    ],
+    [
+     "Sorry, I didn't catch that.",
+     "ごめん、聞き取れなかった"
+    ],
+    [
+     "Could you say that again?",
+     "もう一度言ってもらえますか"
+    ]
+   ],
+   "ex": [
+    [
+     "It's complicated. — What do you mean?",
+     "ややこしいんだよね。—どういうこと？"
+    ],
+    [
+     "Sorry, I didn't catch that. Could you say that again?",
+     "ごめんなさい、聞き取れませんでした。もう一度お願いできますか？"
+    ]
+   ],
+   "ng": "What? と短く言うと「は？」とけんか腰に聞こえることがあるので、聞き返すときは Sorry? や Pardon? も使えます。",
+   "t": "「どういう意味？」は英語で？聞き返し方のフレーズ"
+  },
+  {
+   "id": "keep-the-change",
+   "k": 3,
+   "q": "「お釣りはいいです」は英語で？",
+   "a": "Keep the change.",
+   "lead": "タクシーなどで、お釣りをチップとして渡したいときに使う決まった言い方です。",
+   "opts": [
+    [
+     "Keep the change.",
+     "お釣りはとっておいてください"
+    ],
+    [
+     "This is for you.",
+     "これはあなたに（チップを渡すとき）"
+    ],
+    [
+     "Can I get a receipt?",
+     "領収書をもらえますか"
+    ]
+   ],
+   "ex": [
+    [
+     "Here's twenty. Keep the change.",
+     "20ドルです。お釣りはいりません。"
+    ],
+    [
+     "Can I get a receipt, please?",
+     "領収書をお願いします。"
+    ]
+   ],
+   "ng": "チップの習慣がある国では、お釣りを渡すことがお礼の気持ちになります。",
+   "t": "「お釣りはいいです」は英語で？Keep the changeの使い方"
   }
  ]
 }
