@@ -2,39 +2,6 @@
  "note": "未公開の記事。tools/publish_next.py で先頭から1本ずつ data.json へ移す",
  "items": [
   {
-   "id": "have-a-seat",
-   "k": 1,
-   "q": "「座ってください」は Sit down, please. でいい？",
-   "a": "Have a seat.",
-   "lead": "お客さんに Sit down, please. と言うと、please を付けても「座りなさい」という指示に聞こえることがあります。",
-   "opts": [
-    [
-     "Have a seat.",
-     "やわらかく座るようにすすめる"
-    ],
-    [
-     "Please take a seat.",
-     "受付や面接などていねいな場面で"
-    ],
-    [
-     "Feel free to sit anywhere.",
-     "好きな席にどうぞ"
-    ]
-   ],
-   "ex": [
-    [
-     "Come in, have a seat.",
-     "どうぞ入って、座ってください。"
-    ],
-    [
-     "Please take a seat. The doctor will be with you shortly.",
-     "おかけになってお待ちください。まもなく先生が参ります。"
-    ]
-   ],
-   "ng": "Sit down. は先生が生徒に、親が子どもに言うような指示の言い方です。",
-   "t": "「座ってください」はSit down, please？失礼にならない言い方"
-  },
-  {
    "id": "ganbatte",
    "k": 2,
    "q": "「頑張って！」は英語で何て言う？",

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://naze-sekaishi.pages.dev/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://naze-sekaishi.pages.dev/nenpyo/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://naze-sekaishi.pages.dev/c/ancient/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://naze-sekaishi.pages.dev/c/medieval/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://naze-sekaishi.pages.dev/c/early-modern/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://naze-sekaishi.pages.dev/c/modern-europe/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://naze-sekaishi.pages.dev/c/asia/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://naze-sekaishi.pages.dev/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://naze-sekaishi.pages.dev/nenpyo/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://naze-sekaishi.pages.dev/c/ancient/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://naze-sekaishi.pages.dev/c/medieval/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://naze-sekaishi.pages.dev/c/early-modern/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://naze-sekaishi.pages.dev/c/modern-europe/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://naze-sekaishi.pages.dev/c/asia/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://naze-sekaishi.pages.dev/q/france-revolution/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://naze-sekaishi.pages.dev/q/louis16-execution/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://naze-sekaishi.pages.dev/q/napoleon-emperor/</loc><lastmod>2026-12-12</lastmod></url>
@@ -21,5 +21,6 @@
   <url><loc>https://naze-sekaishi.pages.dev/q/charlemagne-crown/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://naze-sekaishi.pages.dev/q/reformation/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://naze-sekaishi.pages.dev/q/industrial-revolution/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://naze-sekaishi.pages.dev/quiz/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://naze-sekaishi.pages.dev/q/qin-unification/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://naze-sekaishi.pages.dev/quiz/</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>
