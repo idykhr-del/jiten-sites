@@ -10620,6 +10620,666 @@
    ],
    "ng": "晴れた青空（blue）から急に雷が落ちる、というイメージから来た言い方です。",
    "t": "「突然」は英語で？out of the blueの使い方"
+  },
+  {
+   "id": "emoi",
+   "k": 2,
+   "q": "「エモい」は英語で？",
+   "a": "It gives me all the feels.",
+   "lead": "なつかしさや切なさなど、言葉にしにくい気持ちがこみ上げてくるときの言い方です。",
+   "opts": [
+    [
+     "It gives me all the feels.",
+     "エモい、気持ちがこみ上げる"
+    ],
+    [
+     "It hits me right in the feels.",
+     "心にぐっとくる"
+    ],
+    [
+     "It's so moving.",
+     "すごく心を動かされる"
+    ]
+   ],
+   "ex": [
+    [
+     "This old song gives me all the feels.",
+     "この昔の曲、エモいなあ。"
+    ],
+    [
+     "The ending of the movie was so moving.",
+     "映画のラスト、すごくぐっときた。"
+    ]
+   ],
+   "ng": "feels は feelings をくだけて縮めた言い方で、SNSなどでよく使われます。",
+   "t": "「エモい」は英語で？all the feelsの使い方"
+  },
+  {
+   "id": "numa",
+   "k": 2,
+   "q": "「沼にハマった」は英語で？",
+   "a": "I fell down a rabbit hole.",
+   "lead": "趣味や動画などに夢中になって、抜け出せなくなったときの言い方です。",
+   "opts": [
+    [
+     "I fell down a rabbit hole.",
+     "沼にハマった"
+    ],
+    [
+     "I'm obsessed with ~.",
+     "〜にどハマりしてる"
+    ],
+    [
+     "I can't stop ~ing.",
+     "〜するのがやめられない"
+    ]
+   ],
+   "ex": [
+    [
+     "I started watching one video and fell down a rabbit hole.",
+     "動画を1本見始めたら、沼にハマっちゃった。"
+    ],
+    [
+     "I'm obsessed with this anime right now.",
+     "いま、このアニメにどハマりしてる。"
+    ]
+   ],
+   "ng": "『不思議の国のアリス』で、アリスがウサギの穴に落ちて不思議な世界に入りこむ話から来た言い方です。",
+   "t": "「沼にハマった」は英語で？rabbit holeの使い方"
+  },
+  {
+   "id": "wanchan",
+   "k": 2,
+   "q": "「ワンチャンある」は英語で？",
+   "a": "There's a chance.",
+   "lead": "うまくいく見こみが少しはある、と言うときの言い方です。",
+   "opts": [
+    [
+     "There's a chance.",
+     "ワンチャンある"
+    ],
+    [
+     "You never know.",
+     "どうなるかわからないよ"
+    ],
+    [
+     "It's worth a shot.",
+     "やってみる価値はある"
+    ]
+   ],
+   "ex": [
+    [
+     "We might still make the last train. There's a chance.",
+     "まだ終電に間に合うかも。ワンチャンある。"
+    ],
+    [
+     "Just ask. You never know!",
+     "聞くだけ聞いてみなよ。わからないよ！"
+    ]
+   ],
+   "ng": "There's a slim chance. と言うと、「ほんのわずかな見こみ」というニュアンスになります。",
+   "t": "「ワンチャンある」は英語で？There's a chance"
+  },
+  {
+   "id": "dotacan",
+   "k": 2,
+   "q": "「ドタキャンする」は英語で？",
+   "a": "cancel at the last minute",
+   "lead": "約束の直前になって取りやめることを表す言い方です。",
+   "opts": [
+    [
+     "cancel at the last minute",
+     "ドタキャンする"
+    ],
+    [
+     "bail on ~",
+     "〜をドタキャンする（くだけた言い方）"
+    ],
+    [
+     "stand ~ up",
+     "〜との約束をすっぽかす"
+    ]
+   ],
+   "ex": [
+    [
+     "Sorry to cancel at the last minute.",
+     "ドタキャンしてごめんね。"
+    ],
+    [
+     "My friend bailed on me again.",
+     "友だちにまたドタキャンされた。"
+    ]
+   ],
+   "ng": "stand someone up は、連絡もせずに約束の場所に行かないことで、ドタキャンより悪い印象になります。",
+   "t": "「ドタキャン」は英語で？cancel at the last minute"
+  },
+  {
+   "id": "jigou-jitoku",
+   "k": 2,
+   "q": "「自業自得だよ」は英語で？",
+   "a": "You had it coming.",
+   "lead": "自分の行いの悪い結果が、自分に返ってきたときの言い方です。",
+   "opts": [
+    [
+     "You had it coming.",
+     "自業自得だよ"
+    ],
+    [
+     "That's karma.",
+     "因果応報だね"
+    ],
+    [
+     "You asked for it.",
+     "自分で招いたことだよ"
+    ]
+   ],
+   "ex": [
+    [
+     "You stayed up all night before the exam? You had it coming.",
+     "試験の前に徹夜したの？自業自得だよ。"
+    ],
+    [
+     "My coworker cut in line and then missed the bus. That's karma.",
+     "同僚が列に割りこんだのに、バスに乗り遅れた。因果応報だね。"
+    ]
+   ],
+   "ng": "相手を責める強い言い方なので、親しい人に冗談まじりで使うのが無難です。",
+   "t": "「自業自得」は英語で？You had it comingの使い方"
+  },
+  {
+   "id": "taipa",
+   "k": 2,
+   "q": "「タイパがいい」は英語で？",
+   "a": "It saves a lot of time.",
+   "lead": "かけた時間のわりに得られるものが多い、という意味の言い方です。",
+   "opts": [
+    [
+     "It saves a lot of time.",
+     "タイパがいい、時間の節約になる"
+    ],
+    [
+     "It's time-efficient.",
+     "時間効率がいい"
+    ],
+    [
+     "It's not worth the time.",
+     "時間をかける価値がない"
+    ]
+   ],
+   "ex": [
+    [
+     "Ordering groceries online saves a lot of time.",
+     "ネットスーパーで頼むのはタイパがいい。"
+    ],
+    [
+     "Waiting in that line is not worth the time.",
+     "あの列に並ぶのは時間の無駄だよ。"
+    ]
+   ],
+   "ng": "「タイパ」は「タイムパフォーマンス」を縮めた日本の言葉で、time performance と言っても英語ではあまり通じません。",
+   "t": "「タイパがいい」は英語で？saves timeの使い方"
+  },
+  {
+   "id": "inkya",
+   "k": 2,
+   "q": "「陰キャ」「内向的」は英語で？",
+   "a": "introvert",
+   "lead": "人と一緒にいるより、一人で静かに過ごすほうが落ち着くタイプの人を表す言い方です。",
+   "opts": [
+    [
+     "introvert",
+     "内向的な人"
+    ],
+    [
+     "extrovert",
+     "外向的な人"
+    ],
+    [
+     "I'm more of an introvert.",
+     "どちらかというと内向的なんだ"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm more of an introvert, so I need some time alone.",
+     "どちらかというと内向的だから、一人の時間が必要なんだ。"
+    ],
+    [
+     "My sister is a total extrovert.",
+     "姉は完全に外向的なタイプ。"
+    ]
+   ],
+   "ng": "introvert は悪い意味ではなく、自分のタイプを説明するときにふつうに使われます。",
+   "t": "「陰キャ」「内向的」は英語で？introvertの使い方"
+  },
+  {
+   "id": "tsundoku",
+   "k": 2,
+   "q": "「積読」は英語で？",
+   "a": "I have a pile of unread books.",
+   "lead": "買ったのに読まないまま、本がたまっていくことを表す言い方です。",
+   "opts": [
+    [
+     "I have a pile of unread books.",
+     "積読がたまってる"
+    ],
+    [
+     "tsundoku",
+     "積読（英語でも知られる日本語）"
+    ],
+    [
+     "I keep buying books I never read.",
+     "読まない本ばかり買ってしまう"
+    ]
+   ],
+   "ex": [
+    [
+     "I have a pile of unread books on my desk.",
+     "机の上に積読がたまってる。"
+    ],
+    [
+     "I keep buying books I never read.",
+     "読まない本ばかり買っちゃうんだよね。"
+    ]
+   ],
+   "ng": "tsundoku という日本語は、英語の記事などでも紹介され、知っている人も増えています。",
+   "t": "「積読」は英語で？a pile of unread books"
+  },
+  {
+   "id": "meshitero",
+   "k": 2,
+   "q": "「飯テロ」は英語で？",
+   "a": "food porn",
+   "lead": "夜中などに、見るとおなかがすいてしまうおいしそうな料理の写真や動画を表す言い方です。",
+   "opts": [
+    [
+     "food porn",
+     "飯テロ、おいしそうすぎる料理の写真"
+    ],
+    [
+     "That looks so good.",
+     "おいしそう"
+    ],
+    [
+     "It's making me hungry.",
+     "おなかがすいてくる"
+    ]
+   ],
+   "ex": [
+    [
+     "Stop posting food porn at midnight!",
+     "夜中に飯テロしないで！"
+    ],
+    [
+     "This video is making me hungry.",
+     "この動画、見てたらおなかがすいてきた。"
+    ]
+   ],
+   "ng": "food porn はくだけた言い方なので、ていねいな場面では mouthwatering photos（よだれが出そうな写真）などと言いかえます。",
+   "t": "「飯テロ」は英語で？food pornの使い方"
+  },
+  {
+   "id": "sabusuku",
+   "k": 2,
+   "q": "「サブスク」は英語で？",
+   "a": "subscription",
+   "lead": "毎月などの決まった料金で、動画や音楽などを使い放題にできるサービスのことです。",
+   "opts": [
+    [
+     "subscription",
+     "サブスク、定額のサービス"
+    ],
+    [
+     "subscribe to ~",
+     "〜に登録する、〜を定額で契約する"
+    ],
+    [
+     "cancel my subscription",
+     "サブスクを解約する"
+    ]
+   ],
+   "ex": [
+    [
+     "I have too many subscriptions.",
+     "サブスクに入りすぎてる。"
+    ],
+    [
+     "I'm going to cancel my subscription.",
+     "サブスクを解約しようと思う。"
+    ]
+   ],
+   "ng": "subscribe は、YouTube のチャンネル登録をするときにも使われます。",
+   "t": "「サブスク」は英語で？subscriptionの使い方"
+  },
+  {
+   "id": "kyapa",
+   "k": 2,
+   "q": "「キャパオーバー」は英語で？",
+   "a": "I don't have the bandwidth.",
+   "lead": "やることが多すぎて、もう新しいことを引き受ける余裕がないときの言い方です。",
+   "opts": [
+    [
+     "I don't have the bandwidth.",
+     "キャパオーバーで余裕がない"
+    ],
+    [
+     "I'm swamped.",
+     "忙しくて手いっぱい"
+    ],
+    [
+     "I have too much on my plate.",
+     "やることを抱えすぎている"
+    ]
+   ],
+   "ex": [
+    [
+     "I'd love to help, but I don't have the bandwidth right now.",
+     "手伝いたいけど、いまはキャパオーバーなんだ。"
+    ],
+    [
+     "I have too much on my plate this week.",
+     "今週はやることを抱えすぎてる。"
+    ]
+   ],
+   "ng": "bandwidth はもともと通信の「帯域」のことで、仕事の場面でよく使われるようになりました。",
+   "t": "「キャパオーバー」は英語で？bandwidthの使い方"
+  },
+  {
+   "id": "tsunda",
+   "k": 2,
+   "q": "「詰んだ」は英語で？",
+   "a": "I'm screwed.",
+   "lead": "もうどうにもならない、打つ手がない、と思ったときのくだけた言い方です。",
+   "opts": [
+    [
+     "I'm screwed.",
+     "詰んだ"
+    ],
+    [
+     "I'm done for.",
+     "もうおしまいだ"
+    ],
+    [
+     "There's nothing I can do.",
+     "どうしようもない"
+    ]
+   ],
+   "ex": [
+    [
+     "I forgot my presentation file. I'm screwed.",
+     "発表のファイルを忘れた。詰んだ。"
+    ],
+    [
+     "The last bus is gone. There's nothing I can do.",
+     "最終バスが行っちゃった。どうしようもない。"
+    ]
+   ],
+   "ng": "I'm screwed. はかなりくだけた言い方なので、目上の人の前では I'm in trouble.（困ったことになった）が無難です。",
+   "t": "「詰んだ」は英語で？I'm screwedの使い方"
+  },
+  {
+   "id": "kami",
+   "k": 2,
+   "q": "「神すぎる」は英語で？",
+   "a": "You're a legend!",
+   "lead": "すごいことをしてくれた人や、すばらしいものをほめるときのくだけた言い方です。",
+   "opts": [
+    [
+     "You're a legend!",
+     "神すぎる！"
+    ],
+    [
+     "the GOAT",
+     "史上最高の人（greatest of all time）"
+    ],
+    [
+     "You're a lifesaver!",
+     "本当に助かった！"
+    ]
+   ],
+   "ex": [
+    [
+     "You brought snacks for everyone? You're a legend!",
+     "みんなにお菓子持ってきてくれたの？神すぎる！"
+    ],
+    [
+     "Many fans call that player the GOAT.",
+     "その選手を史上最高と呼ぶファンは多い。"
+    ]
+   ],
+   "ng": "GOAT は greatest of all time の頭文字で、「ゴート」と読みます。ヤギ（goat）と同じつづりです。",
+   "t": "「神すぎる」は英語で？You're a legend"
+  },
+  {
+   "id": "byoude",
+   "k": 2,
+   "q": "「秒で終わる」は英語で？",
+   "a": "It'll take two seconds.",
+   "lead": "すぐに終わる、あっという間にできる、と言うときの言い方です。",
+   "opts": [
+    [
+     "It'll take two seconds.",
+     "秒で終わるよ"
+    ],
+    [
+     "in no time",
+     "あっという間に"
+    ],
+    [
+     "It won't take long.",
+     "時間はかからないよ"
+    ]
+   ],
+   "ex": [
+    [
+     "Can you wait? It'll take two seconds.",
+     "待っててくれる？秒で終わるから。"
+    ],
+    [
+     "The kids finished the pizza in no time.",
+     "子どもたちはピザをあっという間に食べ終えた。"
+    ]
+   ],
+   "ng": "two seconds は本当に2秒という意味ではなく、「ほんの少し」というたとえです。",
+   "t": "「秒で終わる」は英語で？in no timeの使い方"
+  },
+  {
+   "id": "nemawashi",
+   "k": 2,
+   "q": "「根回しする」は英語で？",
+   "a": "lay the groundwork",
+   "lead": "会議や提案の前に、関係する人たちに話を通して準備しておくことを表す言い方です。",
+   "opts": [
+    [
+     "lay the groundwork",
+     "根回しする、下準備をする"
+    ],
+    [
+     "get everyone on board",
+     "みんなの賛成を得ておく"
+    ],
+    [
+     "talk to ~ beforehand",
+     "前もって〜に話しておく"
+    ]
+   ],
+   "ex": [
+    [
+     "Let's lay the groundwork before the meeting.",
+     "会議の前に根回ししておこう。"
+    ],
+    [
+     "I talked to the manager beforehand to get everyone on board.",
+     "みんなの賛成を得るため、前もって部長に話しておいた。"
+    ]
+   ],
+   "ng": "nemawashi という日本語は、日本の企業文化を紹介する英語の記事でも使われることがあります。",
+   "t": "「根回し」は英語で？lay the groundwork"
+  },
+  {
+   "id": "kuuki-yomu",
+   "k": 2,
+   "q": "「空気を読む」は英語で？",
+   "a": "read the room",
+   "lead": "その場の雰囲気や、周りの人の気持ちを察して行動することを表す言い方です。",
+   "opts": [
+    [
+     "read the room",
+     "空気を読む"
+    ],
+    [
+     "Read the room!",
+     "空気読んで！"
+    ],
+    [
+     "pick up on ~",
+     "〜を察する"
+    ]
+   ],
+   "ex": [
+    [
+     "Everyone was tired, so I read the room and kept it short.",
+     "みんな疲れてたから、空気を読んで手短にした。"
+    ],
+    [
+     "Telling jokes right now? Read the room!",
+     "いま冗談言う？空気読んで！"
+    ]
+   ],
+   "ng": "room は部屋だけでなく、「その場にいる人たち」の意味で使われています。",
+   "t": "「空気を読む」は英語で？read the roomの使い方"
+  },
+  {
+   "id": "omotenashi",
+   "k": 2,
+   "q": "「おもてなし」は英語で？",
+   "a": "hospitality",
+   "lead": "お客さんを心をこめて迎え、細かいところまで気を配ることを表す言い方です。",
+   "opts": [
+    [
+     "hospitality",
+     "おもてなし、手厚いもてなし"
+    ],
+    [
+     "Thank you for your hospitality.",
+     "おもてなしをありがとうございました"
+    ],
+    [
+     "make ~ feel at home",
+     "〜にくつろいでもらう"
+    ]
+   ],
+   "ex": [
+    [
+     "Thank you for your warm hospitality.",
+     "温かいおもてなしをありがとうございました。"
+    ],
+    [
+     "The staff made us feel at home.",
+     "スタッフのおかげで、くつろいで過ごせた。"
+    ]
+   ],
+   "ng": "人の家に招かれたあと、Thank you for having me.（招いてくれてありがとう）と言うのも自然です。",
+   "t": "「おもてなし」は英語で？hospitalityの使い方"
+  },
+  {
+   "id": "hokkori",
+   "k": 2,
+   "q": "「ほっこりする」は英語で？",
+   "a": "heartwarming",
+   "lead": "心が温まり、やさしい気持ちになる話や場面を表す言い方です。",
+   "opts": [
+    [
+     "heartwarming",
+     "ほっこりする、心温まる"
+    ],
+    [
+     "That's so sweet.",
+     "なんてやさしいの"
+    ],
+    [
+     "It made my day.",
+     "おかげでいい一日になった"
+    ]
+   ],
+   "ex": [
+    [
+     "What a heartwarming story.",
+     "なんてほっこりする話なんだろう。"
+    ],
+    [
+     "A stranger helped me carry my bags. It made my day.",
+     "知らない人が荷物を運ぶのを手伝ってくれた。おかげでいい一日になった。"
+    ]
+   ],
+   "ng": "It made my day. は、ちょっとうれしいことがあったときに幅広く使える言い方です。",
+   "t": "「ほっこりする」は英語で？heartwarmingの使い方"
+  },
+  {
+   "id": "solo",
+   "k": 2,
+   "q": "「ひとりで（おひとりさま）」は英語で？",
+   "a": "by myself",
+   "lead": "ひとりでどこかへ行ったり、何かをしたりすることを表す言い方です。",
+   "opts": [
+    [
+     "by myself",
+     "ひとりで"
+    ],
+    [
+     "go solo",
+     "ひとりで行く、ひとりでやる"
+    ],
+    [
+     "a solo trip",
+     "ひとり旅"
+    ]
+   ],
+   "ex": [
+    [
+     "I went to see a movie by myself.",
+     "ひとりで映画を見に行った。"
+    ],
+    [
+     "I'm planning a solo trip to Kyoto.",
+     "京都へのひとり旅を計画してる。"
+    ]
+   ],
+   "ng": "alone は「さびしくひとりで」という印象になることもあるので、前向きに言いたいときは by myself や solo が合います。",
+   "t": "「ひとりで」は英語で？by myselfとsoloの使い方"
+  },
+  {
+   "id": "kidoku-suru",
+   "k": 2,
+   "q": "「既読スルーされた」は英語で？",
+   "a": "They left me on read.",
+   "lead": "メッセージを読んだのに、返事が来ないときの言い方です。",
+   "opts": [
+    [
+     "They left me on read.",
+     "既読スルーされた"
+    ],
+    [
+     "ghost someone",
+     "急に連絡を絶つ"
+    ],
+    [
+     "They never texted back.",
+     "返事が来なかった"
+    ]
+   ],
+   "ex": [
+    [
+     "I sent a message an hour ago, and they left me on read.",
+     "1時間前にメッセージ送ったのに、既読スルーされた。"
+    ],
+    [
+     "My friend never texted back.",
+     "友だちから返事が来なかった。"
+    ]
+   ],
+   "ng": "ghost は、それまでやりとりしていた相手が、何も言わずに急に連絡を絶つことを表します。",
+   "t": "「既読スルー」は英語で？left on readの使い方"
   }
  ]
 }
