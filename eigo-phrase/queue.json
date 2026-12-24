@@ -8673,6 +8673,666 @@
    ],
    "ng": "月を飛びこえるほどうれしい、という意味で、イギリスでよく使われる言い方です。",
    "t": "「大喜び」は英語で？over the moonの使い方"
+  },
+  {
+   "id": "supermarket",
+   "k": 1,
+   "q": "「スーパーに行く」は go to super でいい？",
+   "a": "go to the supermarket",
+   "lead": "「スーパー」は supermarket を縮めた日本語です。英語の super だけだと「すごい」「とても」という意味になってしまいます。",
+   "opts": [
+    [
+     "supermarket",
+     "スーパー"
+    ],
+    [
+     "grocery store",
+     "食料品店、スーパー（アメリカでよく使う）"
+    ],
+    [
+     "do the grocery shopping",
+     "食料品の買い物をする"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm going to the supermarket. Do you need anything?",
+     "スーパーに行くけど、何かいる？"
+    ],
+    [
+     "I usually do the grocery shopping on Sundays.",
+     "食料品の買い物はたいてい日曜日にする。"
+    ]
+   ],
+   "ng": "アメリカの会話では、grocery store や、ただ the store と言うことも多いです。",
+   "t": "「スーパー」は英語で？supermarketとgrocery store"
+  },
+  {
+   "id": "doctors-orders",
+   "k": 1,
+   "q": "「ドクターストップ」は doctor stop でいい？",
+   "a": "doctor's orders",
+   "lead": "医者に止められることを表す「ドクターストップ」は日本でつくられた言葉で、英語では通じません。",
+   "opts": [
+    [
+     "doctor's orders",
+     "医者の指示"
+    ],
+    [
+     "My doctor told me not to ~.",
+     "医者に〜しないように言われた"
+    ],
+    [
+     "I'm not allowed to ~.",
+     "〜するのを止められている"
+    ]
+   ],
+   "ex": [
+    [
+     "I can't drink tonight. Doctor's orders.",
+     "今夜はお酒が飲めないんだ。ドクターストップでね。"
+    ],
+    [
+     "My doctor told me not to run for a while.",
+     "しばらく走らないように医者に言われてる。"
+    ]
+   ],
+   "ng": "doctor's orders は「医者の言いつけだから」と、少し冗談まじりに断る理由として使うこともあります。",
+   "t": "「ドクターストップ」は英語で？doctor's orders"
+  },
+  {
+   "id": "studio-apartment",
+   "k": 1,
+   "q": "「ワンルーム」は one room でいい？",
+   "a": "studio apartment",
+   "lead": "部屋が一つだけの「ワンルーム」の住まいは、英語では別の言い方をするのがふつうです。",
+   "opts": [
+    [
+     "studio apartment",
+     "ワンルームの部屋（アメリカ）"
+    ],
+    [
+     "studio flat",
+     "ワンルームの部屋（イギリス）"
+    ],
+    [
+     "one-bedroom apartment",
+     "寝室が一つある部屋（1LDKなど）"
+    ]
+   ],
+   "ex": [
+    [
+     "I live in a small studio apartment near the station.",
+     "駅の近くの小さなワンルームに住んでいる。"
+    ],
+    [
+     "We're looking for a one-bedroom apartment.",
+     "寝室が一つある部屋を探している。"
+    ]
+   ],
+   "ng": "英語では部屋の数ではなく、寝室（bedroom）がいくつあるかで部屋の広さを伝えることが多いです。",
+   "t": "「ワンルーム」は英語で？studio apartmentの使い方"
+  },
+  {
+   "id": "last-call",
+   "k": 1,
+   "q": "お店の「ラストオーダー」は英語で？",
+   "a": "last call",
+   "lead": "「ラストオーダー」でも通じることはありますが、英語には決まった言い方があります。",
+   "opts": [
+    [
+     "last call",
+     "ラストオーダー（主にお酒）"
+    ],
+    [
+     "The kitchen closes at ten.",
+     "料理の注文は10時までです"
+    ],
+    [
+     "Can I still order?",
+     "まだ注文できますか？"
+    ]
+   ],
+   "ex": [
+    [
+     "It's last call. Would you like anything else?",
+     "ラストオーダーです。ほかにご注文はありますか？"
+    ],
+    [
+     "Excuse me, can I still order food?",
+     "すみません、まだ料理を注文できますか？"
+    ]
+   ],
+   "ng": "イギリスのパブでは last orders と言い、ベルを鳴らして知らせるお店もあります。",
+   "t": "「ラストオーダー」は英語で？last callの使い方"
+  },
+  {
+   "id": "own-car",
+   "k": 1,
+   "q": "「マイカー」は my car でいい？",
+   "a": "my own car",
+   "lead": "日本語の「マイカー」は「自家用車」という意味の言葉ですが、英語の my car は単に「私の車」です。",
+   "opts": [
+    [
+     "my own car",
+     "自分の車、マイカー"
+    ],
+    [
+     "drive to work",
+     "車で通勤する"
+    ],
+    [
+     "a company car",
+     "社用車"
+    ]
+   ],
+   "ex": [
+    [
+     "I finally bought my own car.",
+     "ついにマイカーを買った。"
+    ],
+    [
+     "Do you drive to work or take the train?",
+     "車で通勤してる？それとも電車？"
+    ]
+   ],
+   "ng": "「マイカー通勤」は drive to work、「マイホーム」は my own house のように言うと自然です。",
+   "t": "「マイカー」は英語で？my own carの使い方"
+  },
+  {
+   "id": "matching-outfits",
+   "k": 1,
+   "q": "「ペアルック」は pair look でいい？",
+   "a": "matching outfits",
+   "lead": "恋人や友だちとおそろいの服を着る「ペアルック」は日本でつくられた言葉で、英語では通じません。",
+   "opts": [
+    [
+     "matching outfits",
+     "ペアルック、おそろいの服"
+    ],
+    [
+     "We're matching!",
+     "おそろいだね！"
+    ],
+    [
+     "twinning",
+     "おそろいにしている（SNSでよく使う）"
+    ]
+   ],
+   "ex": [
+    [
+     "They wore matching outfits to the party.",
+     "二人はペアルックでパーティーに来た。"
+    ],
+    [
+     "Oh, we're matching today!",
+     "あ、今日おそろいだね！"
+    ]
+   ],
+   "ng": "SNSでは、親子や友だちでおそろいにした写真に #twinning というタグがよく付けられます。",
+   "t": "「ペアルック」は英語で？matching outfitsの使い方"
+  },
+  {
+   "id": "username",
+   "k": 1,
+   "q": "ネットの「ハンドルネーム」は handle name でいい？",
+   "a": "username",
+   "lead": "ネットで使う「ハンドルネーム」は、英語では handle だけで言うか、別の言葉を使います。",
+   "opts": [
+    [
+     "username",
+     "ユーザー名、ハンドルネーム"
+    ],
+    [
+     "handle",
+     "（SNSの）ハンドル、アカウント名"
+    ],
+    [
+     "screen name",
+     "画面に表示される名前"
+    ]
+   ],
+   "ex": [
+    [
+     "What's your username?",
+     "ユーザー名は何？"
+    ],
+    [
+     "Follow me! My handle is @your_name.",
+     "フォローしてね！アカウント名は @your_name だよ。"
+    ]
+   ],
+   "ng": "handle はもともと無線の世界で使われた「呼び名、あだ名」という意味から来ています。",
+   "t": "「ハンドルネーム」は英語で？usernameとhandle"
+  },
+  {
+   "id": "nice-day",
+   "k": 2,
+   "q": "「いい天気ですね」は英語で？",
+   "a": "Nice day, isn't it?",
+   "lead": "知らない人や近所の人と、軽く話を始めるときによく使う、天気のあいさつです。",
+   "opts": [
+    [
+     "Nice day, isn't it?",
+     "いい天気ですね"
+    ],
+    [
+     "Beautiful weather today.",
+     "今日はいい天気ですね"
+    ],
+    [
+     "It's a bit chilly today.",
+     "今日はちょっと肌寒いですね"
+    ]
+   ],
+   "ex": [
+    [
+     "Nice day, isn't it? — It sure is!",
+     "いい天気ですね。—本当にそうですね！"
+    ],
+    [
+     "It's a bit chilly today, isn't it?",
+     "今日はちょっと肌寒いですね。"
+    ]
+   ],
+   "ng": "isn't it? をつけると「〜ですよね」と相手に同意を求める感じになり、会話が始まりやすくなります。",
+   "t": "「いい天気ですね」は英語で？天気のあいさつ"
+  },
+  {
+   "id": "lifesaver",
+   "k": 2,
+   "q": "「助かった！」は英語で？",
+   "a": "You're a lifesaver!",
+   "lead": "困っているときに助けてもらって、心からほっとしたときの言い方です。",
+   "opts": [
+    [
+     "You're a lifesaver!",
+     "助かった！あなたは命の恩人だ"
+    ],
+    [
+     "That really helps.",
+     "すごく助かる"
+    ],
+    [
+     "Thanks, I owe you.",
+     "ありがとう、借りができたね"
+    ]
+   ],
+   "ex": [
+    [
+     "You brought an extra charger? You're a lifesaver!",
+     "予備の充電器持ってきたの？助かった！"
+    ],
+    [
+     "Thanks for explaining. That really helps.",
+     "説明してくれてありがとう。すごく助かる。"
+    ]
+   ],
+   "ng": "lifesaver は「命を救う人」ですが、日常のちょっとした助けにも大げさに使える、感謝の気持ちが伝わる言い方です。",
+   "t": "「助かった」は英語で？You're a lifesaverの使い方"
+  },
+  {
+   "id": "i-knew-it",
+   "k": 2,
+   "q": "「やっぱりね！」は英語で？",
+   "a": "I knew it!",
+   "lead": "思っていたとおりのことが起きたとき、「だと思った」と言う気持ちを表す言い方です。",
+   "opts": [
+    [
+     "I knew it!",
+     "やっぱりね！思ったとおり"
+    ],
+    [
+     "Just as I thought.",
+     "思ったとおりだ"
+    ],
+    [
+     "I had a feeling.",
+     "そんな気がしてた"
+    ]
+   ],
+   "ex": [
+    [
+     "They're dating? I knew it!",
+     "あの二人つき合ってるの？やっぱりね！"
+    ],
+    [
+     "It started raining. Just as I thought.",
+     "雨が降ってきた。思ったとおりだ。"
+    ]
+   ],
+   "ng": "「やっぱりこっちにする」のように考え直すときの「やっぱり」は、Actually, I'll take this one. のように言います。",
+   "t": "「やっぱりね」は英語で？I knew it!の使い方"
+  },
+  {
+   "id": "by-the-way",
+   "k": 2,
+   "q": "「ちなみに」は英語で？",
+   "a": "By the way,",
+   "lead": "話のついでに、関係のあることや別の話題を付け加えるときの言い方です。",
+   "opts": [
+    [
+     "By the way,",
+     "ちなみに、ところで"
+    ],
+    [
+     "Just so you know,",
+     "念のため言っておくと"
+    ],
+    [
+     "Speaking of which,",
+     "そういえば、その話で言うと"
+    ]
+   ],
+   "ex": [
+    [
+     "By the way, did you finish the report?",
+     "ちなみに、レポートは終わった？"
+    ],
+    [
+     "Just so you know, the store closes at eight.",
+     "念のため言っておくと、お店は8時に閉まるよ。"
+    ]
+   ],
+   "ng": "チャットでは BTW と略して書くこともよくあります。",
+   "t": "「ちなみに」は英語で？By the wayの使い方"
+  },
+  {
+   "id": "while-youre-at-it",
+   "k": 2,
+   "q": "「ついでに〜して」は英語で？",
+   "a": "While you're at it, could you ~?",
+   "lead": "相手が何かをしているときに、もう一つ頼みごとを付け加える言い方です。",
+   "opts": [
+    [
+     "While you're at it, could you ~?",
+     "ついでに〜してくれる？"
+    ],
+    [
+     "If you're going anyway,",
+     "どうせ行くなら"
+    ],
+    [
+     "On your way back,",
+     "帰りに"
+    ]
+   ],
+   "ex": [
+    [
+     "You're going to the kitchen? While you're at it, could you get me some water?",
+     "キッチン行くの？ついでに水を持ってきてくれる？"
+    ],
+    [
+     "On your way back, can you pick up some milk?",
+     "帰りに牛乳を買ってきてくれる？"
+    ]
+   ],
+   "ng": "at it は「それをしている最中」という意味で、相手の手間が増えすぎない頼み方として使えます。",
+   "t": "「ついでに」は英語で？While you're at itの使い方"
+  },
+  {
+   "id": "zoned-out",
+   "k": 2,
+   "q": "「ごめん、ぼーっとしてた」は英語で？",
+   "a": "Sorry, I zoned out.",
+   "lead": "話を聞いていなかったときに、正直に謝る言い方です。",
+   "opts": [
+    [
+     "Sorry, I zoned out.",
+     "ごめん、ぼーっとしてた"
+    ],
+    [
+     "Sorry, I wasn't listening.",
+     "ごめん、聞いてなかった"
+    ],
+    [
+     "Could you say that again?",
+     "もう一回言ってくれる？"
+    ]
+   ],
+   "ex": [
+    [
+     "Sorry, I zoned out for a second. What did you say?",
+     "ごめん、ちょっとぼーっとしてた。何て言った？"
+    ],
+    [
+     "Sorry, I wasn't listening. Could you say that again?",
+     "ごめん、聞いてなかった。もう一回言ってくれる？"
+    ]
+   ],
+   "ng": "zone out は、意識がどこかへ行ってしまったように、ぼんやりすることを表します。",
+   "t": "「ぼーっとしてた」は英語で？zoned outの使い方"
+  },
+  {
+   "id": "rome-wasnt-built-in-a-day",
+   "k": 3,
+   "q": "「千里の道も一歩から」は英語で？",
+   "a": "Rome wasn't built in a day.",
+   "lead": "大きなことは時間がかかるものだから、あせらずに続けようと励ますときのことわざです。",
+   "opts": [
+    [
+     "Rome wasn't built in a day.",
+     "ローマは一日にして成らず"
+    ],
+    [
+     "One step at a time.",
+     "一歩ずつ"
+    ],
+    [
+     "Practice makes perfect.",
+     "習うより慣れろ、練習が完璧をつくる"
+    ]
+   ],
+   "ex": [
+    [
+     "I still can't speak English well. — Rome wasn't built in a day.",
+     "まだ英語がうまく話せない。—ローマは一日にして成らずだよ。"
+    ],
+    [
+     "Don't rush. Just take it one step at a time.",
+     "あせらないで。一歩ずつやろう。"
+    ]
+   ],
+   "ng": "世界史の好きな人なら、何百年もかけて大帝国になったローマの歴史を思いうかべると覚えやすいでしょう。",
+   "t": "「ローマは一日にして成らず」は英語で？"
+  },
+  {
+   "id": "ball-in-your-court",
+   "k": 3,
+   "q": "「次はあなたの番だよ」（決めるのは君）は英語で？",
+   "a": "The ball is in your court.",
+   "lead": "こちらはやるべきことをしたので、次の判断や行動は相手にかかっている、と伝える言い方です。",
+   "opts": [
+    [
+     "The ball is in your court.",
+     "次はあなたが決める番だ"
+    ],
+    [
+     "It's up to you now.",
+     "あとはあなた次第"
+    ],
+    [
+     "Your move.",
+     "あなたの番だよ"
+    ]
+   ],
+   "ex": [
+    [
+     "I've sent my offer. Now the ball is in their court.",
+     "こちらの提案は送った。あとは向こうが決める番だ。"
+    ],
+    [
+     "I've done my part. It's up to you now.",
+     "私の分はやったよ。あとはあなた次第。"
+    ]
+   ],
+   "ng": "テニスで、ボールが相手のコートにあるときは相手が打つ番であることから生まれた言い方です。",
+   "t": "「あなたの番だよ」は英語で？The ball is in your court"
+  },
+  {
+   "id": "rings-a-bell",
+   "k": 3,
+   "q": "「聞き覚えがある」は英語で？",
+   "a": "That rings a bell.",
+   "lead": "名前や話に、どこかで聞いたことがあるような気がするときの言い方です。",
+   "opts": [
+    [
+     "That rings a bell.",
+     "聞き覚えがある"
+    ],
+    [
+     "That doesn't ring a bell.",
+     "聞き覚えがない"
+    ],
+    [
+     "It sounds familiar.",
+     "なんだか聞いたことがある"
+    ]
+   ],
+   "ex": [
+    [
+     "Have you heard of a café called Moon? — Hmm, that rings a bell.",
+     "ムーンっていうカフェ知ってる？—うーん、聞き覚えがある。"
+    ],
+    [
+     "Sorry, that name doesn't ring a bell.",
+     "ごめん、その名前は聞き覚えがない。"
+    ]
+   ],
+   "ng": "頭の中で鐘が鳴って、何かを思い出しそうになる、というイメージです。",
+   "t": "「聞き覚えがある」は英語で？That rings a bell"
+  },
+  {
+   "id": "two-birds-one-stone",
+   "k": 3,
+   "q": "「一石二鳥」は英語で？",
+   "a": "kill two birds with one stone",
+   "lead": "日本語の「一石二鳥」とほとんど同じ形の言い方が、英語にもあります。",
+   "opts": [
+    [
+     "kill two birds with one stone",
+     "一石二鳥"
+    ],
+    [
+     "a win-win",
+     "どちらにとってもいいこと"
+    ],
+    [
+     "two for one",
+     "一度で二つ"
+    ]
+   ],
+   "ex": [
+    [
+     "Biking to work kills two birds with one stone: I save money and get exercise.",
+     "自転車通勤は一石二鳥だよ。お金も節約できるし運動にもなる。"
+    ],
+    [
+     "It's a win-win for both of us.",
+     "おたがいにとっていいことだね。"
+    ]
+   ],
+   "ng": "日本語の「一石二鳥」は、もともとこの英語のことわざを訳したものだといわれています。",
+   "t": "「一石二鳥」は英語で？kill two birds with one stone"
+  },
+  {
+   "id": "read-between-the-lines",
+   "k": 3,
+   "q": "「行間を読む」は英語で？",
+   "a": "read between the lines",
+   "lead": "はっきり言われていない本当の気持ちや意味をくみ取ることを表す言い方です。",
+   "opts": [
+    [
+     "read between the lines",
+     "行間を読む、言外の意味をくみ取る"
+    ],
+    [
+     "What they really mean is ~.",
+     "本当に言いたいのは〜だ"
+    ],
+    [
+     "take a hint",
+     "それとなく察する"
+    ]
+   ],
+   "ex": [
+    [
+     "If you read between the lines, the client isn't happy with the plan.",
+     "行間を読めば、取引先はこの計画に満足していないね。"
+    ],
+    [
+     "I hinted that I was tired, but they didn't take the hint.",
+     "疲れたってそれとなく言ったのに、察してくれなかった。"
+    ]
+   ],
+   "ng": "日本語の「行間を読む」と同じ発想の言い方で、手紙やメールの話をするときにもよく使われます。",
+   "t": "「行間を読む」は英語で？read between the lines"
+  },
+  {
+   "id": "bite-off-more-than-you-can-chew",
+   "k": 3,
+   "q": "「手を広げすぎる」は英語で？",
+   "a": "bite off more than you can chew",
+   "lead": "自分にこなせる以上の仕事や約束を引き受けてしまうことを表す言い方です。",
+   "opts": [
+    [
+     "bite off more than you can chew",
+     "手を広げすぎる、できる以上のことを引き受ける"
+    ],
+    [
+     "take on too much",
+     "引き受けすぎる"
+    ],
+    [
+     "spread yourself too thin",
+     "あれこれ手を出しすぎて余裕がない"
+    ]
+   ],
+   "ex": [
+    [
+     "I said yes to three projects. I think I bit off more than I can chew.",
+     "3つのプロジェクトを引き受けちゃった。手を広げすぎたかも。"
+    ],
+    [
+     "Don't spread yourself too thin.",
+     "あれこれ手を出しすぎないようにね。"
+    ]
+   ],
+   "ng": "かみ切れないほど大きくかじってしまう、というたとえです。",
+   "t": "「手を広げすぎる」は英語で？bite off more than you can chew"
+  },
+  {
+   "id": "better-than-nothing",
+   "k": 3,
+   "q": "「ないよりはまし」は英語で？",
+   "a": "It's better than nothing.",
+   "lead": "十分ではないけれど、何もないよりはいい、と前向きに受け止めるときの言い方です。",
+   "opts": [
+    [
+     "It's better than nothing.",
+     "ないよりはまし"
+    ],
+    [
+     "Every little bit helps.",
+     "少しでも役に立つ"
+    ],
+    [
+     "It's a start.",
+     "とりあえずの一歩だね"
+    ]
+   ],
+   "ex": [
+    [
+     "I only got two hours of sleep, but it's better than nothing.",
+     "2時間しか寝られなかったけど、ないよりはまし。"
+    ],
+    [
+     "I saved a little money this month. — Hey, it's a start!",
+     "今月は少しだけ貯金できた。—それでも第一歩だよ！"
+    ]
+   ],
+   "ng": "Every little bit helps. は、寄付や節約など、小さな積み重ねを励ますときにもよく使われます。",
+   "t": "「ないよりはまし」は英語で？better than nothing"
   }
  ]
 }
