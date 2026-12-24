@@ -11280,6 +11280,633 @@
    ],
    "ng": "ghost は、それまでやりとりしていた相手が、何も言わずに急に連絡を絶つことを表します。",
    "t": "「既読スルー」は英語で？left on readの使い方"
+  },
+  {
+   "id": "sold-out",
+   "k": 2,
+   "q": "「売り切れです」は英語で？",
+   "a": "It's sold out.",
+   "lead": "品物やチケットがもう残っていないときの言い方です。",
+   "opts": [
+    [
+     "It's sold out.",
+     "売り切れです"
+    ],
+    [
+     "We're out of ~.",
+     "〜を切らしています"
+    ],
+    [
+     "When will you restock?",
+     "いつ入荷しますか"
+    ]
+   ],
+   "ex": [
+    [
+     "Sorry, the concert tickets are sold out.",
+     "すみません、コンサートのチケットは売り切れです。"
+    ],
+    [
+     "We're out of milk today.",
+     "今日は牛乳を切らしています。"
+    ]
+   ],
+   "ng": "お店の人が「在庫がない」と言うときは、It's out of stock. もよく使われます。",
+   "t": "「売り切れ」は英語で？sold outの使い方"
+  },
+  {
+   "id": "on-sale",
+   "k": 2,
+   "q": "「セール中」は英語で？",
+   "a": "It's on sale.",
+   "lead": "値下げされて、ふだんより安く売られているときの言い方です。",
+   "opts": [
+    [
+     "It's on sale.",
+     "セール中です、値下げ中です"
+    ],
+    [
+     "30% off",
+     "3割引き"
+    ],
+    [
+     "Buy one, get one free.",
+     "1つ買うと1つ無料"
+    ]
+   ],
+   "ex": [
+    [
+     "This jacket is on sale for half price.",
+     "このジャケット、セールで半額だよ。"
+    ],
+    [
+     "Everything in this section is 30% off.",
+     "この売り場の商品はすべて3割引きです。"
+    ]
+   ],
+   "ng": "for sale は「売り物です」という意味で、値下げのことではないので注意しましょう。",
+   "t": "「セール中」は英語で？on saleとfor saleのちがい"
+  },
+  {
+   "id": "free-refill",
+   "k": 2,
+   "q": "「おかわり自由ですか」は英語で？",
+   "a": "Are refills free?",
+   "lead": "飲み物などを追加で注いでもらえるか確かめるときの言い方です。",
+   "opts": [
+    [
+     "Are refills free?",
+     "おかわりは無料ですか"
+    ],
+    [
+     "Can I get a refill?",
+     "おかわりをもらえますか"
+    ],
+    [
+     "free refills",
+     "おかわり自由"
+    ]
+   ],
+   "ex": [
+    [
+     "Excuse me, are refills free?",
+     "すみません、おかわりは無料ですか？"
+    ],
+    [
+     "Can I get a refill on my coffee?",
+     "コーヒーのおかわりをもらえますか？"
+    ]
+   ],
+   "ng": "アメリカのレストランでは、コーヒーや炭酸飲料のおかわりが無料のことがよくあります。",
+   "t": "「おかわり自由？」は英語で？refillの使い方"
+  },
+  {
+   "id": "window-seat",
+   "k": 2,
+   "q": "「窓側の席がいいです」は英語で？",
+   "a": "I'd like a window seat.",
+   "lead": "飛行機や電車で、座席の希望を伝えるときの言い方です。",
+   "opts": [
+    [
+     "I'd like a window seat.",
+     "窓側の席がいいです"
+    ],
+    [
+     "an aisle seat",
+     "通路側の席"
+    ],
+    [
+     "Can we sit together?",
+     "一緒に座れますか"
+    ]
+   ],
+   "ex": [
+    [
+     "I'd like a window seat, please.",
+     "窓側の席をお願いします。"
+    ],
+    [
+     "Could I have an aisle seat instead?",
+     "代わりに通路側の席にしてもらえますか？"
+    ]
+   ],
+   "ng": "aisle は「アイル」と読み、s は発音しません。",
+   "t": "「窓側の席」は英語で？window seatとaisle seat"
+  },
+  {
+   "id": "flight-delayed",
+   "k": 2,
+   "q": "「飛行機が遅れています」は英語で？",
+   "a": "My flight is delayed.",
+   "lead": "飛行機や電車が予定より遅れているときの言い方です。",
+   "opts": [
+    [
+     "My flight is delayed.",
+     "飛行機が遅れています"
+    ],
+    [
+     "My flight was canceled.",
+     "飛行機が欠航になりました"
+    ],
+    [
+     "on time",
+     "定刻どおり"
+    ]
+   ],
+   "ex": [
+    [
+     "My flight is delayed by two hours.",
+     "飛行機が2時間遅れてる。"
+    ],
+    [
+     "Is the train running on time?",
+     "電車は定刻どおり動いていますか？"
+    ]
+   ],
+   "ng": "delayed by two hours のように、by のあとに遅れの長さを言います。",
+   "t": "「飛行機が遅れている」は英語で？delayedの使い方"
+  },
+  {
+   "id": "layover",
+   "k": 2,
+   "q": "「乗り継ぎで待ち時間がある」は英語で？",
+   "a": "I have a layover.",
+   "lead": "飛行機を乗り継ぐとき、途中の空港での待ち時間を表す言い方です。",
+   "opts": [
+    [
+     "I have a layover.",
+     "乗り継ぎの待ち時間がある"
+    ],
+    [
+     "connecting flight",
+     "乗り継ぎ便"
+    ],
+    [
+     "a direct flight",
+     "直行便"
+    ]
+   ],
+   "ex": [
+    [
+     "I have a three-hour layover in Seoul.",
+     "ソウルで3時間の乗り継ぎ待ちがあるんだ。"
+    ],
+    [
+     "I'd rather take a direct flight.",
+     "直行便のほうがいいな。"
+    ]
+   ],
+   "ng": "乗り継ぎの間に空港の外に出て観光する人もいて、長い待ち時間を楽しむ旅の仕方もあります。",
+   "t": "「乗り継ぎ待ち」は英語で？layoverの使い方"
+  },
+  {
+   "id": "jet-lag",
+   "k": 2,
+   "q": "「時差ぼけです」は英語で？",
+   "a": "I'm jet-lagged.",
+   "lead": "飛行機で時差の大きい場所へ移動して、体が慣れないときの言い方です。",
+   "opts": [
+    [
+     "I'm jet-lagged.",
+     "時差ぼけです"
+    ],
+    [
+     "jet lag",
+     "時差ぼけ"
+    ],
+    [
+     "get over jet lag",
+     "時差ぼけが治る"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm so jet-lagged. I woke up at 3 a.m.",
+     "ひどい時差ぼけで、夜中の3時に目が覚めた。"
+    ],
+    [
+     "It took me a week to get over jet lag.",
+     "時差ぼけが治るのに1週間かかった。"
+    ]
+   ],
+   "ng": "jet はジェット機のこと、lag は「遅れ」のことです。",
+   "t": "「時差ぼけ」は英語で？jet lagの使い方"
+  },
+  {
+   "id": "lost-and-found",
+   "k": 2,
+   "q": "「落とし物はどこに届いていますか」は英語で？",
+   "a": "Where's the lost and found?",
+   "lead": "なくした物を探しに、遺失物の窓口をたずねるときの言い方です。",
+   "opts": [
+    [
+     "Where's the lost and found?",
+     "遺失物取扱所はどこですか"
+    ],
+    [
+     "I lost my ~.",
+     "〜をなくしました"
+    ],
+    [
+     "I left my ~ on the train.",
+     "電車に〜を置き忘れました"
+    ]
+   ],
+   "ex": [
+    [
+     "Excuse me, where's the lost and found?",
+     "すみません、落とし物の窓口はどこですか？"
+    ],
+    [
+     "I left my umbrella on the train.",
+     "電車に傘を置き忘れてしまいました。"
+    ]
+   ],
+   "ng": "イギリスでは lost property と言うことが多いです。",
+   "t": "「落とし物」は英語で？lost and foundの使い方"
+  },
+  {
+   "id": "sore-throat",
+   "k": 2,
+   "q": "「のどが痛い」は英語で？",
+   "a": "I have a sore throat.",
+   "lead": "風邪などで、のどがひりひり痛むときの言い方です。",
+   "opts": [
+    [
+     "I have a sore throat.",
+     "のどが痛い"
+    ],
+    [
+     "My throat hurts.",
+     "のどが痛む"
+    ],
+    [
+     "I lost my voice.",
+     "声が出なくなった"
+    ]
+   ],
+   "ex": [
+    [
+     "I have a sore throat, so I'll skip karaoke.",
+     "のどが痛いから、カラオケはやめておくね。"
+    ],
+    [
+     "I talked too much and lost my voice.",
+     "しゃべりすぎて声が出なくなった。"
+    ]
+   ],
+   "ng": "sore は「（ひりひり）痛い」という意味で、筋肉痛は I'm sore. や My legs are sore. と言います。",
+   "t": "「のどが痛い」は英語で？sore throatの使い方"
+  },
+  {
+   "id": "runny-nose",
+   "k": 2,
+   "q": "「鼻水が出る」は英語で？",
+   "a": "I have a runny nose.",
+   "lead": "風邪や花粉症で鼻水が止まらないときの言い方です。",
+   "opts": [
+    [
+     "I have a runny nose.",
+     "鼻水が出る"
+    ],
+    [
+     "I have a stuffy nose.",
+     "鼻がつまっている"
+    ],
+    [
+     "hay fever",
+     "花粉症"
+    ]
+   ],
+   "ex": [
+    [
+     "I have a runny nose and can't stop sneezing.",
+     "鼻水が出て、くしゃみが止まらない。"
+    ],
+    [
+     "My hay fever is terrible this year.",
+     "今年は花粉症がひどい。"
+    ]
+   ],
+   "ng": "runny は「流れ出る」という意味です。鼻がつまっているときは stuffy を使います。",
+   "t": "「鼻水が出る」は英語で？runny noseの使い方"
+  },
+  {
+   "id": "have-a-fever",
+   "k": 2,
+   "q": "「熱があります」は英語で？",
+   "a": "I have a fever.",
+   "lead": "体温が高く、具合が悪いときの言い方です。",
+   "opts": [
+    [
+     "I have a fever.",
+     "熱があります"
+    ],
+    [
+     "I have a slight fever.",
+     "微熱があります"
+    ],
+    [
+     "take my temperature",
+     "熱をはかる"
+    ]
+   ],
+   "ex": [
+    [
+     "I have a fever, so I'm staying home today.",
+     "熱があるから、今日は家にいるね。"
+    ],
+    [
+     "Let me take your temperature.",
+     "熱をはかってみよう。"
+    ]
+   ],
+   "ng": "アメリカでは体温を華氏で言うことが多く、平熱はおよそ 98.6°F（37°C）です。",
+   "t": "「熱がある」は英語で？I have a feverの使い方"
+  },
+  {
+   "id": "hiccups",
+   "k": 2,
+   "q": "「しゃっくりが止まらない」は英語で？",
+   "a": "I can't stop hiccuping.",
+   "lead": "しゃっくりが出て止まらないときの言い方です。",
+   "opts": [
+    [
+     "I have the hiccups.",
+     "しゃっくりが出る"
+    ],
+    [
+     "I can't stop hiccuping.",
+     "しゃっくりが止まらない"
+    ],
+    [
+     "hold your breath",
+     "息を止める"
+    ]
+   ],
+   "ex": [
+    [
+     "I've had the hiccups for ten minutes.",
+     "10分もしゃっくりが止まらないんだ。"
+    ],
+    [
+     "Try holding your breath.",
+     "息を止めてみたら？"
+    ]
+   ],
+   "ng": "hiccup は「ヒカップ」と読み、しゃっくりの音から生まれた言葉です。",
+   "t": "「しゃっくり」は英語で？hiccupsの使い方"
+  },
+  {
+   "id": "work-overtime",
+   "k": 2,
+   "q": "「残業する」は英語で？",
+   "a": "work overtime",
+   "lead": "決まった勤務時間をこえて働くことを表す言い方です。",
+   "opts": [
+    [
+     "work overtime",
+     "残業する"
+    ],
+    [
+     "work late",
+     "遅くまで働く"
+    ],
+    [
+     "I'm still at work.",
+     "まだ会社にいる"
+    ]
+   ],
+   "ex": [
+    [
+     "I had to work overtime all week.",
+     "今週はずっと残業だった。"
+    ],
+    [
+     "Sorry, I'm still at work. I'll be late.",
+     "ごめん、まだ会社にいるんだ。遅くなる。"
+    ]
+   ],
+   "ng": "overtime はスポーツでは「延長戦」の意味でも使われます。",
+   "t": "「残業する」は英語で？work overtimeの使い方"
+  },
+  {
+   "id": "call-in-sick",
+   "k": 2,
+   "q": "「病欠の連絡をする」は英語で？",
+   "a": "call in sick",
+   "lead": "体調が悪くて、仕事や学校を休むと連絡するときの言い方です。",
+   "opts": [
+    [
+     "call in sick",
+     "病欠の連絡をする"
+    ],
+    [
+     "take a sick day",
+     "病気で1日休む"
+    ],
+    [
+     "take a day off",
+     "1日休みをとる"
+    ]
+   ],
+   "ex": [
+    [
+     "I woke up with a fever, so I called in sick.",
+     "起きたら熱があったから、病欠の連絡をした。"
+    ],
+    [
+     "I'm taking a day off tomorrow.",
+     "明日は1日休みをとるよ。"
+    ]
+   ],
+   "ng": "電話でなくメールやチャットで連絡するときも、call in sick と言います。",
+   "t": "「病欠の連絡」は英語で？call in sickの使い方"
+  },
+  {
+   "id": "youre-on-mute",
+   "k": 2,
+   "q": "オンライン会議で「ミュートになってますよ」は英語で？",
+   "a": "You're on mute.",
+   "lead": "オンライン会議で、相手の声が聞こえないときにかけるひと言です。",
+   "opts": [
+    [
+     "You're on mute.",
+     "ミュートになってますよ"
+    ],
+    [
+     "Can you hear me?",
+     "聞こえますか"
+    ],
+    [
+     "I'll unmute myself.",
+     "ミュートを解除します"
+    ]
+   ],
+   "ex": [
+    [
+     "I think you're on mute. We can't hear you.",
+     "ミュートになってるみたい。声が聞こえないよ。"
+    ],
+    [
+     "Can everyone hear me okay?",
+     "みなさん、聞こえてますか？"
+    ]
+   ],
+   "ng": "自分の声が届いているか確かめたいときは、Can you hear me okay? がよく使われます。",
+   "t": "「ミュートになってる」は英語で？You're on mute"
+  },
+  {
+   "id": "youre-frozen",
+   "k": 2,
+   "q": "オンライン会議で「画面が固まってますよ」は英語で？",
+   "a": "You're frozen.",
+   "lead": "通信が悪く、相手の映像が止まってしまったときの言い方です。",
+   "opts": [
+    [
+     "You're frozen.",
+     "画面が固まってますよ"
+    ],
+    [
+     "You're breaking up.",
+     "声が途切れてます"
+    ],
+    [
+     "My connection is bad.",
+     "通信が悪いです"
+    ]
+   ],
+   "ex": [
+    [
+     "Sorry, you're frozen. Can you say that again?",
+     "ごめん、画面が固まってた。もう一度言ってもらえる？"
+    ],
+    [
+     "You're breaking up a little.",
+     "ちょっと声が途切れてるよ。"
+    ]
+   ],
+   "ng": "break up は「（音声が）途切れる」という意味で、電話でも使えます。",
+   "t": "「画面が固まってる」は英語で？You're frozen"
+  },
+  {
+   "id": "share-my-screen",
+   "k": 2,
+   "q": "「画面を共有します」は英語で？",
+   "a": "Let me share my screen.",
+   "lead": "オンライン会議で、自分のパソコンの画面を相手に見せるときの言い方です。",
+   "opts": [
+    [
+     "Let me share my screen.",
+     "画面を共有します"
+    ],
+    [
+     "Can you see my screen?",
+     "画面は見えていますか"
+    ],
+    [
+     "I'll stop sharing.",
+     "共有をやめます"
+    ]
+   ],
+   "ex": [
+    [
+     "Let me share my screen. Can you see it?",
+     "画面を共有しますね。見えていますか？"
+    ],
+    [
+     "Okay, I'll stop sharing now.",
+     "では、共有をやめます。"
+    ]
+   ],
+   "ng": "Let me ~ は「〜しますね」と、これからすることを伝えるときに便利な言い方です。",
+   "t": "「画面共有します」は英語で？share my screen"
+  },
+  {
+   "id": "circle-back",
+   "k": 3,
+   "q": "「あとでまたその話に戻りましょう」は英語で？",
+   "a": "Let's circle back to that.",
+   "lead": "会議などで、いまは話を先に進め、あとで改めて取り上げようと言うときのネイティブ表現です。",
+   "opts": [
+    [
+     "Let's circle back to that.",
+     "あとでまたその話に戻りましょう"
+    ],
+    [
+     "Let's table that for now.",
+     "それはいったん保留にしましょう"
+    ],
+    [
+     "I'll get back to you.",
+     "あとで返事します"
+    ]
+   ],
+   "ex": [
+    [
+     "Good question. Let's circle back to that later.",
+     "いい質問ですね。あとでまたその話に戻りましょう。"
+    ],
+    [
+     "I'm not sure. I'll get back to you on that.",
+     "わからないので、あとで返事しますね。"
+    ]
+   ],
+   "ng": "仕事の場面でよく使われる言い方ですが、使いすぎると「先延ばしばかり」と思われることもあります。",
+   "t": "「あとでその話に戻ろう」は英語で？circle back"
+  },
+  {
+   "id": "out-of-office",
+   "k": 2,
+   "q": "「不在にしています」は英語で？",
+   "a": "I'm out of the office.",
+   "lead": "休暇や出張で会社にいないことを伝えるときの言い方で、自動返信メールでもよく使われます。",
+   "opts": [
+    [
+     "I'm out of the office.",
+     "不在にしています"
+    ],
+    [
+     "I'll be back on ~.",
+     "〜に戻ります"
+    ],
+    [
+     "I have limited access to email.",
+     "メールを確認できる時間が限られています"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm out of the office until Monday.",
+     "月曜日まで不在にしています。"
+    ],
+    [
+     "I'll be back on January 5.",
+     "1月5日に戻ります。"
+    ]
+   ],
+   "ng": "自動返信のことは out-of-office reply や、略して OOO と呼ぶこともあります。",
+   "t": "「不在にしています」は英語で？out of the office"
   }
  ]
 }
