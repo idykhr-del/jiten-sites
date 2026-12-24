@@ -9960,6 +9960,666 @@
    ],
    "ng": "Small world! と短く言うこともよくあります。",
    "t": "「世間は狭いね」は英語で？It's a small world"
+  },
+  {
+   "id": "zipper",
+   "k": 1,
+   "q": "服の「チャック」は英語で？",
+   "a": "zipper",
+   "lead": "「チャック」は日本の商品名から広まった言葉で、英語では通じません。",
+   "opts": [
+    [
+     "zipper",
+     "ファスナー、チャック（アメリカ）"
+    ],
+    [
+     "zip",
+     "ファスナー（イギリス）"
+    ],
+    [
+     "zip up",
+     "チャックを閉める"
+    ]
+   ],
+   "ex": [
+    [
+     "Your zipper is down.",
+     "チャック開いてるよ。"
+    ],
+    [
+     "Zip up your jacket. It's cold outside.",
+     "上着のチャックを閉めて。外は寒いよ。"
+    ]
+   ],
+   "ng": "チャックが開いていることをこっそり伝えるときは、Check your zipper.（チャックを確認して）と言うこともあります。",
+   "t": "「チャック」は英語で？zipperの使い方"
+  },
+  {
+   "id": "scarf",
+   "k": 1,
+   "q": "首に巻く「マフラー」は muffler でいい？",
+   "a": "scarf",
+   "lead": "首に巻く「マフラー」を muffler と言うと、アメリカでは車の消音器のことだと思われることがあります。",
+   "opts": [
+    [
+     "scarf",
+     "マフラー、スカーフ"
+    ],
+    [
+     "muffler",
+     "（車の）消音器（アメリカ）"
+    ],
+    [
+     "wrap a scarf around my neck",
+     "首にマフラーを巻く"
+    ]
+   ],
+   "ex": [
+    [
+     "Don't forget your scarf. It's freezing.",
+     "マフラー忘れないで。すごく寒いよ。"
+    ],
+    [
+     "I wrapped a scarf around my neck.",
+     "首にマフラーを巻いた。"
+    ]
+   ],
+   "ng": "英語の scarf は、厚手の毛糸のものから薄い布のものまで、首に巻くもの全般を指します。複数形は scarves です。",
+   "t": "「マフラー」は英語で？scarfの使い方"
+  },
+  {
+   "id": "intercom",
+   "k": 1,
+   "q": "玄関の「インターホン」は英語で？",
+   "a": "intercom",
+   "lead": "家の玄関にある「インターホン」は日本でつくられた言葉で、英語では別の言い方をします。",
+   "opts": [
+    [
+     "intercom",
+     "インターホン（通話できるもの）"
+    ],
+    [
+     "doorbell",
+     "玄関のチャイム"
+    ],
+    [
+     "buzz someone in",
+     "（インターホンで）オートロックを開けて入れる"
+    ]
+   ],
+   "ex": [
+    [
+     "Someone's at the door. Can you get the intercom?",
+     "誰か来たよ。インターホンに出てくれる？"
+    ],
+    [
+     "Ring the doorbell when you get here, and I'll buzz you in.",
+     "着いたらチャイムを鳴らして。ロックを開けるから。"
+    ]
+   ],
+   "ng": "インターホンで話すのではなく、ただ鳴らすだけのチャイムは doorbell と言います。",
+   "t": "「インターホン」は英語で？intercomの使い方"
+  },
+  {
+   "id": "makeover",
+   "k": 1,
+   "q": "「イメチェン」は image change でいい？",
+   "a": "makeover",
+   "lead": "髪型や服装をがらりと変える「イメチェン」を image change と言っても、英語ではあまり通じません。",
+   "opts": [
+    [
+     "makeover",
+     "イメチェン、大変身"
+    ],
+    [
+     "get a new look",
+     "見た目をがらっと変える"
+    ],
+    [
+     "new hairstyle",
+     "新しい髪型"
+    ]
+   ],
+   "ex": [
+    [
+     "I got a makeover for the new year!",
+     "新年に向けてイメチェンしたよ！"
+    ],
+    [
+     "Wow, you have a new look. It suits you!",
+     "わあ、イメチェンしたね。似合ってる！"
+    ]
+   ],
+   "ng": "makeover は人だけでなく、部屋やお店を大きく模様替えするときにも使えます。",
+   "t": "「イメチェン」は英語で？makeoverの使い方"
+  },
+  {
+   "id": "merch",
+   "k": 1,
+   "q": "アイドルやアニメの「グッズ」は goods でいい？",
+   "a": "merch",
+   "lead": "日本でいう「グッズ」は、英語の goods（品物、商品）とは少し意味がちがい、ファン向けの商品は別の言い方をします。",
+   "opts": [
+    [
+     "merch",
+     "（ファン向けの）グッズ"
+    ],
+    [
+     "merchandise",
+     "商品（merch の元の言葉）"
+    ],
+    [
+     "goods",
+     "品物、商品（一般的な意味）"
+    ]
+   ],
+   "ex": [
+    [
+     "I bought some merch at the concert.",
+     "ライブでグッズを買ったよ。"
+    ],
+    [
+     "The merch booth had a long line.",
+     "グッズ売り場に長い列ができてた。"
+    ]
+   ],
+   "ng": "merch は merchandise を短くした言葉で、くだけた会話でよく使われます。",
+   "t": "「グッズ」は英語で？merchの使い方"
+  },
+  {
+   "id": "car-navigation",
+   "k": 1,
+   "q": "車の「カーナビ」は英語で？",
+   "a": "GPS",
+   "lead": "「カーナビ」は car navigation を縮めた日本の言葉で、英語ではふつう別の言い方をします。",
+   "opts": [
+    [
+     "GPS",
+     "カーナビ、位置情報"
+    ],
+    [
+     "navigation system",
+     "ナビゲーションシステム"
+    ],
+    [
+     "The GPS says ~.",
+     "カーナビによると〜"
+    ]
+   ],
+   "ex": [
+    [
+     "Let's just follow the GPS.",
+     "カーナビのとおりに行こう。"
+    ],
+    [
+     "The GPS says we'll get there in twenty minutes.",
+     "カーナビだと、あと20分で着くって。"
+    ]
+   ],
+   "ng": "GPS は「ジーピーエス」と、アルファベットをそのまま読みます。スマホの地図アプリを使うときにも同じように言えます。",
+   "t": "「カーナビ」は英語で？GPSの使い方"
+  },
+  {
+   "id": "pension-inn",
+   "k": 1,
+   "q": "宿の「ペンション」は pension でいい？",
+   "a": "B&B",
+   "lead": "日本でいう洋風の小さな宿「ペンション」を英語で pension と言うと、多くの場合「年金」の意味にとられます。",
+   "opts": [
+    [
+     "B&B",
+     "朝食つきの小さな宿"
+    ],
+    [
+     "pension",
+     "年金"
+    ],
+    [
+     "guesthouse",
+     "小さな宿、民宿"
+    ]
+   ],
+   "ex": [
+    [
+     "We stayed at a cozy B&B in the mountains.",
+     "山の中の居心地のいいペンションに泊まった。"
+    ],
+    [
+     "My grandparents live on their pension.",
+     "祖父母は年金で暮らしてる。"
+    ]
+   ],
+   "ng": "B&B は bed and breakfast（寝る場所と朝食）の略で、「ビーアンドビー」と読みます。",
+   "t": "「ペンション」は英語で？B&Bと年金のpension"
+  },
+  {
+   "id": "netabare",
+   "k": 2,
+   "q": "「ネタバレ注意」は英語で？",
+   "a": "Spoiler alert!",
+   "lead": "映画やドラマ、本の結末などを話す前に、相手に知らせるひと言です。",
+   "opts": [
+    [
+     "Spoiler alert!",
+     "ネタバレ注意！"
+    ],
+    [
+     "spoiler",
+     "ネタバレ"
+    ],
+    [
+     "Don't spoil it!",
+     "ネタバレしないで！"
+    ]
+   ],
+   "ex": [
+    [
+     "Spoiler alert! The main character dies at the end.",
+     "ネタバレ注意！主人公は最後に死んじゃうよ。"
+    ],
+    [
+     "I haven't seen it yet, so don't spoil it!",
+     "まだ見てないから、ネタバレしないで！"
+    ]
+   ],
+   "ng": "spoil は「台なしにする」という意味で、楽しみを台なしにするもの、というところから spoiler と呼ばれます。",
+   "t": "「ネタバレ注意」は英語で？Spoiler alertの使い方"
+  },
+  {
+   "id": "bae",
+   "k": 2,
+   "q": "写真の「映え」は英語で？",
+   "a": "Instagrammable",
+   "lead": "SNSで見栄えがする、いわゆる「映える」場所や料理を表す言い方です。",
+   "opts": [
+    [
+     "Instagrammable",
+     "映える、インスタ映えする"
+    ],
+    [
+     "photogenic",
+     "写真うつりのいい"
+    ],
+    [
+     "It looks great in photos.",
+     "写真で見ると最高"
+    ]
+   ],
+   "ex": [
+    [
+     "This café is so Instagrammable.",
+     "このカフェ、めちゃくちゃ映えるね。"
+    ],
+    [
+     "The view is really photogenic.",
+     "この景色、すごく写真映えする。"
+    ]
+   ],
+   "ng": "photogenic は人にも景色にも使え、「写真うつりがいい」という意味になります。",
+   "t": "「映え」は英語で？Instagrammableの使い方"
+  },
+  {
+   "id": "bazuru",
+   "k": 2,
+   "q": "SNSで「バズる」は英語で？",
+   "a": "go viral",
+   "lead": "投稿や動画が一気に広まって、たくさんの人に見られることを表す言い方です。",
+   "opts": [
+    [
+     "go viral",
+     "バズる"
+    ],
+    [
+     "blow up",
+     "（投稿が）一気に伸びる"
+    ],
+    [
+     "It's trending.",
+     "話題になってる、トレンド入りしてる"
+    ]
+   ],
+   "ex": [
+    [
+     "Ken's video went viral overnight.",
+     "ケンの動画がひと晩でバズった。"
+    ],
+    [
+     "This hashtag is trending right now.",
+     "このハッシュタグ、いまトレンド入りしてる。"
+    ]
+   ],
+   "ng": "viral は「ウイルスの」という意味で、ウイルスのようにあっという間に広がることからこう言います。",
+   "t": "「バズる」は英語で？go viralの使い方"
+  },
+  {
+   "id": "kosupa",
+   "k": 2,
+   "q": "「コスパがいい」は英語で？",
+   "a": "It's good value for money.",
+   "lead": "払った金額のわりに、内容や質がいいことを表す言い方です。",
+   "opts": [
+    [
+     "It's good value for money.",
+     "コスパがいい"
+    ],
+    [
+     "You get a lot of bang for your buck.",
+     "払った分以上の価値がある"
+    ],
+    [
+     "It's not worth the price.",
+     "値段に見合わない"
+    ]
+   ],
+   "ex": [
+    [
+     "This lunch set is really good value for money.",
+     "このランチセット、ほんとにコスパがいい。"
+    ],
+    [
+     "It's cheap, but it's not worth the price.",
+     "安いけど、値段に見合わないよ。"
+    ]
+   ],
+   "ng": "bang for your buck はくだけた言い方で、buck はドルのことです。",
+   "t": "「コスパがいい」は英語で？good value for money"
+  },
+  {
+   "id": "touch-base",
+   "k": 3,
+   "q": "「ちょっと連絡を取り合おう」は英語で？",
+   "a": "Let's touch base.",
+   "lead": "仕事の場面などで、少し話して状況を確認し合おう、と言うときのネイティブ表現です。",
+   "opts": [
+    [
+     "Let's touch base.",
+     "ちょっと連絡を取り合おう"
+    ],
+    [
+     "touch base with ~",
+     "〜と軽く連絡を取る"
+    ],
+    [
+     "Let's catch up.",
+     "近況を話そう"
+    ]
+   ],
+   "ex": [
+    [
+     "Let's touch base next week about the project.",
+     "プロジェクトのことで、来週ちょっと話そう。"
+    ],
+    [
+     "I just wanted to touch base before the meeting.",
+     "会議の前に、ちょっと確認しておきたくて。"
+    ]
+   ],
+   "ng": "野球で、走者が塁（ベース）に触れることから生まれた言い方といわれます。",
+   "t": "「ちょっと連絡取ろう」は英語で？touch baseの使い方"
+  },
+  {
+   "id": "ballpark",
+   "k": 3,
+   "q": "「だいたいの金額」は英語で？",
+   "a": "a ballpark figure",
+   "lead": "正確ではないけれど、おおよその数字を知りたいときのネイティブ表現です。",
+   "opts": [
+    [
+     "a ballpark figure",
+     "だいたいの数字"
+    ],
+    [
+     "roughly",
+     "おおよそ"
+    ],
+    [
+     "in the ballpark",
+     "（数字が）だいたい合っている"
+    ]
+   ],
+   "ex": [
+    [
+     "Can you give me a ballpark figure?",
+     "だいたいの金額を教えてもらえますか？"
+    ],
+    [
+     "Your guess was in the ballpark.",
+     "君の予想、だいたい合ってたよ。"
+    ]
+   ],
+   "ng": "ballpark は野球場のことで、「この球場の中くらいの範囲」というイメージから来ています。",
+   "t": "「だいたいの金額」は英語で？ballpark figure"
+  },
+  {
+   "id": "no-brainer",
+   "k": 3,
+   "q": "「考えるまでもない」は英語で？",
+   "a": "It's a no-brainer.",
+   "lead": "迷う必要がないほど、答えがはっきりしていることを表すネイティブ表現です。",
+   "opts": [
+    [
+     "It's a no-brainer.",
+     "考えるまでもないよ"
+    ],
+    [
+     "It's obvious.",
+     "明らかだよ"
+    ],
+    [
+     "That's an easy choice.",
+     "それは簡単な選択だね"
+    ]
+   ],
+   "ex": [
+    [
+     "Same price, but twice as big? It's a no-brainer.",
+     "同じ値段で2倍の大きさ？考えるまでもないね。"
+    ],
+    [
+     "Taking the free upgrade was a no-brainer.",
+     "無料のアップグレードは、迷う理由がなかった。"
+    ]
+   ],
+   "ng": "brain（脳）を使う必要がない、というところから来た、くだけた言い方です。",
+   "t": "「考えるまでもない」は英語で？no-brainerの使い方"
+  },
+  {
+   "id": "last-straw",
+   "k": 3,
+   "q": "「もう我慢の限界」は英語で？",
+   "a": "That's the last straw.",
+   "lead": "小さな不満が積み重なって、ついに我慢できなくなったときのネイティブ表現です。",
+   "opts": [
+    [
+     "That's the last straw.",
+     "もう我慢の限界だ"
+    ],
+    [
+     "I've had enough.",
+     "もうたくさんだ"
+    ],
+    [
+     "I can't take it anymore.",
+     "もう耐えられない"
+    ]
+   ],
+   "ex": [
+    [
+     "Late again? That's the last straw.",
+     "また遅刻？もう我慢の限界だよ。"
+    ],
+    [
+     "I've had enough of this noise.",
+     "この騒音にはもううんざり。"
+    ]
+   ],
+   "ng": "「ラクダの背を折る最後のわら1本」という英語のことわざから来ています。",
+   "t": "「我慢の限界」は英語で？the last strawの使い方"
+  },
+  {
+   "id": "hit-the-sack",
+   "k": 3,
+   "q": "「そろそろ寝るね」は英語で？",
+   "a": "I'm going to hit the sack.",
+   "lead": "寝る前に、くだけた感じで「もう寝るね」と言うときのネイティブ表現です。",
+   "opts": [
+    [
+     "I'm going to hit the sack.",
+     "そろそろ寝るね"
+    ],
+    [
+     "I'm going to hit the hay.",
+     "もう寝るよ"
+    ],
+    [
+     "I'm off to bed.",
+     "もう寝るね"
+    ]
+   ],
+   "ex": [
+    [
+     "I'm exhausted. I'm going to hit the sack.",
+     "くたくた。そろそろ寝るね。"
+    ],
+    [
+     "It's late. I'm off to bed.",
+     "もう遅いし、寝るね。"
+    ]
+   ],
+   "ng": "sack は袋のことで、昔はわらを詰めた袋を寝床にしていたことから来ているといわれます。",
+   "t": "「そろそろ寝る」は英語で？hit the sackの使い方"
+  },
+  {
+   "id": "get-the-hang",
+   "k": 3,
+   "q": "「コツがつかめてきた」は英語で？",
+   "a": "I'm getting the hang of it.",
+   "lead": "最初は難しかったことに、だんだん慣れてうまくできるようになってきたときのネイティブ表現です。",
+   "opts": [
+    [
+     "I'm getting the hang of it.",
+     "コツがつかめてきた"
+    ],
+    [
+     "You'll get the hang of it.",
+     "すぐ慣れるよ"
+    ],
+    [
+     "get used to ~",
+     "〜に慣れる"
+    ]
+   ],
+   "ex": [
+    [
+     "Driving was scary at first, but I'm getting the hang of it.",
+     "運転は最初こわかったけど、コツがつかめてきた。"
+    ],
+    [
+     "Don't worry. You'll get the hang of it soon.",
+     "大丈夫、すぐに慣れるよ。"
+    ]
+   ],
+   "ng": "新しいことを始めた人を励ますときは、You'll get the hang of it. がよく使われます。",
+   "t": "「コツがつかめてきた」は英語で？get the hang of it"
+  },
+  {
+   "id": "in-a-nutshell",
+   "k": 3,
+   "q": "「ひと言でいうと」は英語で？",
+   "a": "In a nutshell, ~",
+   "lead": "長い話を短くまとめて、要点だけを伝えるときのネイティブ表現です。",
+   "opts": [
+    [
+     "In a nutshell, ~",
+     "ひと言でいうと〜"
+    ],
+    [
+     "Basically, ~",
+     "要するに〜"
+    ],
+    [
+     "To sum up, ~",
+     "まとめると〜"
+    ]
+   ],
+   "ex": [
+    [
+     "In a nutshell, we need more time.",
+     "ひと言でいうと、もっと時間が必要なんだ。"
+    ],
+    [
+     "Basically, the plan worked.",
+     "要するに、計画はうまくいったよ。"
+    ]
+   ],
+   "ng": "nutshell はクルミなどの殻のことで、「殻に収まるくらい短く」というイメージです。",
+   "t": "「ひと言でいうと」は英語で？in a nutshellの使い方"
+  },
+  {
+   "id": "word-of-mouth",
+   "k": 3,
+   "q": "「口コミで広まった」は英語で？",
+   "a": "by word of mouth",
+   "lead": "宣伝ではなく、人から人への話で評判が広がることを表すネイティブ表現です。",
+   "opts": [
+    [
+     "by word of mouth",
+     "口コミで"
+    ],
+    [
+     "spread the word",
+     "広める、知らせる"
+    ],
+    [
+     "reviews",
+     "（ネットの）口コミ、レビュー"
+    ]
+   ],
+   "ex": [
+    [
+     "This little restaurant became popular by word of mouth.",
+     "この小さなレストランは口コミで人気になった。"
+    ],
+    [
+     "I checked the reviews before booking.",
+     "予約する前に口コミを確認した。"
+    ]
+   ],
+   "ng": "ネットに書かれた口コミは、ふつう reviews と言います。",
+   "t": "「口コミで広まった」は英語で？word of mouth"
+  },
+  {
+   "id": "out-of-the-blue",
+   "k": 3,
+   "q": "「突然、思いがけず」は英語で？",
+   "a": "out of the blue",
+   "lead": "予想もしていなかったことが、急に起きたときのネイティブ表現です。",
+   "opts": [
+    [
+     "out of the blue",
+     "突然、思いがけず"
+    ],
+    [
+     "all of a sudden",
+     "急に"
+    ],
+    [
+     "It came out of nowhere.",
+     "どこからともなく現れた"
+    ]
+   ],
+   "ex": [
+    [
+     "My old friend called me out of the blue.",
+     "昔の友だちから突然電話がかかってきた。"
+    ],
+    [
+     "All of a sudden, it started to rain.",
+     "急に雨が降り出した。"
+    ]
+   ],
+   "ng": "晴れた青空（blue）から急に雷が落ちる、というイメージから来た言い方です。",
+   "t": "「突然」は英語で？out of the blueの使い方"
   }
  ]
 }
