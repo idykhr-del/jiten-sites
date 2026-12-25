@@ -2,39 +2,6 @@
  "note": "未公開の記事。tools/publish_next.py で先頭から1本ずつ data.json へ移す",
  "items": [
   {
-   "id": "ganbatte",
-   "k": 2,
-   "q": "「頑張って！」は英語で何て言う？",
-   "a": "Good luck!",
-   "lead": "「頑張って」にぴったり重なる英語はありません。相手の状況によって言い方を変えます。",
-   "opts": [
-    [
-     "Good luck!",
-     "試験や面接の前に"
-    ],
-    [
-     "You've got this!",
-     "きっとできるよ、と背中を押す"
-    ],
-    [
-     "Hang in there.",
-     "つらい状況にいる人に「踏んばって」"
-    ]
-   ],
-   "ex": [
-    [
-     "Good luck on your exam tomorrow!",
-     "明日の試験、頑張ってね！"
-    ],
-    [
-     "I know it's tough, but hang in there.",
-     "大変だと思うけど、踏んばってね。"
-    ]
-   ],
-   "ng": "すでに必死に頑張っている人に Try harder. と言うと「もっと努力しろ」と責めるように聞こえます。",
-   "t": "「頑張って」は英語で？場面別の言い方"
-  },
-  {
    "id": "my-bad",
    "k": 3,
    "q": "軽く「ごめん、私のせい」は？",
