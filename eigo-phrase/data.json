@@ -665,6 +665,40 @@
    "ng": "My bad. はくだけた言い方なので、仕事で大きなミスをしたときや目上の人には使わないほうが安全です。",
    "t": "「ごめん、私のせい」は英語で？My badの使い方",
    "date": "2026-12-26"
+  },
+  {
+   "id": "free-time",
+   "k": 1,
+   "q": "「趣味は何？」は What's your hobby? でいい？",
+   "a": "What do you do in your free time?",
+   "lead": "初対面で What's your hobby? と聞くと、英語では少しかたく、面接の質問のように聞こえます。",
+   "opts": [
+    [
+     "What do you do in your free time?",
+     "休みの日は何してる？"
+    ],
+    [
+     "What are you into these days?",
+     "最近ハマってることは？"
+    ],
+    [
+     "Do you have any hobbies?",
+     "趣味を聞くならこの形が自然"
+    ]
+   ],
+   "ex": [
+    [
+     "What do you like to do on weekends?",
+     "週末は何をするのが好き？"
+    ],
+    [
+     "I'm really into hiking these days.",
+     "最近ハイキングにハマってる。"
+    ]
+   ],
+   "ng": "英語の hobby は、切手集めや模型づくりのように、時間をかけて取り組むものを指すことが多い言葉です。",
+   "t": "「趣味は何？」はWhat's your hobby？自然な聞き方",
+   "date": "2026-12-27"
   }
  ]
 }
