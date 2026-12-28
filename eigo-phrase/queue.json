@@ -2,39 +2,6 @@
  "note": "未公開の記事。tools/publish_next.py で先頭から1本ずつ data.json へ移す",
  "items": [
   {
-   "id": "shoganai",
-   "k": 2,
-   "q": "「しょうがない」は英語で何て言う？",
-   "a": "Oh well.",
-   "lead": "あきらめや受け入れの気持ちを表す「しょうがない」。英語でも軽さによって言い方が変わります。",
-   "opts": [
-    [
-     "Oh well.",
-     "まあいいか、という軽い「しょうがない」"
-    ],
-    [
-     "It is what it is.",
-     "どうにもならないから受け入れよう"
-    ],
-    [
-     "It can't be helped.",
-     "どうしようもない、やや改まった言い方"
-    ]
-   ],
-   "ex": [
-    [
-     "The concert was canceled? Oh well.",
-     "コンサート中止？まあしょうがないか。"
-    ],
-    [
-     "We lost, but it is what it is.",
-     "負けたけど、しょうがない。"
-    ]
-   ],
-   "ng": "相手の失敗に It can't be helped. と言うと、冷たく突き放したように聞こえることがあります。",
-   "t": "「しょうがない」は英語で？Oh wellとの使い分け"
-  },
-  {
    "id": "hang-on",
    "k": 3,
    "q": "「ちょっと待って」は Wait. でいい？",
