@@ -2,39 +2,6 @@
  "note": "未公開の記事。tools/publish_next.py で先頭から1本ずつ data.json へ移す",
  "items": [
   {
-   "id": "hang-on",
-   "k": 3,
-   "q": "「ちょっと待って」は Wait. でいい？",
-   "a": "Hang on.",
-   "lead": "Wait! だけだと、相手を強く止めるように聞こえることがあります。日常ではもっとやわらかい言い方が使われます。",
-   "opts": [
-    [
-     "Hang on.",
-     "ちょっと待って（くだけた言い方）"
-    ],
-    [
-     "Just a sec.",
-     "ほんの一瞬待って"
-    ],
-    [
-     "Give me a minute.",
-     "少し時間をちょうだい"
-    ]
-   ],
-   "ex": [
-    [
-     "Hang on, I'll get my coat.",
-     "ちょっと待って、コート取ってくる。"
-    ],
-    [
-     "Just a sec, I'm on the phone.",
-     "ちょっと待って、いま電話中。"
-    ]
-   ],
-   "ng": "電話で相手を待たせるときは Could you hold on a moment? がていねいです。",
-   "t": "「ちょっと待って」はWait？自然な言い方3つ"
-  },
-  {
    "id": "smart",
    "k": 1,
    "q": "「スマートだね」は You're smart. でいい？",
