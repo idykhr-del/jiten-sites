@@ -767,6 +767,40 @@
    "ng": "電話で相手を待たせるときは Could you hold on a moment? がていねいです。",
    "t": "「ちょっと待って」はWait？自然な言い方3つ",
    "date": "2026-12-29"
+  },
+  {
+   "id": "smart",
+   "k": 1,
+   "q": "「スマートだね」は You're smart. でいい？",
+   "a": "You look slim.",
+   "lead": "体型をほめるつもりで You're smart. と言うと、「頭がいいね」という意味に受け取られます。",
+   "opts": [
+    [
+     "You look slim.",
+     "ほっそりして見える"
+    ],
+    [
+     "You look great.",
+     "体型に触れずにほめる無難な言い方"
+    ],
+    [
+     "You're smart.",
+     "頭がいい、賢い"
+    ]
+   ],
+   "ex": [
+    [
+     "You look great! Have you been working out?",
+     "元気そう！運動してるの？"
+    ],
+    [
+     "She's really smart. She solved it in a minute.",
+     "彼女、本当に頭がいい。1分で解いたよ。"
+    ]
+   ],
+   "ng": "体型についての言葉は、ほめ言葉でも気にする人がいます。迷ったら You look great. が安全です。",
+   "t": "「スマート」はsmart？体型と頭の良さの違い",
+   "date": "2026-12-30"
   }
  ]
 }
