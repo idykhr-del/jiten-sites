@@ -801,6 +801,40 @@
    "ng": "体型についての言葉は、ほめ言葉でも気にする人がいます。迷ったら You look great. が安全です。",
    "t": "「スマート」はsmart？体型と頭の良さの違い",
    "date": "2026-12-30"
+  },
+  {
+   "id": "natsukashii",
+   "k": 2,
+   "q": "「懐かしい！」は英語で何て言う？",
+   "a": "That brings back memories.",
+   "lead": "「懐かしい」は日本語では一言ですが、英語では「思い出がよみがえる」と言いかえることが多い言葉です。",
+   "opts": [
+    [
+     "That brings back memories.",
+     "思い出がよみがえる"
+    ],
+    [
+     "I miss those days.",
+     "あのころが恋しい"
+    ],
+    [
+     "This takes me back.",
+     "昔に引き戻される感じ"
+    ]
+   ],
+   "ex": [
+    [
+     "Wow, this song brings back memories.",
+     "わあ、この曲懐かしい。"
+    ],
+    [
+     "Look at this photo. I miss those days.",
+     "この写真見て。あのころが懐かしいな。"
+    ]
+   ],
+   "ng": "nostalgic は形容詞なので、It's so nostalgic. とは言えますが、日常会話では上の言い方のほうがよく使われます。",
+   "t": "「懐かしい」は英語で？nostalgic以外の自然な言い方",
+   "date": "2026-12-31"
   }
  ]
 }
