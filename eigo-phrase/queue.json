@@ -2,39 +2,6 @@
  "note": "未公開の記事。tools/publish_next.py で先頭から1本ずつ data.json へ移す",
  "items": [
   {
-   "id": "no-worries",
-   "k": 3,
-   "q": "「謝らなくていいよ」は？",
-   "a": "No worries.",
-   "lead": "相手に謝られたとき、That's OK. のほかにも、気にしなくていいと伝える言い方があります。",
-   "opts": [
-    [
-     "No worries.",
-     "気にしないで（オーストラリア発祥、今は広く使う）"
-    ],
-    [
-     "It's all good.",
-     "全然問題ないよ"
-    ],
-    [
-     "Don't worry about it.",
-     "本当に気にしなくていいよ"
-    ]
-   ],
-   "ex": [
-    [
-     "Sorry I'm late. — No worries.",
-     "遅れてごめん。—大丈夫だよ。"
-    ],
-    [
-     "Sorry, I forgot to call you back. — It's all good.",
-     "折り返すの忘れてた、ごめん。—全然いいよ。"
-    ]
-   ],
-   "ng": "No problem. もよく使いますが、謝られたときにも普通に使えます。No worries. も No problem. も、お礼への返事にも使える気軽な一言です。",
-   "t": "「気にしないで」は英語で？No worriesの使い方"
-  },
-  {
    "id": "mansion",
    "k": 1,
    "q": "「マンションに住んでいる」は I live in a mansion. でいい？",
