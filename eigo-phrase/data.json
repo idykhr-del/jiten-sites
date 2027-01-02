@@ -869,6 +869,40 @@
    "ng": "No problem. もよく使いますが、謝られたときにも普通に使えます。No worries. も No problem. も、お礼への返事にも使える気軽な一言です。",
    "t": "「気にしないで」は英語で？No worriesの使い方",
    "date": "2027-01-01"
+  },
+  {
+   "id": "mansion",
+   "k": 1,
+   "q": "「マンションに住んでいる」は I live in a mansion. でいい？",
+   "a": "I live in an apartment.",
+   "lead": "英語の mansion は「大豪邸」のこと。I live in a mansion. と言うと、プール付きのお屋敷に住んでいると思われます。",
+   "opts": [
+    [
+     "I live in an apartment.",
+     "いわゆる日本のマンション"
+    ],
+    [
+     "I live in a condo.",
+     "分譲マンション（アメリカ）"
+    ],
+    [
+     "I live in a flat.",
+     "イギリス英語での言い方"
+    ]
+   ],
+   "ex": [
+    [
+     "I live in a small apartment near the station.",
+     "駅の近くの小さなマンションに住んでいる。"
+    ],
+    [
+     "They bought a condo downtown.",
+     "彼らは街中に分譲マンションを買った。"
+    ]
+   ],
+   "ng": "apartment は賃貸でも分譲でも使えるので、迷ったらこれで通じます。",
+   "t": "「マンション」はmansion？apartmentとの違い",
+   "date": "2027-01-02"
   }
  ]
 }

@@ -2,39 +2,6 @@
  "note": "未公開の記事。tools/publish_next.py で先頭から1本ずつ data.json へ移す",
  "items": [
   {
-   "id": "mansion",
-   "k": 1,
-   "q": "「マンションに住んでいる」は I live in a mansion. でいい？",
-   "a": "I live in an apartment.",
-   "lead": "英語の mansion は「大豪邸」のこと。I live in a mansion. と言うと、プール付きのお屋敷に住んでいると思われます。",
-   "opts": [
-    [
-     "I live in an apartment.",
-     "いわゆる日本のマンション"
-    ],
-    [
-     "I live in a condo.",
-     "分譲マンション（アメリカ）"
-    ],
-    [
-     "I live in a flat.",
-     "イギリス英語での言い方"
-    ]
-   ],
-   "ex": [
-    [
-     "I live in a small apartment near the station.",
-     "駅の近くの小さなマンションに住んでいる。"
-    ],
-    [
-     "They bought a condo downtown.",
-     "彼らは街中に分譲マンションを買った。"
-    ]
-   ],
-   "ng": "apartment は賃貸でも分譲でも使えるので、迷ったらこれで通じます。",
-   "t": "「マンション」はmansion？apartmentとの違い"
-  },
-  {
    "id": "mendokusai",
    "k": 2,
    "q": "「めんどくさい」は英語で何て言う？",
